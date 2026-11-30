@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T07:56:54.577Z",
+  "generated_at": "2026-11-30T08:58:41.808Z",
   "week": "2026-W49",
   "date_range": {
-    "from": "2026-11-22",
-    "to": "2026-11-29"
+    "from": "2026-11-23",
+    "to": "2026-11-30"
   },
   "fetch_method": "live",
   "item_count": 15,
@@ -20,6 +20,15 @@
     },
     {
       "id": "raw-002",
+      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
+      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
+      "source": "工信部-新闻",
+      "published": "2026-11-30",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-003",
       "title": "字节跳动领投云脉芯联B+轮融资，加码国产Scale-Out互联芯片与算力降本 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80MFVHNERfaEphbjlLM2hWUzU2Z0p2ZFMzclZUb0RLNEJ2a0dwRklnLXluNUN0bWhtZEFsZGRrZGdiRGdmM2FZTVkxQ0N4VVZweU55aQ?oc=5",
       "source": "虎嗅网",
@@ -29,7 +38,17 @@
       "_query_boost": 15
     },
     {
-      "id": "raw-003",
+      "id": "raw-004",
+      "title": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzSmZlRzNaSlJWRDRrRlBQcGpCXzR1aEMxX0syc1FuX0VTZVRaamhjd2I4UWJfeWxTQS1iR2liTUxNTTU1eGVPd1IxR0VRUVJYUlB3LVd4ZjdZNW5qYlhab0JpMDhtVXNncmhVb202TkN0bFNOd3FwWGlB?oc=5",
+      "source": "北京市人民政府门户网站",
+      "category": "监管",
+      "published": "2026-11-30",
+      "body_snippet": "国务院关于对外投资的规定_国务院文件_首都之窗 北京市人民政府门户网站",
+      "_query_boost": 30
+    },
+    {
+      "id": "raw-005",
       "title": "携手构建公正合理的全球人工智能治理体系 - 求是",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9scGZRZmpHVWVnczhZRE5QWWVyU2gwQXhxM3BaTkU1SVVia1NnSWJtUEVKTEJTQUJpWUVPY1JCck1NLWxkOFZ6Rm5HbVgtdmpEcXQ1Y2lsYnRwN0Z6dmJuSHZNQ3pVVlFrVTNGRFYxSXYxWlhlaU1tMzhmQ2k?oc=5",
       "source": "求是",
@@ -39,17 +58,37 @@
       "_query_boost": 50
     },
     {
-      "id": "raw-004",
-      "title": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 - 早晨报",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92Y3VxalpxU2NRdmVqcllkS2xjenZFd3JUY1hnRDhKZnluV0E0dS1DcGFrb1VnYWZCZmlBM2tWRU5DMkY1azRUREVPVHp5NW1Ea1pSTk5Xc3lCSFZKZUZTQ0w5RWpYX2pyaFA3SA?oc=5",
-      "source": "早晨报",
+      "id": "raw-006",
+      "title": "第23期《求是》 杂志发表习近平总书记重要文章 - 山东省科学技术厅",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Bek9TUkFORThuczlxUUx4ZXJuRnkwRlhDdkVDa3ZIakphYU5reXd1dmhPSUVzaF9mem4ySGxMbFpwYjlqNlEweGt5ZE1aNjB6Yms1UVRoVV95akxicjcxVWhpUFBzTjJHUml0c1U0ZG84VjA?oc=5",
+      "source": "山东省科学技术厅",
       "category": "政策",
-      "published": "2026-11-27",
-      "body_snippet": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 早晨报",
+      "published": "2026-11-30",
+      "body_snippet": "第23期《求是》 杂志发表习近平总书记重要文章 山东省科学技术厅",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-007",
+      "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QYUpZRXZyYjBQQjJiVnBLMThHY2xTVG1tMThsWlFicTlaZmJVcmZVcVpUbm5lelpmZGR4d3NxallOTzlWcmZhZndrSGNfOE9CbDhjSHJTdUpRM0F4dkZFZXFPemNDQ2YtYlhlWndn?oc=5",
+      "source": "中国评论",
+      "category": "海外",
+      "published": "2026-11-30",
+      "body_snippet": "AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-008",
+      "title": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ25UbWZZTGVONFhRamhfM0VSUFBEeVI4YWxuMXVMRVkyY2ZVZ2l2VjhheHJMek1XVl93WE55LXN5bHB6bC1nZVVKZnppTkdaV0d2ZE5WZFZtTmJwWGc?oc=5",
+      "source": "SEMI大半导体产业网",
+      "category": "竞品",
+      "published": "2026-11-28",
+      "body_snippet": "智谱收购中科加禾 同时落地1GW国产算力中心 SEMI大半导体产业网",
       "_query_boost": 30
     },
     {
-      "id": "raw-005",
+      "id": "raw-009",
       "title": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JdWNGX2VaZk9nRHktdW9qZnVheFhFUVNQa1BNYjllcjJXZy1IVkZkNjdrY0N3TUVEOEdaM25mODhlUXM4c1lzZi1hVkplLWZzM0E?oc=5",
       "source": "虎嗅网",
@@ -59,46 +98,17 @@
       "_query_boost": 25
     },
     {
-      "id": "raw-006",
-      "title": "港股公告精选｜中教控股上财年营收超76亿元 微盟集团拟加大AI算力及云服务投入 - 财联社电报",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FS3B4WTFQY01NbDZBZ2RJZTE1eU1fcHRXZDVUbEQtRFF0U2FQVy1QWlRrU1kzRGhkdnNqUFRwV0pRV1NPV1E?oc=5",
-      "source": "财联社电报",
-      "category": "政策",
-      "published": "2026-11-25",
-      "body_snippet": "港股公告精选｜中教控股上财年营收超76亿元 微盟集团拟加大AI算力及云服务投入 财联社电报",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-007",
-      "title": "智谱发布新一代大模型GLM-5.4 - iheima",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DSXBxT2c2ZEIxOUthZGpnOEtEWkQ1S29la0ZvMlNkRFFjSWZKOHFVejFZVDJwak5IcWZzNjlqZ2hYb3JkSExiN3ZPSlREbWc3MkpF?oc=5",
-      "source": "iheima",
-      "category": "技术",
-      "published": "2026-11-24",
-      "body_snippet": "智谱发布新一代大模型GLM-5.4 iheima",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-008",
-      "title": "全球AI创新治理｜OECD：人工智能算力保障的政策实践 - 复旦发展研究院",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JU19rTl9PZGhCS0RFSXV3UTFuYnFJejdRQzByaEZVUVI3ODRFLXhrMDY4V3VNWk15Q1VwN1NybHJoMlFDS2RnV1d4eEk0TGNhMGU5ZHoyZ3JxYUNlNTFTQmt5OTk?oc=5",
-      "source": "复旦发展研究院",
-      "category": "监管",
-      "published": "2026-11-23",
-      "body_snippet": "全球AI创新治理｜OECD：人工智能算力保障的政策实践 复旦发展研究院",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-009",
-      "title": "松江科技产业创新基金框架签约并启动投资人联盟 踩准6G“技术节点”协同发力",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261129/534d19391d4d4d01918643406009f327.html",
-      "source": "上海市政府-动态",
-      "published": "2026-11-29",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
       "id": "raw-010",
+      "title": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 - 早晨报",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92Y3VxalpxU2NRdmVqcllkS2xjenZFd3JUY1hnRDhKZnluV0E0dS1DcGFrb1VnYWZCZmlBM2tWRU5DMkY1azRUREVPVHp5NW1Ea1pSTk5Xc3lCSFZKZUZTQ0w5RWpYX2pyaFA3SA?oc=5",
+      "source": "早晨报",
+      "category": "政策",
+      "published": "2026-11-27",
+      "body_snippet": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 早晨报",
+      "_query_boost": 30
+    },
+    {
+      "id": "raw-011",
       "title": "英伟达先进晶片安装在与黄仁勋外遇对象有关联的中国数据中心 - 联合早报",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zOVF0emxaOWExNEY3dTNEbkJqc1h1UVU3YjAxTU9YUzIydHlkN1BfanJVYTFNUHNkMVhJT1FOR2JkdTVKWGU1WnUydUVVRjVaTXVZb1VDTUpZS0U3bm5RYnRzZ2FwenRIYjkw?oc=5",
       "source": "联合早报",
@@ -108,37 +118,7 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-011",
-      "title": "算力红利直达企业 吉林省内首个全链条AI一站式服务平台正式发布 - 吉林新闻",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfSk1zVl94cVNLX09kZ216RDljWk1pYzZNaU9LZGFGMmpGbnhrMzh1bllMSWwxd3RGQ09Cbkp2aTdhcURmczFyTi1lNFI2c3R0Ti02Z0RQSFQtRjdzMWo1THhzMlRsd01TTTAw?oc=5",
-      "source": "吉林新闻",
-      "category": "监管",
-      "published": "2026-11-27",
-      "body_snippet": "算力红利直达企业 吉林省内首个全链条AI一站式服务平台正式发布 吉林新闻",
-      "_query_boost": 20
-    },
-    {
       "id": "raw-012",
-      "title": "英伟达据报削减中国消费级与游戏 GPU 供应，四季度或再减 20%-30% - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TemJwQXJBX2wyUHRfWlAteWl1eWxKUnRrSE5CY1hYcU80WVB5NXZBdzcxU1ZhVnVjUVQ4TnV4SlJRV2ZFUUdrYm5IcnZQbHJEaFh4bUVDM0xoc085?oc=5",
-      "source": "CryptoRank",
-      "category": "技术",
-      "published": "2026-11-27",
-      "body_snippet": "英伟达据报削减中国消费级与游戏 GPU 供应，四季度或再减 20%-30% CryptoRank",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-013",
-      "title": "美国芯片出口管制收紧，国产算力加速补位 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UFZOSm9fbUxCc3pxcy1EUUkwVU9FYVFEM0NoN1hoejhkeEFEOEl3eDBjMmlMdThSTVVGN3FRMkVfR1ExNk9zWmpmbjRCTFdlV3k1cWlR?oc=5",
-      "source": "腾讯新闻",
-      "category": "海外",
-      "published": "2026-11-27",
-      "body_snippet": "美国芯片出口管制收紧，国产算力加速补位 腾讯新闻",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-014",
       "title": "上海市商务委员会 - 上海浦东",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iUjI5TjFSSmtNWHRyeTZWTFltWWlxdEdwY2JmbWlxVnR6c2VpQjl3c1pncGp5RGFCU1NjR3dQTm5sOEVMNUJUNURFNWxIcWI3UWhvTmZIWERBOHdxbV82M2l1M1R3bDRnQ1B2UzZoQTA?oc=5",
       "source": "上海浦东",
@@ -148,14 +128,32 @@
       "_query_boost": 25
     },
     {
-      "id": "raw-015",
-      "title": "英伟达叫停东南亚四国发货： 中国大模型厂商的三条退路 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85Mi1WZ1A1SFdtUHJtWTRhT3BhRDlXT21FMDhES2txR0VZZkhPMWNsX2ZwQ3ktN1pRRW5RTk9xdE9DV3VHMk0wbkJNTzdDY0Q0dFFUdQ?oc=5",
-      "source": "虎嗅网",
-      "category": "政策",
+      "id": "raw-013",
+      "title": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 - 集微网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1RXltUzVvVGVOYUhsRzgzUkNDMXJtUG91WVhBQWxJWWpqb3RpaEw4bElxRjdVeDJhTFliMWwybzhEYmFPQWZHZktUNkt3NGhjc1E?oc=5",
+      "source": "集微网",
+      "category": "技术",
       "published": "2026-11-27",
-      "body_snippet": "英伟达叫停东南亚四国发货： 中国大模型厂商的三条退路 虎嗅网",
-      "_query_boost": 0
+      "body_snippet": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 集微网",
+      "_query_boost": 15
+    },
+    {
+      "id": "raw-014",
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "source": "量子位",
+      "published": "2026-11-30",
+      "body_snippet": "",
+      "category": "竞品"
+    },
+    {
+      "id": "raw-015",
+      "title": "松江科技产业创新基金框架签约并启动投资人联盟 踩准6G“技术节点”协同发力",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261129/534d19391d4d4d01918643406009f327.html",
+      "source": "上海市政府-动态",
+      "published": "2026-11-29",
+      "body_snippet": "",
+      "category": "技术"
     }
   ]
 }
