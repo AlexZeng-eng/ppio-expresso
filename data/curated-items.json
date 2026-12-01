@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T08:58:41.876Z",
+  "generated_at": "2026-12-01T16:37:38.380Z",
   "week": "2026-W49",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 9,
-  "attend_count": 6,
-  "silent_count": 3,
+  "total_curated": 8,
+  "attend_count": 3,
+  "silent_count": 5,
   "items": [
     {
       "id": "raw-001",
@@ -31,36 +31,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-003",
-      "title": "字节跳动领投云脉芯联B+轮融资，加码国产Scale-Out互联芯片与算力降本 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80MFVHNERfaEphbjlLM2hWUzU2Z0p2ZFMzclZUb0RLNEJ2a0dwRklnLXluNUN0bWhtZEFsZGRrZGdiRGdmM2FZTVkxQ0N4VVZweU55aQ?oc=5",
-      "source": "虎嗅网",
-      "category": "竞品",
-      "published": "2026-11-24",
-      "body_snippet": "字节跳动领投云脉芯联B+轮融资，加码国产Scale-Out互联芯片与算力降本 虎嗅网",
-      "_query_boost": 15,
-      "lane": "attend",
-      "signals": [
-        "💰",
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "字节跳动领投云脉芯联B+轮融资，加码国产Scale-Out互联芯片与算力降本 - 虎嗅网 字节跳动领投云脉芯联B+轮融资，加码国产Scale-Out互联芯片与算力降本 虎嗅网",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-004",
+      "id": "raw-006",
       "title": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzSmZlRzNaSlJWRDRrRlBQcGpCXzR1aEMxX0syc1FuX0VTZVRaamhjd2I4UWJfeWxTQS1iR2liTUxNTTU1eGVPd1IxR0VRUVJYUlB3LVd4ZjdZNW5qYlhab0JpMDhtVXNncmhVb202TkN0bFNOd3FwWGlB?oc=5",
       "source": "北京市人民政府门户网站",
@@ -89,8 +60,32 @@
     },
     {
       "id": "raw-007",
+      "title": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UcjRhUElpQ2R6Ym9NOHBqcnRFbXY4NFpWUk10cWZRTnVnT3lmYUdhX3VxQlVZemhYY0R3cW5fNDZ1ZVdZRTl0bXo0X252ODFibVY1Yg?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-11-30",
+      "body_snippet": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 虎嗅网",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🌏",
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 - 虎嗅网 广州车展智驾芯片集中亮相背后：16纳米以下出口管制收",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-008",
       "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QYUpZRXZyYjBQQjJiVnBLMThHY2xTVG1tMThsWlFicTlaZmJVcmZVcVpUbm5lelpmZGR4d3NxallOTzlWcmZhZndrSGNfOE9CbDhjSHJTdUpRM0F4dkZFZXFPemNDQ2YtYlhlWndn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTZDTzdDaE5WaWdoTG94LWZOaFVDNzJGeERJdHpKeDNBUmxrbkZzX2ZwRnhvOWF6ZlZQNE1jeDkxSTJkRmxsQlZha2YzN2pGMUlhbW1LX2NzOTNuNUE4ZXRvMW1nd2lFNUtRR0I4VzF3TEJaSFE1UTMwblpGZ055bHQzaVRHMC1SLVFmRQ?oc=5",
       "source": "中国评论",
       "category": "海外",
       "published": "2026-11-30",
@@ -111,7 +106,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-008",
+      "id": "raw-009",
       "title": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ25UbWZZTGVONFhRamhfM0VSUFBEeVI4YWxuMXVMRVkyY2ZVZ2l2VjhheHJMek1XVl93WE55LXN5bHB6bC1nZVVKZnppTkdaV0d2ZE5WZFZtTmJwWGc?oc=5",
       "source": "SEMI大半导体产业网",
@@ -130,35 +125,6 @@
         "c3"
       ],
       "summary_cn": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网 智谱收购中科加禾 同时落地1GW国产算力中心 SEMI大半导体产业网",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-009",
-      "title": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JdWNGX2VaZk9nRHktdW9qZnVheFhFUVNQa1BNYjllcjJXZy1IVkZkNjdrY0N3TUVEOEdaM25mODhlUXM4c1lzZi1hVkplLWZzM0E?oc=5",
-      "source": "虎嗅网",
-      "category": "竞品",
-      "published": "2026-11-26",
-      "body_snippet": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 虎嗅网",
-      "_query_boost": 25,
-      "lane": "attend",
-      "signals": [
-        "⚔️",
-        "💰"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 - 虎嗅网 印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 虎嗅网",
       "ppio_signal": {
         "positive": "（待 AI 填写）",
         "risk": "（待 AI 填写）",
@@ -191,6 +157,29 @@
       "_classified_by": "rule"
     },
     {
+      "id": "raw-012",
+      "title": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tb1RhcUhLMUxVaTVuV1RTbDRGOXY0TW14ZzlNLTMybXhIb0dHTjB3dVY1dTZDekM4ZXhfSUhlRGVIMXoyV0FPSGZQTE9wWjBQ?oc=5",
+      "source": "发现报告",
+      "category": "技术",
+      "published": "2026-11-28",
+      "body_snippet": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
+      "_query_boost": 15,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告 国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
       "id": "raw-013",
       "title": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 - 集微网",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1RXltUzVvVGVOYUhsRzgzUkNDMXJtUG91WVhBQWxJWWpqb3RpaEw4bElxRjdVeDJhTFliMWwybzhEYmFPQWZHZktUNkt3NGhjc1E?oc=5",
@@ -210,34 +199,6 @@
         "c3"
       ],
       "summary_cn": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 - 集微网 深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 集微网",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-014",
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "url": "https://www.qbitai.com/2026/11/513872.html",
-      "source": "量子位",
-      "published": "2026-11-30",
-      "body_snippet": "",
-      "category": "竞品",
-      "lane": "attend",
-      "signals": [
-        "⚔️",
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座 ",
       "ppio_signal": {
         "positive": "（待 AI 填写）",
         "risk": "（待 AI 填写）",

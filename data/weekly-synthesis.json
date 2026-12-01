@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T08:58:41.903Z",
-  "date": "2026-11-30",
-  "date_label": "2026-11-30",
+  "generated_at": "2026-12-01T16:37:38.417Z",
+  "date": "2026-12-02",
+  "date_label": "2026-12-02",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 1,
     "📜": 0,
-    "⚔️": 2,
-    "💰": 2,
-    "🌏": 0,
+    "⚔️": 0,
+    "💰": 0,
+    "🌏": 1,
     "🔬": 6
   },
   "speed_read": {
@@ -17,9 +17,9 @@
   },
   "wind_indicators": {
     "policy_heat": 3,
-    "competitor_heat": 4,
-    "capital_heat": 3,
-    "overseas_heat": 2,
+    "competitor_heat": 2,
+    "capital_heat": 2,
+    "overseas_heat": 3,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
   },
@@ -27,14 +27,6 @@
   "item_axes": [
     {
       "id": "1",
-      "title": "字节跳动领投云脉芯联B+轮融资，加码国产",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
-      "impact_score": 3,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "2",
       "title": "国务院关于对外投资的规定_国务院文件_首",
       "policy_axis": 0.6,
       "competition_axis": 0.1,
@@ -42,7 +34,7 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "3",
+      "id": "2",
       "title": "智谱收购中科加禾 同时落地1GW国产算力",
       "policy_axis": 0,
       "competition_axis": 0.1,
@@ -50,27 +42,11 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "4",
-      "title": "印奇出任董事长后，阶跃星辰完成超50亿元",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
-      "impact_score": 3,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "5",
+      "id": "3",
       "title": "深度求索与智谱AI同日发布勇士系列大模型",
       "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "6",
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
-      "impact_score": 3,
       "axis_reason": "规则估算"
     }
   ],
@@ -79,10 +55,10 @@
     "delta": 0,
     "components": {
       "policy_tailwind": 8,
-      "competitive_pressure": -12,
-      "capital_sentiment": 10,
+      "competitive_pressure": 0,
+      "capital_sentiment": 0,
       "regulatory_risk": 0,
-      "overseas_headwind": 0
+      "overseas_headwind": -4
     },
     "interpretation": "规则估算，仅供参考"
   },
