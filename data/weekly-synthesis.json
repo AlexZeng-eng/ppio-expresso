@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T16:37:38.417Z",
-  "date": "2026-12-02",
-  "date_label": "2026-12-02",
+  "generated_at": "2026-12-02T22:02:24.397Z",
+  "date": "2026-12-03",
+  "date_label": "2026-12-03",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 1,
     "📜": 0,
-    "⚔️": 0,
-    "💰": 0,
-    "🌏": 1,
-    "🔬": 6
+    "⚔️": 1,
+    "💰": 1,
+    "🌏": 2,
+    "🔬": 9
   },
   "speed_read": {
     "positive": [],
@@ -17,8 +17,8 @@
   },
   "wind_indicators": {
     "policy_heat": 3,
-    "competitor_heat": 2,
-    "capital_heat": 2,
+    "competitor_heat": 3,
+    "capital_heat": 3,
     "overseas_heat": 3,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
@@ -27,6 +27,14 @@
   "item_axes": [
     {
       "id": "1",
+      "title": "印奇出任董事长后，阶跃星辰完成超50亿元",
+      "policy_axis": 0,
+      "competition_axis": 0.7,
+      "impact_score": 3,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "2",
       "title": "国务院关于对外投资的规定_国务院文件_首",
       "policy_axis": 0.6,
       "competition_axis": 0.1,
@@ -34,7 +42,7 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "2",
+      "id": "3",
       "title": "智谱收购中科加禾 同时落地1GW国产算力",
       "policy_axis": 0,
       "competition_axis": 0.1,
@@ -42,8 +50,16 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "3",
-      "title": "深度求索与智谱AI同日发布勇士系列大模型",
+      "id": "4",
+      "title": "马斯克宣布 SpaceX Colossu",
+      "policy_axis": 0,
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "5",
+      "title": "国产算力迎新的催化！ DeepSeek开",
       "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
@@ -55,10 +71,10 @@
     "delta": 0,
     "components": {
       "policy_tailwind": 8,
-      "competitive_pressure": 0,
-      "capital_sentiment": 0,
+      "competitive_pressure": -6,
+      "capital_sentiment": 5,
       "regulatory_risk": 0,
-      "overseas_headwind": -4
+      "overseas_headwind": -8
     },
     "interpretation": "规则估算，仅供参考"
   },

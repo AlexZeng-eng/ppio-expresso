@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T16:37:38.380Z",
+  "generated_at": "2026-12-02T22:02:24.357Z",
   "week": "2026-W49",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 8,
-  "attend_count": 3,
-  "silent_count": 5,
+  "total_curated": 11,
+  "attend_count": 5,
+  "silent_count": 6,
   "items": [
     {
       "id": "raw-001",
@@ -31,7 +31,105 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-006",
+      "id": "raw-002",
+      "title": "算力服务行业：全国智算规模超250万PFLOPS 千亿级市场竞争重心向大模型升级_证券要闻 - 中金在线",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bDBiTlFjajZNeVZSeGE4dTFWSmxIaVZwU0FITlQ5Rnp0T2JmT2hDWnBWdTFvSUlTX0tjWTM3N1NRUWZrellTaEFPeHYzYkR4S3BQa1lma0daei1JLW1RSFAwV0NoVXA4SGNWbmVR?oc=5",
+      "source": "中金在线",
+      "category": "政策",
+      "published": "2026-11-30",
+      "body_snippet": "算力服务行业：全国智算规模超250万PFLOPS 千亿级市场竞争重心向大模型升级_证券要闻 中金在线",
+      "_query_boost": 20,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "算力服务行业：全国智算规模超250万PFLOPS 千亿级市场竞争重心向大模型升级_证券要闻 - 中金在线 算力服务行业：全国智算规模超250万PFLOPS 千亿",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-004",
+      "title": "香港首个“算力+生态”国产智算枢纽落户！商汤携手香港科技园及产业伙伴共建国产智算中心生态联盟 - 人工智能",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIYmhZVF9PbXNmVzhEaExWUlRqVU5UUHl6MVZrb2IzRzdBTlNBYUJ3ZmpFSFZNRjliMVlJMmhwTWxTelZhVmRwSDJwc0ZsOG5hQ2c?oc=5",
+      "source": "人工智能",
+      "category": "政策",
+      "published": "2026-12-01",
+      "body_snippet": "香港首个“算力+生态”国产智算枢纽落户！商汤携手香港科技园及产业伙伴共建国产智算中心生态联盟 人工智能",
+      "_query_boost": 20,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "香港首个“算力+生态”国产智算枢纽落户！商汤携手香港科技园及产业伙伴共建国产智算中心生态联盟 - 人工智能 香港首个“算力+生态”国产智算枢纽落户！商汤携手香港",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-007",
+      "title": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 - 虎嗅",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQaVVwcUdLcWdLVHNsNldTUVJIZ2hyemY5ODRXYmpYcjhOam9aZlplcUxaZ2NPcm9TMHBzVUc5cnlEY2V1dXpqLUVNOUFIR2pCOUxWOA?oc=5",
+      "source": "虎嗅",
+      "category": "竞品",
+      "published": "2026-11-26",
+      "body_snippet": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 虎嗅",
+      "_query_boost": 25,
+      "lane": "attend",
+      "signals": [
+        "⚔️",
+        "💰"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 - 虎嗅 印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 虎嗅",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-008",
+      "title": "算力超市，让用户省钱又省心 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0bzV3blRVMmp6VTZ0cWtJblAtZk9ENk5adFVzblFZT3RRY3NjX0hnTVB0YnhpbEkycUtYYjZoRGJ6cENzazI4MmROclBXSndoSnNucFJQTGVXMGVBdnlpQjUxWkFlemZq?oc=5",
+      "source": "中国新闻网",
+      "category": "技术",
+      "published": "2026-12-01",
+      "body_snippet": "算力超市，让用户省钱又省心 中国新闻网",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "算力超市，让用户省钱又省心 - 中国新闻网 算力超市，让用户省钱又省心 中国新闻网",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-009",
       "title": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzSmZlRzNaSlJWRDRrRlBQcGpCXzR1aEMxX0syc1FuX0VTZVRaamhjd2I4UWJfeWxTQS1iR2liTUxNTTU1eGVPd1IxR0VRUVJYUlB3LVd4ZjdZNW5qYlhab0JpMDhtVXNncmhVb202TkN0bFNOd3FwWGlB?oc=5",
       "source": "北京市人民政府门户网站",
@@ -59,7 +157,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-007",
+      "id": "raw-010",
       "title": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UcjRhUElpQ2R6Ym9NOHBqcnRFbXY4NFpWUk10cWZRTnVnT3lmYUdhX3VxQlVZemhYY0R3cW5fNDZ1ZVdZRTl0bXo0X252ODFibVY1Yg?oc=5",
       "source": "虎嗅网",
@@ -83,30 +181,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-008",
-      "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTZDTzdDaE5WaWdoTG94LWZOaFVDNzJGeERJdHpKeDNBUmxrbkZzX2ZwRnhvOWF6ZlZQNE1jeDkxSTJkRmxsQlZha2YzN2pGMUlhbW1LX2NzOTNuNUE4ZXRvMW1nd2lFNUtRR0I4VzF3TEJaSFE1UTMwblpGZ055bHQzaVRHMC1SLVFmRQ?oc=5",
-      "source": "中国评论",
-      "category": "海外",
-      "published": "2026-11-30",
-      "body_snippet": "AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
-      "_query_boost": 25,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论 AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-009",
+      "id": "raw-011",
       "title": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ25UbWZZTGVONFhRamhfM0VSUFBEeVI4YWxuMXVMRVkyY2ZVZ2l2VjhheHJMek1XVl93WE55LXN5bHB6bC1nZVVKZnppTkdaV0d2ZE5WZFZtTmJwWGc?oc=5",
       "source": "SEMI大半导体产业网",
@@ -134,7 +209,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-010",
+      "id": "raw-012",
       "title": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 - 早晨报",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92Y3VxalpxU2NRdmVqcllkS2xjenZFd3JUY1hnRDhKZnluV0E0dS1DcGFrb1VnYWZCZmlBM2tWRU5DMkY1azRUREVPVHp5NW1Ea1pSTk5Xc3lCSFZKZUZTQ0w5RWpYX2pyaFA3SA?oc=5",
       "source": "早晨报",
@@ -157,15 +232,43 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-012",
-      "title": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tb1RhcUhLMUxVaTVuV1RTbDRGOXY0TW14ZzlNLTMybXhIb0dHTjB3dVY1dTZDekM4ZXhfSUhlRGVIMXoyV0FPSGZQTE9wWjBQ?oc=5",
-      "source": "发现报告",
+      "id": "raw-013",
+      "title": "马斯克宣布 SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电",
+      "url": "https://www.ithome.com/1/035/982.htm",
+      "source": "IT之家",
+      "published": "2026-12-02",
+      "body_snippet": "近万人联手叫板世界首富：当地居民抵制马斯克 AI 数据中心 Colossus 3 落地 / 马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力 / 马斯克：目前 SpaceX 每个月约新增 0.5GW 算力，明年底将提速至每月 1GW",
+      "category": "海外",
+      "lane": "attend",
+      "signals": [
+        "🌏",
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "当地居民抵制马斯克 AI 数据中心 Colossus 3 落地 / 马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力 / 马斯克：目前 SpaceX 每个月约新增 0.5GW 算力，明年底将提速至每月 1GW",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-014",
+      "title": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdTZrczVIbDJXSUY3cWtBSGQwa0VRVTJRQmxzLXduaWZJU0dwUkU0MEVmYnRhclJVTzdQZEFEWUZPOUtPRTdXMGR4U3ZBYndsSlQyRWl4OFNMRGFUUmxPcEw3Y01SVEJLSG1Va3hhWnRXUQ?oc=5",
+      "source": "新浪财经",
       "category": "技术",
-      "published": "2026-11-28",
-      "body_snippet": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
-      "_query_boost": 15,
-      "lane": "silent",
+      "published": "2026-12-02",
+      "body_snippet": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建 新浪财经",
+      "_query_boost": 20,
+      "lane": "attend",
       "signals": [
         "🔬"
       ],
@@ -175,30 +278,7 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告 国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-013",
-      "title": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 - 集微网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1RXltUzVvVGVOYUhsRzgzUkNDMXJtUG91WVhBQWxJWWpqb3RpaEw4bElxRjdVeDJhTFliMWwybzhEYmFPQWZHZktUNkt3NGhjc1E?oc=5",
-      "source": "集微网",
-      "category": "技术",
-      "published": "2026-11-27",
-      "body_snippet": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 集微网",
-      "_query_boost": 15,
-      "lane": "attend",
-      "signals": [
-        "—"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 - 集微网 深度求索与智谱AI同日发布勇士系列大模型 “海德日志特色”开启AI新竞局 集微网",
+      "summary_cn": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建 - 新浪财经 国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建 新浪财经",
       "ppio_signal": {
         "positive": "（待 AI 填写）",
         "risk": "（待 AI 填写）",
