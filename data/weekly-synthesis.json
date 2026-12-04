@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T22:02:24.397Z",
-  "date": "2026-12-03",
-  "date_label": "2026-12-03",
+  "generated_at": "2026-12-04T01:29:09.561Z",
+  "date": "2026-12-04",
+  "date_label": "2026-12-04",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 1,
     "📜": 0,
-    "⚔️": 1,
-    "💰": 1,
-    "🌏": 2,
-    "🔬": 9
+    "⚔️": 0,
+    "💰": 0,
+    "🌏": 1,
+    "🔬": 8
   },
   "speed_read": {
     "positive": [],
@@ -17,8 +17,8 @@
   },
   "wind_indicators": {
     "policy_heat": 3,
-    "competitor_heat": 3,
-    "capital_heat": 3,
+    "competitor_heat": 2,
+    "capital_heat": 2,
     "overseas_heat": 3,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
@@ -27,7 +27,7 @@
   "item_axes": [
     {
       "id": "1",
-      "title": "印奇出任董事长后，阶跃星辰完成超50亿元",
+      "title": "美国施压，腾讯阿里字节跳动预计一半预算买",
       "policy_axis": 0,
       "competition_axis": 0.7,
       "impact_score": 3,
@@ -51,15 +51,7 @@
     },
     {
       "id": "4",
-      "title": "马斯克宣布 SpaceX Colossu",
-      "policy_axis": 0,
-      "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "5",
-      "title": "国产算力迎新的催化！ DeepSeek开",
+      "title": "Step 5正式发布：造完手机的阶跃星辰",
       "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
@@ -71,10 +63,10 @@
     "delta": 0,
     "components": {
       "policy_tailwind": 8,
-      "competitive_pressure": -6,
-      "capital_sentiment": 5,
+      "competitive_pressure": 0,
+      "capital_sentiment": 0,
       "regulatory_risk": 0,
-      "overseas_headwind": -8
+      "overseas_headwind": -4
     },
     "interpretation": "规则估算，仅供参考"
   },

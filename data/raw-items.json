@@ -1,94 +1,44 @@
 {
-  "generated_at": "2026-12-02T22:02:24.274Z",
+  "generated_at": "2026-12-04T01:29:09.433Z",
   "week": "2026-W49",
   "date_range": {
-    "from": "2026-11-26",
-    "to": "2026-12-03"
+    "from": "2026-11-27",
+    "to": "2026-12-04"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
-      "title": "英伟达叫停东南亚四国服务器发货，中国大模型厂商的三条算力退路承压 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDTjV0U3VTOE55dTBMVFluZGRfNjJDdWFQRmdhRXgtQllqN042aXp4QlZJdTA3T0wtOExnbHk4ZDZsQ0xuTV9NYldZRnFzazZpUXc?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-11-27",
-      "body_snippet": "英伟达叫停东南亚四国服务器发货，中国大模型厂商的三条算力退路承压 虎嗅网",
-      "_query_boost": 0
+      "title": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CNWpqVy10a2Z2bG5TX3RqbHBLclVyRjZ1bUMxcms0MXJ3MkRwRzVnQzJFNXVJY3hQZ2pDbHo5NHVDX1FKLXROTHJhb2tmcmlGVHJpeWJMWHRPUkt5NjcwXw?oc=5",
+      "source": "千家网",
+      "category": "竞品",
+      "published": "2026-12-03",
+      "body_snippet": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 千家网",
+      "_query_boost": 15
     },
     {
       "id": "raw-002",
-      "title": "算力服务行业：全国智算规模超250万PFLOPS 千亿级市场竞争重心向大模型升级_证券要闻 - 中金在线",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bDBiTlFjajZNeVZSeGE4dTFWSmxIaVZwU0FITlQ5Rnp0T2JmT2hDWnBWdTFvSUlTX0tjWTM3N1NRUWZrellTaEFPeHYzYkR4S3BQa1lma0daei1JLW1RSFAwV0NoVXA4SGNWbmVR?oc=5",
-      "source": "中金在线",
-      "category": "政策",
-      "published": "2026-11-30",
-      "body_snippet": "算力服务行业：全国智算规模超250万PFLOPS 千亿级市场竞争重心向大模型升级_证券要闻 中金在线",
-      "_query_boost": 20
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-03",
+      "body_snippet": "",
+      "category": "竞品"
     },
     {
       "id": "raw-003",
-      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
-      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
-      "source": "工信部-新闻",
-      "published": "2026-12-03",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
-      "id": "raw-004",
-      "title": "香港首个“算力+生态”国产智算枢纽落户！商汤携手香港科技园及产业伙伴共建国产智算中心生态联盟 - 人工智能",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIYmhZVF9PbXNmVzhEaExWUlRqVU5UUHl6MVZrb2IzRzdBTlNBYUJ3ZmpFSFZNRjliMVlJMmhwTWxTelZhVmRwSDJwc0ZsOG5hQ2c?oc=5",
-      "source": "人工智能",
-      "category": "政策",
-      "published": "2026-12-01",
-      "body_snippet": "香港首个“算力+生态”国产智算枢纽落户！商汤携手香港科技园及产业伙伴共建国产智算中心生态联盟 人工智能",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-005",
-      "title": "携手构建公正合理的全球人工智能治理体系 - 求是",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9scGZRZmpHVWVnczhZRE5QWWVyU2gwQXhxM3BaTkU1SVVia1NnSWJtUEVKTEJTQUJpWUVPY1JCck1NLWxkOFZ6Rm5HbVgtdmpEcXQ1Y2lsYnRwN0Z6dmJuSHZNQ3pVVlFrVTNGRFYxSXYxWlhlaU1tMzhmQ2k?oc=5",
-      "source": "求是",
-      "category": "政策",
-      "published": "2026-11-27",
-      "body_snippet": "携手构建公正合理的全球人工智能治理体系 求是",
-      "_query_boost": 50
-    },
-    {
-      "id": "raw-006",
-      "title": "全球人工智能治理体系存在哪些短板 - 求是",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUYkVHb1M4amZDZkNZSjNXaWpEbHlXOE1iS0N5WkdJTE5reHdxQTlYNHl4RjlEMWw2aUNlcmZSSEFHUDBxOXFxcmhmdkVJYUUtdjNobWxIUjNwaW03Qk9qYmdkNU1FcFIyRTl1N3Jib0ZjX19KNTktanFfdmQ?oc=5",
-      "source": "求是",
-      "category": "政策",
-      "published": "2026-11-27",
-      "body_snippet": "全球人工智能治理体系存在哪些短板 求是",
-      "_query_boost": 50
-    },
-    {
-      "id": "raw-007",
-      "title": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 - 虎嗅",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQaVVwcUdLcWdLVHNsNldTUVJIZ2hyemY5ODRXYmpYcjhOam9aZlplcUxaZ2NPcm9TMHBzVUc5cnlEY2V1dXpqLUVNOUFIR2pCOUxWOA?oc=5",
-      "source": "虎嗅",
-      "category": "竞品",
-      "published": "2026-11-26",
-      "body_snippet": "印奇出任董事长后，阶跃星辰完成超50亿元B+轮融资并推出3999元智能体手机 虎嗅",
+      "title": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 - chinafocus.news",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQVHZDWXFCMlAyZ1dHNmxuZlZBUWx0dVhwdmo0dUVEcEhiNEFJdm5Ta1dpZGRoX05oc3pFYm1yc1BiOFpUR2lsM19sUTFpcHdTdTBWeGNZZWszNE1zNmNfMkdXc3gtV1lZM0JJVkhRc3FyYkh2ZHNuZUIxNktQRmE5MkVLQkZTUVRGWTc5MHFybEdQUk1FSjFad2hwM0k2bVVaRTNhVDJscXpPSXMxM0g4cFVTY192bF9pYVp4dGxyQXB1Wm9lREtmZ0kwVjI3MTVnUmFGWGFMejM4UXFXSjhrSkc0SVJKZG10NThSUFducVFmZ0IxeHlqNDNNakx0ZkY2dGdCUE05cU9nVnRwRGwwa1JCSThOOHp2OWNJZ1dZU2ZHU3pJNTZ5bVFzOWE1NEt2R3laOTFRSlpYTXJaSnBqNE9BVjBsamw1ZV94WDAwWXdHZk9CY1JWM3BVS21vWEZzaU9JaktHNXByMGQxM1hyTGxKWmJMZmpVZmo4Rkw4YTdqVWV4RkV3VEVFS0VRZUstTHU5ekFoWjJvVU1aOEl6ZjJoa2RWWXZUQ21DQWstdFlsU0JMT0pN?oc=5",
+      "source": "chinafocus.news",
+      "category": "海外",
+      "published": "2026-12-02",
+      "body_snippet": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 chinafocus.news",
       "_query_boost": 25
     },
     {
-      "id": "raw-008",
-      "title": "算力超市，让用户省钱又省心 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0bzV3blRVMmp6VTZ0cWtJblAtZk9ENk5adFVzblFZT3RRY3NjX0hnTVB0YnhpbEkycUtYYjZoRGJ6cENzazI4MmROclBXSndoSnNucFJQTGVXMGVBdnlpQjUxWkFlemZq?oc=5",
-      "source": "中国新闻网",
-      "category": "技术",
-      "published": "2026-12-01",
-      "body_snippet": "算力超市，让用户省钱又省心 中国新闻网",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-009",
+      "id": "raw-004",
       "title": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzSmZlRzNaSlJWRDRrRlBQcGpCXzR1aEMxX0syc1FuX0VTZVRaamhjd2I4UWJfeWxTQS1iR2liTUxNTTU1eGVPd1IxR0VRUVJYUlB3LVd4ZjdZNW5qYlhab0JpMDhtVXNncmhVb202TkN0bFNOd3FwWGlB?oc=5",
       "source": "北京市人民政府门户网站",
@@ -98,7 +48,7 @@
       "_query_boost": 30
     },
     {
-      "id": "raw-010",
+      "id": "raw-005",
       "title": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UcjRhUElpQ2R6Ym9NOHBqcnRFbXY4NFpWUk10cWZRTnVnT3lmYUdhX3VxQlVZemhYY0R3cW5fNDZ1ZVdZRTl0bXo0X252ODFibVY1Yg?oc=5",
       "source": "虎嗅网",
@@ -108,7 +58,7 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-011",
+      "id": "raw-006",
       "title": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ25UbWZZTGVONFhRamhfM0VSUFBEeVI4YWxuMXVMRVkyY2ZVZ2l2VjhheHJMek1XVl93WE55LXN5bHB6bC1nZVVKZnppTkdaV0d2ZE5WZFZtTmJwWGc?oc=5",
       "source": "SEMI大半导体产业网",
@@ -118,33 +68,83 @@
       "_query_boost": 30
     },
     {
-      "id": "raw-012",
-      "title": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 - 早晨报",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92Y3VxalpxU2NRdmVqcllkS2xjenZFd3JUY1hnRDhKZnluV0E0dS1DcGFrb1VnYWZCZmlBM2tWRU5DMkY1azRUREVPVHp5NW1Ea1pSTk5Xc3lCSFZKZUZTQ0w5RWpYX2pyaFA3SA?oc=5",
-      "source": "早晨报",
+      "id": "raw-007",
+      "title": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZdlhmYWdSaXhYRHNYb2ozMHVkcTMwdGo0ZDdOelVZd0NKMkZqRlduOE9lNEVrUURZS3ZqM1NHeWV4Rm9TclJhMnlzc1NYenRlTUUyeUstNm51TlhLdW1WNkttNVYwdUcwYjdz?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-03",
+      "body_snippet": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 联合早报",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-008",
+      "title": "黄仁勋首认英伟达晶片转运中国 被批刻意无视国家安全 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQUjFyYUc4eU5HUmstemlJYkVWQjQ4RW5Zek93ejhCSlB1czJHSGdqbUJlRHBuQjRwNktmeUktYmFRU2VZU1hoVjRfMHNVd3N2WFZBRG5Pejl6QVlTcDhmTTBQdkxVSzdNTnFF?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-02",
+      "body_snippet": "黄仁勋首认英伟达晶片转运中国 被批刻意无视国家安全 联合早报",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-009",
+      "title": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 - 维科号",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MzM2TXhsSnJHQ0hVdHJ2NGJfQVg3RjlZVElZS1VRNU55SVVRWUd2V19OUGFMcjA4N1R1Q3dDek1aTjBsUmRmRTFORVZEOXM?oc=5",
+      "source": "维科号",
+      "category": "竞品",
+      "published": "2026-12-01",
+      "body_snippet": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 维科号",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-010",
+      "title": "算力超市，让用户省钱又省心 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0bzV3blRVMmp6VTZ0cWtJblAtZk9ENk5adFVzblFZT3RRY3NjX0hnTVB0YnhpbEkycUtYYjZoRGJ6cENzazI4MmROclBXSndoSnNucFJQTGVXMGVBdnlpQjUxWkFlemZq?oc=5",
+      "source": "中国新闻网",
+      "category": "技术",
+      "published": "2026-12-01",
+      "body_snippet": "算力超市，让用户省钱又省心 中国新闻网",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-011",
+      "title": "燧原科技携手合作伙伴发布三大成果，国产算力进入“更快、更高、更强”新阶段 - 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTJHSzF3b0dBajc4WldyZGloSzQta0hfa1Q1LW5CM2xqdzFzazdwOVptYTRCRE9CTlpxUEFZbXp5MklCbWlkcTE2bFVBM3lzbVI5MGtpNXJ5Q2NDSWdYYmxTOTR2UmJtMXlDRi1NY3hZRlAzVlV4bHhjTDZqOG10Ql9WMXJNRkU?oc=5",
+      "source": "新浪财经_金融信息服务商",
       "category": "政策",
-      "published": "2026-11-27",
-      "body_snippet": "增人手查走私 出新规限算力 美封堵中企获取先进晶片与算力渠道 早晨报",
-      "_query_boost": 30
+      "published": "2026-11-30",
+      "body_snippet": "燧原科技携手合作伙伴发布三大成果，国产算力进入“更快、更高、更强”新阶段 新浪财经_金融信息服务商",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-012",
+      "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44VS1ZbUVDZ3JJVlVJZEFiem1YZzMzSkRvWThsMmhOM2tKeVd4WnlzWTdRX05hYnRQVGU0dTRaMGdOdVI2SHlORUFvWjlWWkstZDNZUkhjUUU?oc=5",
+      "source": "中国评论",
+      "category": "海外",
+      "published": "2026-11-30",
+      "body_snippet": "AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
+      "_query_boost": 25
     },
     {
       "id": "raw-013",
-      "title": "马斯克宣布 SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电",
-      "url": "https://www.ithome.com/1/035/982.htm",
-      "source": "IT之家",
-      "published": "2026-12-02",
-      "body_snippet": "近万人联手叫板世界首富：当地居民抵制马斯克 AI 数据中心 Colossus 3 落地 / 马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力 / 马斯克：目前 SpaceX 每个月约新增 0.5GW 算力，明年底将提速至每月 1GW",
-      "category": "海外"
+      "title": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tb1RhcUhLMUxVaTVuV1RTbDRGOXY0TW14ZzlNLTMybXhIb0dHTjB3dVY1dTZDekM4ZXhfSUhlRGVIMXoyV0FPSGZQTE9wWjBQ?oc=5",
+      "source": "发现报告",
+      "category": "技术",
+      "published": "2026-11-28",
+      "body_snippet": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
+      "_query_boost": 15
     },
     {
       "id": "raw-014",
-      "title": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdTZrczVIbDJXSUY3cWtBSGQwa0VRVTJRQmxzLXduaWZJU0dwUkU0MEVmYnRhclJVTzdQZEFEWUZPOUtPRTdXMGR4U3ZBYndsSlQyRWl4OFNMRGFUUmxPcEw3Y01SVEJLSG1Va3hhWnRXUQ?oc=5",
-      "source": "新浪财经",
-      "category": "技术",
-      "published": "2026-12-02",
-      "body_snippet": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建 新浪财经",
-      "_query_boost": 20
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source": "TechCrunch",
+      "published": "2026-12-03",
+      "body_snippet": "",
+      "category": "海外"
     },
     {
       "id": "raw-015",
