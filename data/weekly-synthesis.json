@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T01:29:09.561Z",
-  "date": "2026-12-04",
-  "date_label": "2026-12-04",
+  "generated_at": "2026-12-05T08:24:05.208Z",
+  "date": "2026-12-05",
+  "date_label": "2026-12-05",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
-    "🏛️": 1,
+    "🏛️": 0,
     "📜": 0,
-    "⚔️": 0,
-    "💰": 0,
+    "⚔️": 1,
+    "💰": 1,
     "🌏": 1,
-    "🔬": 8
+    "🔬": 6
   },
   "speed_read": {
     "positive": [],
     "risk": []
   },
   "wind_indicators": {
-    "policy_heat": 3,
-    "competitor_heat": 2,
-    "capital_heat": 2,
+    "policy_heat": 2,
+    "competitor_heat": 3,
+    "capital_heat": 3,
     "overseas_heat": 3,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
@@ -27,6 +27,14 @@
   "item_axes": [
     {
       "id": "1",
+      "title": "DeepSeek开源华为昇腾推理代码，单",
+      "policy_axis": 0,
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "2",
       "title": "美国施压，腾讯阿里字节跳动预计一半预算买",
       "policy_axis": 0,
       "competition_axis": 0.7,
@@ -34,23 +42,23 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "2",
-      "title": "国务院关于对外投资的规定_国务院文件_首",
-      "policy_axis": 0.6,
-      "competition_axis": 0.1,
-      "impact_score": 4,
+      "id": "3",
+      "title": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停",
+      "policy_axis": 0,
+      "competition_axis": 0.7,
+      "impact_score": 3,
       "axis_reason": "规则估算"
     },
     {
-      "id": "3",
-      "title": "智谱收购中科加禾 同时落地1GW国产算力",
+      "id": "4",
+      "title": "首个标准发布！光帆成唯一通过信通院智能体",
       "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
       "axis_reason": "规则估算"
     },
     {
-      "id": "4",
+      "id": "5",
       "title": "Step 5正式发布：造完手机的阶跃星辰",
       "policy_axis": 0,
       "competition_axis": 0.1,
@@ -62,9 +70,9 @@
     "score": 55,
     "delta": 0,
     "components": {
-      "policy_tailwind": 8,
-      "competitive_pressure": 0,
-      "capital_sentiment": 0,
+      "policy_tailwind": 0,
+      "competitive_pressure": -6,
+      "capital_sentiment": 5,
       "regulatory_risk": 0,
       "overseas_headwind": -4
     },

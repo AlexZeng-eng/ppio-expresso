@@ -1,15 +1,35 @@
 {
-  "generated_at": "2026-12-04T01:29:09.433Z",
-  "week": "2026-W49",
+  "generated_at": "2026-12-05T08:24:05.095Z",
+  "week": "2026-W50",
   "date_range": {
-    "from": "2026-11-27",
-    "to": "2026-12-04"
+    "from": "2026-11-28",
+    "to": "2026-12-05"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
+      "title": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTmQtcy14ZU9Wbm5mWnlNa1YwRVkzMHlIVmZjQjhtWTJoUFljcG4zT2l0Q3NZamdDZ2ZaMERqU0pjbDRmZWFZbG0ybW93ZEVRSVpqZQ?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-03",
+      "body_snippet": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 虎嗅网",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-002",
+      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
+      "source": "21财经",
+      "category": "竞品",
+      "published": "2026-12-04",
+      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "_query_boost": 20
+    },
+    {
+      "id": "raw-003",
       "title": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CNWpqVy10a2Z2bG5TX3RqbHBLclVyRjZ1bUMxcms0MXJ3MkRwRzVnQzJFNXVJY3hQZ2pDbHo5NHVDX1FKLXROTHJhb2tmcmlGVHJpeWJMWHRPUkt5NjcwXw?oc=5",
       "source": "千家网",
@@ -19,33 +39,13 @@
       "_query_boost": 15
     },
     {
-      "id": "raw-002",
+      "id": "raw-004",
       "title": "Inference startup Baseten raises $3B at $30B valuation",
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "source": "TechCrunch",
       "published": "2026-12-03",
       "body_snippet": "",
       "category": "竞品"
-    },
-    {
-      "id": "raw-003",
-      "title": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 - chinafocus.news",
-      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQVHZDWXFCMlAyZ1dHNmxuZlZBUWx0dVhwdmo0dUVEcEhiNEFJdm5Ta1dpZGRoX05oc3pFYm1yc1BiOFpUR2lsM19sUTFpcHdTdTBWeGNZZWszNE1zNmNfMkdXc3gtV1lZM0JJVkhRc3FyYkh2ZHNuZUIxNktQRmE5MkVLQkZTUVRGWTc5MHFybEdQUk1FSjFad2hwM0k2bVVaRTNhVDJscXpPSXMxM0g4cFVTY192bF9pYVp4dGxyQXB1Wm9lREtmZ0kwVjI3MTVnUmFGWGFMejM4UXFXSjhrSkc0SVJKZG10NThSUFducVFmZ0IxeHlqNDNNakx0ZkY2dGdCUE05cU9nVnRwRGwwa1JCSThOOHp2OWNJZ1dZU2ZHU3pJNTZ5bVFzOWE1NEt2R3laOTFRSlpYTXJaSnBqNE9BVjBsamw1ZV94WDAwWXdHZk9CY1JWM3BVS21vWEZzaU9JaktHNXByMGQxM1hyTGxKWmJMZmpVZmo4Rkw4YTdqVWV4RkV3VEVFS0VRZUstTHU5ekFoWjJvVU1aOEl6ZjJoa2RWWXZUQ21DQWstdFlsU0JMT0pN?oc=5",
-      "source": "chinafocus.news",
-      "category": "海外",
-      "published": "2026-12-02",
-      "body_snippet": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 chinafocus.news",
-      "_query_boost": 25
-    },
-    {
-      "id": "raw-004",
-      "title": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzSmZlRzNaSlJWRDRrRlBQcGpCXzR1aEMxX0syc1FuX0VTZVRaamhjd2I4UWJfeWxTQS1iR2liTUxNTTU1eGVPd1IxR0VRUVJYUlB3LVd4ZjdZNW5qYlhab0JpMDhtVXNncmhVb202TkN0bFNOd3FwWGlB?oc=5",
-      "source": "北京市人民政府门户网站",
-      "category": "监管",
-      "published": "2026-11-30",
-      "body_snippet": "国务院关于对外投资的规定_国务院文件_首都之窗 北京市人民政府门户网站",
-      "_query_boost": 30
     },
     {
       "id": "raw-005",
@@ -59,36 +59,45 @@
     },
     {
       "id": "raw-006",
-      "title": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ25UbWZZTGVONFhRamhfM0VSUFBEeVI4YWxuMXVMRVkyY2ZVZ2l2VjhheHJMek1XVl93WE55LXN5bHB6bC1nZVVKZnppTkdaV0d2ZE5WZFZtTmJwWGc?oc=5",
-      "source": "SEMI大半导体产业网",
-      "category": "竞品",
-      "published": "2026-11-28",
-      "body_snippet": "智谱收购中科加禾 同时落地1GW国产算力中心 SEMI大半导体产业网",
-      "_query_boost": 30
+      "title": "上海公安通过科技赋能精细分配通行资源 智能体治堵为“车多路少”开良方",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261205/34eb41caa34048fab6c1dc9cdfd4af05.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-05",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-007",
-      "title": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZdlhmYWdSaXhYRHNYb2ozMHVkcTMwdGo0ZDdOelVZd0NKMkZqRlduOE9lNEVrUURZS3ZqM1NHeWV4Rm9TclJhMnlzc1NYenRlTUUyeUstNm51TlhLdW1WNkttNVYwdUcwYjdz?oc=5",
+      "title": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWakZDSEcyMVZXbHdyWGNPX1RwYnJtV194eG85d3VudC1RVW83UnVYN3dWZUU5dlAxZUp2bk43Smt0d3RTT3hOaWZJdF9mYndBbXJwd2t6bTJnTkZzWDdxaHZuNkUyQmIybWJV?oc=5",
       "source": "联合早报",
       "category": "海外",
-      "published": "2026-12-03",
-      "body_snippet": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 联合早报",
+      "published": "2026-12-04",
+      "body_snippet": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 联合早报",
       "_query_boost": 0
     },
     {
       "id": "raw-008",
-      "title": "黄仁勋首认英伟达晶片转运中国 被批刻意无视国家安全 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQUjFyYUc4eU5HUmstemlJYkVWQjQ4RW5Zek93ejhCSlB1czJHSGdqbUJlRHBuQjRwNktmeUktYmFRU2VZU1hoVjRfMHNVd3N2WFZBRG5Pejl6QVlTcDhmTTBQdkxVSzdNTnFF?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-02",
-      "body_snippet": "黄仁勋首认英伟达晶片转运中国 被批刻意无视国家安全 联合早报",
-      "_query_boost": 0
+      "title": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBULTI1S0tmYUdXaVl5Um56SGJEMFdmSnc2dVNHd0plZ1E3My0tdGR2T2hpMlljTEhJSDloY0xJcnJweHpPMkZYbW1pWEppdjl4LXRGMzdwd2V0NGpuOVV0cTRMNFZPX0JvZ01VNmJuNzlPWnFsd2VQZFM2emE5TUk?oc=5",
+      "source": "新浪财经",
+      "category": "监管",
+      "published": "2026-12-03",
+      "body_snippet": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 新浪财经",
+      "_query_boost": 20
     },
     {
       "id": "raw-009",
+      "title": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 - chinafocus.news",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQVHZDWXFCMlAyZ1dHNmxuZlZBUWx0dVhwdmo0dUVEcEhiNEFJdm5Ta1dpZGRoX05oc3pFYm1yc1BiOFpUR2lsM19sUTFpcHdTdTBWeGNZZWszNE1zNmNfMkdXc3gtV1lZM0JJVkhRc3FyYkh2ZHNuZUIxNktQRmE5MkVLQkZTUVRGWTc5MHFybEdQUk1FSjFad2hwM0k2bVVaRTNhVDJscXpPSXMxM0g4cFVTY192bF9pYVp4dGxyQXB1Wm9lREtmZ0kwVjI3MTVnUmFGWGFMejM4UXFXSjhrSkc0SVJKZG10NThSUFducVFmZ0IxeHlqNDNNakx0ZkY2dGdCUE05cU9nVnRwRGwwa1JCSThOOHp2OWNJZ1dZU2ZHU3pJNTZ5bVFzOWE1NEt2R3laOTFRSlpYTXJaSnBqNE9BVjBsamw1ZV94WDAwWXdHZk9CY1JWM3BVS21vWEZzaU9JaktHNXByMGQxM1hyTGxKWmJMZmpVZmo4Rkw4YTdqVWV4RkV3VEVFS0VRZUstTHU5ekFoWjJvVU1aOEl6ZjJoa2RWWXZUQ21DQWstdFlsU0JMT0pN?oc=5",
+      "source": "chinafocus.news",
+      "category": "海外",
+      "published": "2026-12-02",
+      "body_snippet": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 chinafocus.news",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-010",
       "title": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 - 维科号",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MzM2TXhsSnJHQ0hVdHJ2NGJfQVg3RjlZVElZS1VRNU55SVVRWUd2V19OUGFMcjA4N1R1Q3dDek1aTjBsUmRmRTFORVZEOXM?oc=5",
       "source": "维科号",
@@ -96,16 +105,6 @@
       "published": "2026-12-01",
       "body_snippet": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 维科号",
       "_query_boost": 25
-    },
-    {
-      "id": "raw-010",
-      "title": "算力超市，让用户省钱又省心 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0bzV3blRVMmp6VTZ0cWtJblAtZk9ENk5adFVzblFZT3RRY3NjX0hnTVB0YnhpbEkycUtYYjZoRGJ6cENzazI4MmROclBXSndoSnNucFJQTGVXMGVBdnlpQjUxWkFlemZq?oc=5",
-      "source": "中国新闻网",
-      "category": "技术",
-      "published": "2026-12-01",
-      "body_snippet": "算力超市，让用户省钱又省心 中国新闻网",
-      "_query_boost": 0
     },
     {
       "id": "raw-011",
@@ -120,7 +119,7 @@
     {
       "id": "raw-012",
       "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44VS1ZbUVDZ3JJVlVJZEFiem1YZzMzSkRvWThsMmhOM2tKeVd4WnlzWTdRX05hYnRQVGU0dTRaMGdOdVI2SHlORUFvWjlWWkstZDNZUkhjUUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QYUpZRXZyYjBQQjJiVnBLMThHY2xTVG1tMThsWlFicTlaZmJVcmZVcVpUbm5lelpmZGR4d3NxallOTzlWcmZhZndrSGNfOE9CbDhjSHJTdUpRM0F4dkZFZXFPemNDQ2YtYlhlWndn?oc=5",
       "source": "中国评论",
       "category": "海外",
       "published": "2026-11-30",
@@ -129,30 +128,29 @@
     },
     {
       "id": "raw-013",
-      "title": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tb1RhcUhLMUxVaTVuV1RTbDRGOXY0TW14ZzlNLTMybXhIb0dHTjB3dVY1dTZDekM4ZXhfSUhlRGVIMXoyV0FPSGZQTE9wWjBQ?oc=5",
-      "source": "发现报告",
-      "category": "技术",
-      "published": "2026-11-28",
-      "body_snippet": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
-      "_query_boost": 15
+      "title": "上海体育产业增加值突破1100亿元 体育消费需求正发生变化 服务型消费成为体育产业新增长点",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261204/f0afcea2d5b8497589ef8de4c437f1e0.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-04",
+      "body_snippet": "",
+      "category": "资本"
     },
     {
       "id": "raw-014",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "published": "2026-12-03",
-      "body_snippet": "",
-      "category": "海外"
-    },
-    {
-      "id": "raw-015",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "source": "NVIDIA Blog",
       "published": "2026-12-01",
       "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-015",
+      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
+      "url": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/",
+      "source": "ServeTheHome",
+      "published": "2026-12-03",
+      "body_snippet": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space / ServeTheHome",
       "category": "技术"
     }
   ]

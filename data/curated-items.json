@@ -1,14 +1,65 @@
 {
-  "generated_at": "2026-12-04T01:29:09.524Z",
-  "week": "2026-W49",
+  "generated_at": "2026-12-05T08:24:05.177Z",
+  "week": "2026-W50",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 10,
-  "attend_count": 4,
-  "silent_count": 6,
+  "total_curated": 9,
+  "attend_count": 5,
+  "silent_count": 4,
   "items": [
     {
       "id": "raw-001",
+      "title": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTmQtcy14ZU9Wbm5mWnlNa1YwRVkzMHlIVmZjQjhtWTJoUFljcG4zT2l0Q3NZamdDZ2ZaMERqU0pjbDRmZWFZbG0ybW93ZEVRSVpqZQ?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-03",
+      "body_snippet": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 虎嗅网",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网 DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 虎嗅网",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-002",
+      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
+      "source": "21财经",
+      "category": "竞品",
+      "published": "2026-12-04",
+      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "_query_boost": 20,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经 “国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-003",
       "title": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CNWpqVy10a2Z2bG5TX3RqbHBLclVyRjZ1bUMxcms0MXJ3MkRwRzVnQzJFNXVJY3hQZ2pDbHo5NHVDX1FKLXROTHJhb2tmcmlGVHJpeWJMWHRPUkt5NjcwXw?oc=5",
       "source": "千家网",
@@ -27,34 +78,6 @@
         "c3"
       ],
       "summary_cn": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网 美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 千家网",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-004",
-      "title": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzSmZlRzNaSlJWRDRrRlBQcGpCXzR1aEMxX0syc1FuX0VTZVRaamhjd2I4UWJfeWxTQS1iR2liTUxNTTU1eGVPd1IxR0VRUVJYUlB3LVd4ZjdZNW5qYlhab0JpMDhtVXNncmhVb202TkN0bFNOd3FwWGlB?oc=5",
-      "source": "北京市人民政府门户网站",
-      "category": "监管",
-      "published": "2026-11-30",
-      "body_snippet": "国务院关于对外投资的规定_国务院文件_首都之窗 北京市人民政府门户网站",
-      "_query_boost": 30,
-      "lane": "attend",
-      "signals": [
-        "🏛️"
-      ],
-      "is_deep_read": true,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "国务院关于对外投资的规定_国务院文件_首都之窗 - 北京市人民政府门户网站 国务院关于对外投资的规定_国务院文件_首都之窗 北京市人民政府门户网站",
       "ppio_signal": {
         "positive": "（待 AI 填写）",
         "risk": "（待 AI 填写）",
@@ -88,17 +111,18 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-006",
-      "title": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ25UbWZZTGVONFhRamhfM0VSUFBEeVI4YWxuMXVMRVkyY2ZVZ2l2VjhheHJMek1XVl93WE55LXN5bHB6bC1nZVVKZnppTkdaV0d2ZE5WZFZtTmJwWGc?oc=5",
-      "source": "SEMI大半导体产业网",
-      "category": "竞品",
-      "published": "2026-11-28",
-      "body_snippet": "智谱收购中科加禾 同时落地1GW国产算力中心 SEMI大半导体产业网",
-      "_query_boost": 30,
+      "id": "raw-007",
+      "title": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWakZDSEcyMVZXbHdyWGNPX1RwYnJtV194eG85d3VudC1RVW83UnVYN3dWZUU5dlAxZUp2bk43Smt0d3RTT3hOaWZJdF9mYndBbXJwd2t6bTJnTkZzWDdxaHZuNkUyQmIybWJV?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-04",
+      "body_snippet": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 联合早报",
+      "_query_boost": 0,
       "lane": "attend",
       "signals": [
-        "🔬"
+        "⚔️",
+        "💰"
       ],
       "is_deep_read": false,
       "compass_triggered": [
@@ -106,7 +130,7 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "智谱收购中科加禾 同时落地1GW国产算力中心 - SEMI大半导体产业网 智谱收购中科加禾 同时落地1GW国产算力中心 SEMI大半导体产业网",
+      "summary_cn": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 - 联合早报 陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 联合早报",
       "ppio_signal": {
         "positive": "（待 AI 填写）",
         "risk": "（待 AI 填写）",
@@ -116,17 +140,17 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-007",
-      "title": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZdlhmYWdSaXhYRHNYb2ozMHVkcTMwdGo0ZDdOelVZd0NKMkZqRlduOE9lNEVrUURZS3ZqM1NHeWV4Rm9TclJhMnlzc1NYenRlTUUyeUstNm51TlhLdW1WNkttNVYwdUcwYjdz?oc=5",
-      "source": "联合早报",
-      "category": "海外",
+      "id": "raw-008",
+      "title": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBULTI1S0tmYUdXaVl5Um56SGJEMFdmSnc2dVNHd0plZ1E3My0tdGR2T2hpMlljTEhJSDloY0xJcnJweHpPMkZYbW1pWEppdjl4LXRGMzdwd2V0NGpuOVV0cTRMNFZPX0JvZ01VNmJuNzlPWnFsd2VQZFM2emE5TUk?oc=5",
+      "source": "新浪财经",
+      "category": "监管",
       "published": "2026-12-03",
-      "body_snippet": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 联合早报",
-      "_query_boost": 0,
-      "lane": "silent",
+      "body_snippet": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 新浪财经",
+      "_query_boost": 20,
+      "lane": "attend",
       "signals": [
-        "🔬"
+        "—"
       ],
       "is_deep_read": false,
       "compass_triggered": [
@@ -134,12 +158,17 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "DeepSeek公开华为晶片推理数据 国产算力商业化提速 - 联合早报 DeepSeek公开华为晶片推理数据 国产算力商业化提速 联合早报",
-      "ppio_signal": null,
+      "summary_cn": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 - 新浪财经 首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 新浪财经",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
       "_classified_by": "rule"
     },
     {
-      "id": "raw-009",
+      "id": "raw-010",
       "title": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 - 维科号",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MzM2TXhsSnJHQ0hVdHJ2NGJfQVg3RjlZVElZS1VRNU55SVVRWUd2V19OUGFMcjA4N1R1Q3dDek1aTjBsUmRmRTFORVZEOXM?oc=5",
       "source": "维科号",
@@ -164,29 +193,6 @@
         "beneficiaries": "（待 AI 填写）",
         "pressure_parties": "（待 AI 填写）"
       },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-010",
-      "title": "算力超市，让用户省钱又省心 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0bzV3blRVMmp6VTZ0cWtJblAtZk9ENk5adFVzblFZT3RRY3NjX0hnTVB0YnhpbEkycUtYYjZoRGJ6cENzazI4MmROclBXSndoSnNucFJQTGVXMGVBdnlpQjUxWkFlemZq?oc=5",
-      "source": "中国新闻网",
-      "category": "技术",
-      "published": "2026-12-01",
-      "body_snippet": "算力超市，让用户省钱又省心 中国新闻网",
-      "_query_boost": 0,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "算力超市，让用户省钱又省心 - 中国新闻网 算力超市，让用户省钱又省心 中国新闻网",
-      "ppio_signal": null,
       "_classified_by": "rule"
     },
     {
@@ -215,7 +221,7 @@
     {
       "id": "raw-012",
       "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44VS1ZbUVDZ3JJVlVJZEFiem1YZzMzSkRvWThsMmhOM2tKeVd4WnlzWTdRX05hYnRQVGU0dTRaMGdOdVI2SHlORUFvWjlWWkstZDNZUkhjUUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QYUpZRXZyYjBQQjJiVnBLMThHY2xTVG1tMThsWlFicTlaZmJVcmZVcVpUbm5lelpmZGR4d3NxallOTzlWcmZhZndrSGNfOE9CbDhjSHJTdUpRM0F4dkZFZXFPemNDQ2YtYlhlWndn?oc=5",
       "source": "中国评论",
       "category": "海外",
       "published": "2026-11-30",
@@ -232,29 +238,6 @@
         "c3"
       ],
       "summary_cn": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论 AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-013",
-      "title": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tb1RhcUhLMUxVaTVuV1RTbDRGOXY0TW14ZzlNLTMybXhIb0dHTjB3dVY1dTZDekM4ZXhfSUhlRGVIMXoyV0FPSGZQTE9wWjBQ?oc=5",
-      "source": "发现报告",
-      "category": "技术",
-      "published": "2026-11-28",
-      "body_snippet": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
-      "_query_boost": 15,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "国金证券:《计算机行业国产算力加速期研报｜投资分析》 - 发现报告 国金证券:《计算机行业国产算力加速期研报｜投资分析》 发现报告",
       "ppio_signal": null,
       "_classified_by": "rule"
     }
