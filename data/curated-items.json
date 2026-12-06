@@ -1,14 +1,59 @@
 {
-  "generated_at": "2026-12-05T08:24:05.177Z",
+  "generated_at": "2026-12-06T08:07:42.868Z",
   "week": "2026-W50",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 9,
-  "attend_count": 5,
-  "silent_count": 4,
+  "total_curated": 7,
+  "attend_count": 4,
+  "silent_count": 3,
   "items": [
     {
-      "id": "raw-001",
+      "id": "raw-002",
+      "title": "配套免租、算力、大厂资源 徐汇8个OPC社区集聚创业者超1700人 服务“年轻的事业” 更重要的是强“信心”",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261206/882ac8d612cd4cedab6d23ffd104d3fe.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-06",
+      "body_snippet": "",
+      "category": "技术",
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "配套免租、算力、大厂资源 徐汇8个OPC社区集聚创业者超1700人 服务“年轻的事业” 更重要的是强“信心” ",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-003",
+      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
+      "source": "21财经",
+      "category": "竞品",
+      "published": "2026-12-04",
+      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "_query_boost": 20,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经 “国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-004",
       "title": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTmQtcy14ZU9Wbm5mWnlNa1YwRVkzMHlIVmZjQjhtWTJoUFljcG4zT2l0Q3NZamdDZ2ZaMERqU0pjbDRmZWFZbG0ybW93ZEVRSVpqZQ?oc=5",
       "source": "虎嗅网",
@@ -36,30 +81,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-002",
-      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
-      "source": "21财经",
-      "category": "竞品",
-      "published": "2026-12-04",
-      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
-      "_query_boost": 20,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经 “国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-003",
+      "id": "raw-005",
       "title": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CNWpqVy10a2Z2bG5TX3RqbHBLclVyRjZ1bUMxcms0MXJ3MkRwRzVnQzJFNXVJY3hQZ2pDbHo5NHVDX1FKLXROTHJhb2tmcmlGVHJpeWJMWHRPUkt5NjcwXw?oc=5",
       "source": "千家网",
@@ -87,7 +109,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-005",
+      "id": "raw-007",
       "title": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UcjRhUElpQ2R6Ym9NOHBqcnRFbXY4NFpWUk10cWZRTnVnT3lmYUdhX3VxQlVZemhYY0R3cW5fNDZ1ZVdZRTl0bXo0X252ODFibVY1Yg?oc=5",
       "source": "虎嗅网",
@@ -111,7 +133,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-007",
+      "id": "raw-011",
       "title": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 - 联合早报",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWakZDSEcyMVZXbHdyWGNPX1RwYnJtV194eG85d3VudC1RVW83UnVYN3dWZUU5dlAxZUp2bk43Smt0d3RTT3hOaWZJdF9mYndBbXJwd2t6bTJnTkZzWDdxaHZuNkUyQmIybWJV?oc=5",
       "source": "联合早报",
@@ -140,35 +162,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-008",
-      "title": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBULTI1S0tmYUdXaVl5Um56SGJEMFdmSnc2dVNHd0plZ1E3My0tdGR2T2hpMlljTEhJSDloY0xJcnJweHpPMkZYbW1pWEppdjl4LXRGMzdwd2V0NGpuOVV0cTRMNFZPX0JvZ01VNmJuNzlPWnFsd2VQZFM2emE5TUk?oc=5",
-      "source": "新浪财经",
-      "category": "监管",
-      "published": "2026-12-03",
-      "body_snippet": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 新浪财经",
-      "_query_boost": 20,
-      "lane": "attend",
-      "signals": [
-        "—"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 - 新浪财经 首个标准发布！光帆成唯一通过信通院智能体原生操作系统评估认证企业 新浪财经",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-010",
+      "id": "raw-013",
       "title": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 - 维科号",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MzM2TXhsSnJHQ0hVdHJ2NGJfQVg3RjlZVElZS1VRNU55SVVRWUd2V19OUGFMcjA4N1R1Q3dDek1aTjBsUmRmRTFORVZEOXM?oc=5",
       "source": "维科号",
@@ -193,52 +187,6 @@
         "beneficiaries": "（待 AI 填写）",
         "pressure_parties": "（待 AI 填写）"
       },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-011",
-      "title": "燧原科技携手合作伙伴发布三大成果，国产算力进入“更快、更高、更强”新阶段 - 新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTJHSzF3b0dBajc4WldyZGloSzQta0hfa1Q1LW5CM2xqdzFzazdwOVptYTRCRE9CTlpxUEFZbXp5MklCbWlkcTE2bFVBM3lzbVI5MGtpNXJ5Q2NDSWdYYmxTOTR2UmJtMXlDRi1NY3hZRlAzVlV4bHhjTDZqOG10Ql9WMXJNRkU?oc=5",
-      "source": "新浪财经_金融信息服务商",
-      "category": "政策",
-      "published": "2026-11-30",
-      "body_snippet": "燧原科技携手合作伙伴发布三大成果，国产算力进入“更快、更高、更强”新阶段 新浪财经_金融信息服务商",
-      "_query_boost": 25,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "燧原科技携手合作伙伴发布三大成果，国产算力进入“更快、更高、更强”新阶段 - 新浪财经_金融信息服务商 燧原科技携手合作伙伴发布三大成果，国产算力进入“更快、更",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-012",
-      "title": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QYUpZRXZyYjBQQjJiVnBLMThHY2xTVG1tMThsWlFicTlaZmJVcmZVcVpUbm5lelpmZGR4d3NxallOTzlWcmZhZndrSGNfOE9CbDhjSHJTdUpRM0F4dkZFZXFPemNDQ2YtYlhlWndn?oc=5",
-      "source": "中国评论",
-      "category": "海外",
-      "published": "2026-11-30",
-      "body_snippet": "AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
-      "_query_boost": 25,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "AI主权视角下算力跨境流动安全风险及其敏捷治理 - 中国评论 AI主权视角下算力跨境流动安全风险及其敏捷治理 中国评论",
-      "ppio_signal": null,
       "_classified_by": "rule"
     }
   ]
