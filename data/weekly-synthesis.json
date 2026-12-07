@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T08:07:42.895Z",
-  "date": "2026-12-06",
-  "date_label": "2026-12-06",
+  "generated_at": "2026-12-07T08:55:13.262Z",
+  "date": "2026-12-07",
+  "date_label": "2026-12-07",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 0,
-    "📜": 0,
-    "⚔️": 1,
-    "💰": 1,
+    "📜": 1,
+    "⚔️": 0,
+    "💰": 0,
     "🌏": 1,
-    "🔬": 5
+    "🔬": 8
   },
   "speed_read": {
     "positive": [],
@@ -17,8 +17,8 @@
   },
   "wind_indicators": {
     "policy_heat": 2,
-    "competitor_heat": 3,
-    "capital_heat": 3,
+    "competitor_heat": 2,
+    "capital_heat": 2,
     "overseas_heat": 3,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
@@ -27,6 +27,22 @@
   "item_axes": [
     {
       "id": "1",
+      "title": "中国AI企业智谱被指靠英伟达晶片训练模型",
+      "policy_axis": -0.5,
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "2",
+      "title": "豪赌数据中心，日本算力扩张遭遇三大难题：",
+      "policy_axis": 0,
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "3",
       "title": "DeepSeek开源华为昇腾推理代码，单",
       "policy_axis": 0,
       "competition_axis": 0.1,
@@ -34,7 +50,7 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "2",
+      "id": "4",
       "title": "美国施压，腾讯阿里字节跳动预计一半预算买",
       "policy_axis": 0,
       "competition_axis": 0.7,
@@ -42,17 +58,9 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "3",
-      "title": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
-      "impact_score": 3,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "4",
-      "title": "Step 5正式发布：造完手机的阶跃星辰",
-      "policy_axis": 0,
+      "id": "5",
+      "title": "行云科技(300209.SZ)：公司海外",
+      "policy_axis": -0.5,
       "competition_axis": 0.1,
       "impact_score": 2,
       "axis_reason": "规则估算"
@@ -63,9 +71,9 @@
     "delta": 0,
     "components": {
       "policy_tailwind": 0,
-      "competitive_pressure": -6,
-      "capital_sentiment": 5,
-      "regulatory_risk": 0,
+      "competitive_pressure": 0,
+      "capital_sentiment": 0,
+      "regulatory_risk": -5,
       "overseas_headwind": -4
     },
     "interpretation": "规则估算，仅供参考"

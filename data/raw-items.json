@@ -1,24 +1,64 @@
 {
-  "generated_at": "2026-12-06T08:07:42.812Z",
+  "generated_at": "2026-12-07T08:55:13.163Z",
   "week": "2026-W50",
   "date_range": {
-    "from": "2026-11-29",
-    "to": "2026-12-06"
+    "from": "2026-11-30",
+    "to": "2026-12-07"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
+      "title": "中国AI企业智谱被指靠英伟达晶片训练模型 美议员拟收紧出口管制 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LenNDQUI5WHpkUm43UEgxVHVWeUdLdnIyQjhRYVNvd3ZYNVFZTjBQWlA3RVRDcHVXcGc5OHBwbGtIRm1IaVBpQ1hEcTlhUHNaZUZUSEt0ZGdpRlpBLUxyV2hWVFNHNjdjU2Zj?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-06",
+      "body_snippet": "中国AI企业智谱被指靠英伟达晶片训练模型 美议员拟收紧出口管制 联合早报",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-002",
+      "title": "Epoch AI报告称华为2030年前难以追平英伟达AI算力，但中国模型差距约7个月 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QT3dhTkt6QkZBeFdWTUZzYllDbUhqV2t3M19uU2JfNVFFZlZtOWNRRlltVjhhczdlbzFtYzJZQ08wZXV1WVFMbjZLanNhMTg3Ty1MUQ?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-07",
+      "body_snippet": "Epoch AI报告称华为2030年前难以追平英伟达AI算力，但中国模型差距约7个月 虎嗅网",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-003",
+      "title": "不足5%！欧洲AI算力全球占比悬殊，德拉吉呼吁欧洲大规模建设AI数据中心 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiswpBVV95cUxOR2hGU1ljZjVaWHJhN0NBN1JVdnV5R3FhRVlKTjVIcEc5dm1wTFVSYkF4SE1mUzZGSFVFR0p4VGlKQnBPS3VUNmVELTVkNXgzUmNEVGtwd1JlSDBnVzJ4dWhCUjBTNlY4TUtUUmx1UFRFUWJzcnlzUVk4Wmx3dFJMLU92UjVmTW9xTXphWkxCX1BweFY0VHZsQlIxTUMzNnpmVzRVTmROZ3VSUG9lUDJmOUMxUHhFaFF4ZVJSbXBJUVktakZMZUpTTXp4ZjREdExTaXp6TkRCZXlzVDJzMWY2RUlsckhsLXJEcllQSlNfb19MRXRZNy1NYkFEYW1fMHFtU1A1dDRkWGRPejg3WGZKUGRCR1dCMVRyV1NQV1BDTUpFN2lWTTBfcEVKTHV1N2o2ZDE0NWRlQTRRMVlzemhQLThmemV1VVF6R0diN24yNEk0aFBDX19ZeFNac2xzVWRNejJzc3dwQ0Jpa2YzUHJzdTJWTGJfZFlZX190OFI2MUszcHFPY1VpTU0zRS1vam5Mc0lsM3YwQzgyZjVGU055aUN6ZGc4T051dUp0YUg1c1pYRGFNQ2ZyTmdvTVVRWHVySDdUbkwtNk5NNXhZaGpDOEowdWhvVEhuVGJwWHFrOGF3bHhYajJfalR5ZVBqU1ZrNENvaTR5V0lTcjlCUTFwQkNJWWhkcjQ1a1lxMTJpSllCRWJiNnRrYnBBZkUxd0pJVXpJcmVPSTh1Zk9adHBZRVlha0lLbWROUVlXX2w0Y0M0cVNGZzVCd2lQRU1IZEtSNzN2alhNeW5KWl9rRVFvMkJhWU9SMTZ0c1NpZ2xvYW4wb2dzeC1xZTlxV0MxVWRlVEhYQVFJdWhUenQ4M3U2bXNhc0Rkb3FzbmRvWk0zV0hWTFN5eXdELVNGUEwzMzRwUHQtY1NGdEl6VVBGUkdnd3dkTzNsV1F2NHgtMjBnZUZSRG5iYkVCSWdMYjBlYkJMLVRjSlJvM1dGU0txRTRSd0lfMmQ3YWhObE5KZ3ozbHlnMDV2UHQ5UmoxRUxiZ1FxNDB6MnVvX3hqNWN2aGZKUkRhSlM4aE5tcm1wM2w1LUVCcVp1LXhEdVl0YUhLSlJ2aHIwX3ZGdkFBTnJmdEZCX0JxYk5kbHFWV1JzajByOUhRN3N1U2ZKVmREeUxmekdOaHdhTEhWQTJKRDZJd2VOY2Y4dUtFVEQtTWlmc3FWd1pOeWpOMV85TjZXZUI0NGpQWHBfVFRaSDNmMW9jNEZCOG1BcVNNSmhpbWZLMUR0U09RSFlTWGcxX2dyQ1AwTzJfaEgwRWVBZUpBQjNHdy1PeWk3dEg5TG9obzQyaThZVW5paVlSUzh1QnduMlkyRUVxaUloUEZLLWlNSXNQNldhM0lFeW56R3hGRGdYaVoxZ0k4UTRsTE9WaTVZQlNfNFQzOUZqd1FDN014NTFqdUR0Q055eUFaUEc5RlYxWXlqcHNGQXJybmJOck42amtyNmprNHhtdzJNVEhLbjRZcXE1UjlBN0hoZzFhMTNQNmFJelJMSWFZTjdSSHNieXo4cGdxTHlmZm9oNmJGaGNqaGtWZEw2UU8wZUZQZHRfWTlRUmlFM2Fnck1VSnNqenBfR21iZWtpWmVhRFlYVDhsUHh6Vlo5cm1kZjFPZ2RmaDc1MDd0anBtaEdvRHgxMGU4Z0RzWk5ybXZsRXQ0Uk1NbnVuNUluYTc1R0l2MkUwdVROMTlfUy10WWRJZHc4QVVjUXNILXpZdG01ZUdxM0hLeGstbm1Vdw?oc=5",
+      "source": "新浪财经",
+      "category": "海外",
+      "published": "2026-12-05",
+      "body_snippet": "不足5%！欧洲AI算力全球占比悬殊，德拉吉呼吁欧洲大规模建设AI数据中心 新浪财经",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-004",
       "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
       "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
       "source": "工信部-新闻",
-      "published": "2026-12-06",
+      "published": "2026-12-07",
       "body_snippet": "",
       "category": "技术"
     },
     {
-      "id": "raw-002",
+      "id": "raw-005",
+      "title": "豪赌数据中心，日本算力扩张遭遇三大难题：成本全球最贵、劳动力短缺、居民抗议 - 时代财经",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUVheEViUzA1WHhUU21mU28zZzQ5MDAxejVfZGlQTFZwR2gwaUpPZkJOQjdhbXpUWU9xM0o5VVNPaUpnejhiSzBra1dUU2F3a0t4ZWZEWlN3dzVHc1FKcWZIS2dLRkx5ZnFvU1RkTndwRFYxLTk1bTY0U0NkWDVEcEM5YWtWLVFHUFhtR2ptZnY?oc=5",
+      "source": "时代财经",
+      "category": "海外",
+      "published": "2026-12-02",
+      "body_snippet": "豪赌数据中心，日本算力扩张遭遇三大难题：成本全球最贵、劳动力短缺、居民抗议 时代财经",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-006",
       "title": "配套免租、算力、大厂资源 徐汇8个OPC社区集聚创业者超1700人 服务“年轻的事业” 更重要的是强“信心”",
       "url": "https://www.shanghai.gov.cn/nw4411/20261206/882ac8d612cd4cedab6d23ffd104d3fe.html",
       "source": "上海市政府-动态",
@@ -27,17 +67,7 @@
       "category": "技术"
     },
     {
-      "id": "raw-003",
-      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
-      "source": "21财经",
-      "category": "竞品",
-      "published": "2026-12-04",
-      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-004",
+      "id": "raw-007",
       "title": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTmQtcy14ZU9Wbm5mWnlNa1YwRVkzMHlIVmZjQjhtWTJoUFljcG4zT2l0Q3NZamdDZ2ZaMERqU0pjbDRmZWFZbG0ybW93ZEVRSVpqZQ?oc=5",
       "source": "虎嗅网",
@@ -47,7 +77,17 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-005",
+      "id": "raw-008",
+      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
+      "source": "21财经",
+      "category": "竞品",
+      "published": "2026-12-04",
+      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "_query_boost": 20
+    },
+    {
+      "id": "raw-009",
       "title": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CNWpqVy10a2Z2bG5TX3RqbHBLclVyRjZ1bUMxcms0MXJ3MkRwRzVnQzJFNXVJY3hQZ2pDbHo5NHVDX1FKLXROTHJhb2tmcmlGVHJpeWJMWHRPUkt5NjcwXw?oc=5",
       "source": "千家网",
@@ -57,80 +97,42 @@
       "_query_boost": 15
     },
     {
-      "id": "raw-006",
-      "title": "“六张网”背后的资金密码 财政加大投入力度 工程建设加力提效 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mZlFOMlNKSlM1S3FfMFhOUm9pcGpGTmdqN2Y1dVBZTDhTVUE3dUg4X3lZZTdoS1MxQU5fTHBoVE9RR0ZENWxHZ3hITjNZT2gtVkJWeFRvWnRvT0UycjZhc3FuWFR6WmNEZjVqY0taVmJrVEsweGtCdQ?oc=5",
-      "source": "央视网",
-      "category": "政策",
-      "published": "2026-12-05",
-      "body_snippet": "“六张网”背后的资金密码 财政加大投入力度 工程建设加力提效 央视网",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-007",
-      "title": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UcjRhUElpQ2R6Ym9NOHBqcnRFbXY4NFpWUk10cWZRTnVnT3lmYUdhX3VxQlVZemhYY0R3cW5fNDZ1ZVdZRTl0bXo0X252ODFibVY1Yg?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-11-30",
-      "body_snippet": "广州车展智驾芯片集中亮相背后：16纳米以下出口管制收紧，2027年中国智驾面临算力供应链减速带 虎嗅网",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-008",
-      "title": "高等教育国际论坛年会开幕 共议新科技革命时代大学人才培养",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261206/478fe74daa1c4fb99bb828490a40aa9b.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-06",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
-      "id": "raw-009",
-      "title": "浦江创新论坛脑机接口大会开幕 临港实验室牵头打造核心基础设施 国家级脑机接口数据中心启动筹建",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261206/039b6eba08374707bc38cfcdbe8d79bb.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-06",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
       "id": "raw-010",
-      "title": "一批平台与机制集中落地宝山 聚力千亿级机器人产业集群跃升行动",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261206/902d6d140b7c44fe89706d2e27dceae8.html",
-      "source": "上海市政府-动态",
+      "title": "“六张网”背后的资金密码丨工程建设加力提效重大水网工程资金如何保障？-中新网 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FeFd6QlZldkZOUkQ4RUpqU3RPNW5iWmxTOXp0TDhXazdTdVhXZGVha2pscDZoTWFZc2FwZG9IR043SDJxMFRDZjdrcTBJVW5tU0JjMmoxYlFRcWFXQzhCWVZqZFJIRU5S?oc=5",
+      "source": "中国新闻网",
+      "category": "政策",
       "published": "2026-12-06",
-      "body_snippet": "",
-      "category": "技术"
+      "body_snippet": "“六张网”背后的资金密码丨工程建设加力提效重大水网工程资金如何保障？-中新网 中国新闻网",
+      "_query_boost": 0
     },
     {
       "id": "raw-011",
-      "title": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWakZDSEcyMVZXbHdyWGNPX1RwYnJtV194eG85d3VudC1RVW83UnVYN3dWZUU5dlAxZUp2bk43Smt0d3RTT3hOaWZJdF9mYndBbXJwd2t6bTJnTkZzWDdxaHZuNkUyQmIybWJV?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-04",
-      "body_snippet": "陈吉宁落马后 阶跃星辰和无问芯穹据报暂停赴港上市 联合早报",
-      "_query_boost": 0
+      "title": "扎根上海当好伯乐干好事业育好英才 “海聚英才”全球创新创业大会开幕",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261207/95b3883f537b4eabb42ed7034387127d.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-07",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-012",
+      "title": "行云科技(300209.SZ)：公司海外算力业务围绕\"合规通道＋词元出海\"布局 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWbDQ0YktrMExtOVhCdGRhSTVGMzJvdVRxUnFKUUR1endXX0NfYW1hLXhVQ2Rmb0xHN2M1eW5ubHNjMHJjeF9GMkx2RmpuZXNPY3VIb2xXSzE5VXA3S0s2VkRKRExOeUNDNkE?oc=5",
+      "source": "TradingView",
+      "category": "竞品",
+      "published": "2026-12-07",
+      "body_snippet": "行云科技(300209.SZ)：公司海外算力业务围绕\"合规通道＋词元出海\"布局 TradingView",
+      "_query_boost": 15
+    },
+    {
+      "id": "raw-013",
       "title": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 - chinafocus.news",
       "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQVHZDWXFCMlAyZ1dHNmxuZlZBUWx0dVhwdmo0dUVEcEhiNEFJdm5Ta1dpZGRoX05oc3pFYm1yc1BiOFpUR2lsM19sUTFpcHdTdTBWeGNZZWszNE1zNmNfMkdXc3gtV1lZM0JJVkhRc3FyYkh2ZHNuZUIxNktQRmE5MkVLQkZTUVRGWTc5MHFybEdQUk1FSjFad2hwM0k2bVVaRTNhVDJscXpPSXMxM0g4cFVTY192bF9pYVp4dGxyQXB1Wm9lREtmZ0kwVjI3MTVnUmFGWGFMejM4UXFXSjhrSkc0SVJKZG10NThSUFducVFmZ0IxeHlqNDNNakx0ZkY2dGdCUE05cU9nVnRwRGwwa1JCSThOOHp2OWNJZ1dZU2ZHU3pJNTZ5bVFzOWE1NEt2R3laOTFRSlpYTXJaSnBqNE9BVjBsamw1ZV94WDAwWXdHZk9CY1JWM3BVS21vWEZzaU9JaktHNXByMGQxM1hyTGxKWmJMZmpVZmo4Rkw4YTdqVWV4RkV3VEVFS0VRZUstTHU5ekFoWjJvVU1aOEl6ZjJoa2RWWXZUQ21DQWstdFlsU0JMT0pN?oc=5",
       "source": "chinafocus.news",
       "category": "海外",
       "published": "2026-12-02",
       "body_snippet": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 chinafocus.news",
-      "_query_boost": 25
-    },
-    {
-      "id": "raw-013",
-      "title": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 - 维科号",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MzM2TXhsSnJHQ0hVdHJ2NGJfQVg3RjlZVElZS1VRNU55SVVRWUd2V19OUGFMcjA4N1R1Q3dDek1aTjBsUmRmRTFORVZEOXM?oc=5",
-      "source": "维科号",
-      "category": "竞品",
-      "published": "2026-12-01",
-      "body_snippet": "Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场 维科号",
       "_query_boost": 25
     },
     {
