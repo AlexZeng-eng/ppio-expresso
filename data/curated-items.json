@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T08:55:13.233Z",
+  "generated_at": "2026-12-08T11:23:20.019Z",
   "week": "2026-W50",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 9,
-  "attend_count": 5,
-  "silent_count": 4,
+  "total_curated": 12,
+  "attend_count": 3,
+  "silent_count": 9,
   "items": [
     {
       "id": "raw-001",
@@ -60,6 +60,29 @@
     },
     {
       "id": "raw-003",
+      "title": "中国电信香港AI智算中心12月投产 为港大模型训练提供算力 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZFh6Ry1MeWJQSTM5TDJoMWJPb0VFeEVseENxdjJKdl8tSkN3QjliM1pMQWUzMWFSMDZPUWUwS3hBMExFdG9pSjlKaHJ1dTlITmR1MVZwSjhBX2M2RkdiNjVnVDNJdXBqWWc4?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-07",
+      "body_snippet": "中国电信香港AI智算中心12月投产 为港大模型训练提供算力 联合早报",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "中国电信香港AI智算中心12月投产 为港大模型训练提供算力 - 联合早报 中国电信香港AI智算中心12月投产 为港大模型训练提供算力 联合早报",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-005",
       "title": "不足5%！欧洲AI算力全球占比悬殊，德拉吉呼吁欧洲大规模建设AI数据中心 - 新浪财经",
       "url": "https://news.google.com/rss/articles/CBMiswpBVV95cUxOR2hGU1ljZjVaWHJhN0NBN1JVdnV5R3FhRVlKTjVIcEc5dm1wTFVSYkF4SE1mUzZGSFVFR0p4VGlKQnBPS3VUNmVELTVkNXgzUmNEVGtwd1JlSDBnVzJ4dWhCUjBTNlY4TUtUUmx1UFRFUWJzcnlzUVk4Wmx3dFJMLU92UjVmTW9xTXphWkxCX1BweFY0VHZsQlIxTUMzNnpmVzRVTmROZ3VSUG9lUDJmOUMxUHhFaFF4ZVJSbXBJUVktakZMZUpTTXp4ZjREdExTaXp6TkRCZXlzVDJzMWY2RUlsckhsLXJEcllQSlNfb19MRXRZNy1NYkFEYW1fMHFtU1A1dDRkWGRPejg3WGZKUGRCR1dCMVRyV1NQV1BDTUpFN2lWTTBfcEVKTHV1N2o2ZDE0NWRlQTRRMVlzemhQLThmemV1VVF6R0diN24yNEk0aFBDX19ZeFNac2xzVWRNejJzc3dwQ0Jpa2YzUHJzdTJWTGJfZFlZX190OFI2MUszcHFPY1VpTU0zRS1vam5Mc0lsM3YwQzgyZjVGU055aUN6ZGc4T051dUp0YUg1c1pYRGFNQ2ZyTmdvTVVRWHVySDdUbkwtNk5NNXhZaGpDOEowdWhvVEhuVGJwWHFrOGF3bHhYajJfalR5ZVBqU1ZrNENvaTR5V0lTcjlCUTFwQkNJWWhkcjQ1a1lxMTJpSllCRWJiNnRrYnBBZkUxd0pJVXpJcmVPSTh1Zk9adHBZRVlha0lLbWROUVlXX2w0Y0M0cVNGZzVCd2lQRU1IZEtSNzN2alhNeW5KWl9rRVFvMkJhWU9SMTZ0c1NpZ2xvYW4wb2dzeC1xZTlxV0MxVWRlVEhYQVFJdWhUenQ4M3U2bXNhc0Rkb3FzbmRvWk0zV0hWTFN5eXdELVNGUEwzMzRwUHQtY1NGdEl6VVBGUkdnd3dkTzNsV1F2NHgtMjBnZUZSRG5iYkVCSWdMYjBlYkJMLVRjSlJvM1dGU0txRTRSd0lfMmQ3YWhObE5KZ3ozbHlnMDV2UHQ5UmoxRUxiZ1FxNDB6MnVvX3hqNWN2aGZKUkRhSlM4aE5tcm1wM2w1LUVCcVp1LXhEdVl0YUhLSlJ2aHIwX3ZGdkFBTnJmdEZCX0JxYk5kbHFWV1JzajByOUhRN3N1U2ZKVmREeUxmekdOaHdhTEhWQTJKRDZJd2VOY2Y4dUtFVEQtTWlmc3FWd1pOeWpOMV85TjZXZUI0NGpQWHBfVFRaSDNmMW9jNEZCOG1BcVNNSmhpbWZLMUR0U09RSFlTWGcxX2dyQ1AwTzJfaEgwRWVBZUpBQjNHdy1PeWk3dEg5TG9obzQyaThZVW5paVlSUzh1QnduMlkyRUVxaUloUEZLLWlNSXNQNldhM0lFeW56R3hGRGdYaVoxZ0k4UTRsTE9WaTVZQlNfNFQzOUZqd1FDN014NTFqdUR0Q055eUFaUEc5RlYxWXlqcHNGQXJybmJOck42amtyNmprNHhtdzJNVEhLbjRZcXE1UjlBN0hoZzFhMTNQNmFJelJMSWFZTjdSSHNieXo4cGdxTHlmZm9oNmJGaGNqaGtWZEw2UU8wZUZQZHRfWTlRUmlFM2Fnck1VSnNqenBfR21iZWtpWmVhRFlYVDhsUHh6Vlo5cm1kZjFPZ2RmaDc1MDd0anBtaEdvRHgxMGU4Z0RzWk5ybXZsRXQ0Uk1NbnVuNUluYTc1R0l2MkUwdVROMTlfUy10WWRJZHc4QVVjUXNILXpZdG01ZUdxM0hLeGstbm1Vdw?oc=5",
       "source": "新浪财经",
@@ -82,59 +105,9 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-005",
-      "title": "豪赌数据中心，日本算力扩张遭遇三大难题：成本全球最贵、劳动力短缺、居民抗议 - 时代财经",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUVheEViUzA1WHhUU21mU28zZzQ5MDAxejVfZGlQTFZwR2gwaUpPZkJOQjdhbXpUWU9xM0o5VVNPaUpnejhiSzBra1dUU2F3a0t4ZWZEWlN3dzVHc1FKcWZIS2dLRkx5ZnFvU1RkTndwRFYxLTk1bTY0U0NkWDVEcEM5YWtWLVFHUFhtR2ptZnY?oc=5",
-      "source": "时代财经",
-      "category": "海外",
-      "published": "2026-12-02",
-      "body_snippet": "豪赌数据中心，日本算力扩张遭遇三大难题：成本全球最贵、劳动力短缺、居民抗议 时代财经",
-      "_query_boost": 25,
-      "lane": "attend",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "成本全球最贵、劳动力短缺、居民抗议 - 时代财经 豪赌数据中心，日本算力扩张遭遇三大难题：成本全球最贵、劳动力短缺、居民抗议 时代财经",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
-    },
-    {
       "id": "raw-006",
-      "title": "配套免租、算力、大厂资源 徐汇8个OPC社区集聚创业者超1700人 服务“年轻的事业” 更重要的是强“信心”",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261206/882ac8d612cd4cedab6d23ffd104d3fe.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-06",
-      "body_snippet": "",
-      "category": "技术",
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "配套免租、算力、大厂资源 徐汇8个OPC社区集聚创业者超1700人 服务“年轻的事业” 更重要的是强“信心” ",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-007",
       "title": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTmQtcy14ZU9Wbm5mWnlNa1YwRVkzMHlIVmZjQjhtWTJoUFljcG4zT2l0Q3NZamdDZ2ZaMERqU0pjbDRmZWFZbG0ybW93ZEVRSVpqZQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40UUpjME9JR01aTldKakdaNkRYaFZOb0ZXZGp4RXpkX2lETXJXWnRjMUZEbG4xbWpRU09xa3VFTm5icUp4Vmt3RzVlY0RhUUJ3dmc?oc=5",
       "source": "虎嗅网",
       "category": "技术",
       "published": "2026-12-03",
@@ -157,6 +130,29 @@
         "beneficiaries": "（待 AI 填写）",
         "pressure_parties": "（待 AI 填写）"
       },
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-007",
+      "title": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVnk5MHY3elNXaDBWMUZZcDFMdnY2M0ZtN2tDY0h3M2pqTHJ4R0ZDc21BbUd0YWRvTE1xeG1RRVI2MDYxRzdGMw?oc=5",
+      "source": "品玩",
+      "category": "政策",
+      "published": "2026-12-08",
+      "body_snippet": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "_query_boost": 25,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩 夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "ppio_signal": null,
       "_classified_by": "rule"
     },
     {
@@ -211,17 +207,16 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-012",
-      "title": "行云科技(300209.SZ)：公司海外算力业务围绕\"合规通道＋词元出海\"布局 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWbDQ0YktrMExtOVhCdGRhSTVGMzJvdVRxUnFKUUR1endXX0NfYW1hLXhVQ2Rmb0xHN2M1eW5ubHNjMHJjeF9GMkx2RmpuZXNPY3VIb2xXSzE5VXA3S0s2VkRKRExOeUNDNkE?oc=5",
-      "source": "TradingView",
-      "category": "竞品",
-      "published": "2026-12-07",
-      "body_snippet": "行云科技(300209.SZ)：公司海外算力业务围绕\"合规通道＋词元出海\"布局 TradingView",
-      "_query_boost": 15,
-      "lane": "attend",
+      "id": "raw-011",
+      "title": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DSElIcXIzMFlYRnV1WWJGdXlwZWdZNS1NS3MyRmd3dTJETjY3TnBodVdmM2ZvbkxXOUtSb0ZwOVFTM25ubUVKVkhSQVFpM1dyUDNOUg?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-08",
+      "body_snippet": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 虎嗅网",
+      "_query_boost": 0,
+      "lane": "silent",
       "signals": [
-        "📜",
         "🔬"
       ],
       "is_deep_read": false,
@@ -230,13 +225,76 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "公司海外算力业务围绕\"合规通道＋词元出海\"布局 - TradingView 行云科技(300209.SZ)：公司海外算力业务围绕\"合规通道＋词元出海\"布局 TradingView",
-      "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
+      "summary_cn": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 - 虎嗅网 国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 虎嗅网",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-012",
+      "title": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 - 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12SXlwdHRxNE5za3lBZG0walFZbE0xaWlORGQxSWNXTzk1YjZmRk1sT3lzTVQ1bnJqblZoTG9iM0RPblFPdTMzMTNzenVLUG9nQnRfTlRFa3hhY1lIWUJTby1NODlTWnRL?oc=5",
+      "source": "紫牛新闻",
+      "category": "监管",
+      "published": "2026-12-07",
+      "body_snippet": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 紫牛新闻",
+      "_query_boost": 20,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 - 紫牛新闻 2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 紫牛新",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-013",
+      "title": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "source": "量子位",
+      "published": "2026-12-08",
+      "body_snippet": "",
+      "category": "技术",
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？ ",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-014",
+      "title": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56V3c4Mk8tc1JlNUREQkZtVG1FM1dZRFNFbXhkX19mU3YyazFlMHIyeHNoczE1VDNsaVI2V3FRekt4azFidXFDbTRRdFFEQ1ZGU2RmcA?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-08",
+      "body_snippet": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 - 虎嗅网 美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应",
+      "ppio_signal": null,
       "_classified_by": "rule"
     }
   ]
