@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T11:23:19.945Z",
+  "generated_at": "2026-12-09T11:58:32.742Z",
   "week": "2026-W50",
   "date_range": {
-    "from": "2026-12-01",
-    "to": "2026-12-08"
+    "from": "2026-12-02",
+    "to": "2026-12-09"
   },
   "fetch_method": "live",
   "item_count": 15,
@@ -43,7 +43,7 @@
       "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
       "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
       "source": "工信部-新闻",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "body_snippet": "",
       "category": "技术"
     },
@@ -69,12 +69,12 @@
     },
     {
       "id": "raw-007",
-      "title": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVnk5MHY3elNXaDBWMUZZcDFMdnY2M0ZtN2tDY0h3M2pqTHJ4R0ZDc21BbUd0YWRvTE1xeG1RRVI2MDYxRzdGMw?oc=5",
-      "source": "品玩",
+      "title": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS - 潮起网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Fel92RlZWZ0owT0hmV1poRmplV0MyajhJanQ1QUV2OUcyZU5QcXVpR2l3WlZQY2RXRkt4WHJRU3FBTFZwazV3dkRhY2VUNTlTa09XZzVKZHRlMVZKekNaWWU5RQ?oc=5",
+      "source": "潮起网",
       "category": "政策",
-      "published": "2026-12-08",
-      "body_snippet": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "published": "2026-12-09",
+      "body_snippet": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS 潮起网",
       "_query_boost": 25
     },
     {
@@ -99,6 +99,16 @@
     },
     {
       "id": "raw-010",
+      "title": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVnk5MHY3elNXaDBWMUZZcDFMdnY2M0ZtN2tDY0h3M2pqTHJ4R0ZDc21BbUd0YWRvTE1xeG1RRVI2MDYxRzdGMw?oc=5",
+      "source": "品玩",
+      "category": "政策",
+      "published": "2026-12-08",
+      "body_snippet": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "_query_boost": 25
+    },
+    {
+      "id": "raw-011",
       "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） - 人民日报",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pd2t6MnEyR1FlWGlmRGlQejhDZml3Z1haNGxYQVFGV1JqQTlXUXVKaFRGX1lSbl91dGZ5V18zeHhHNE05ekFBXzlJU0hFZEoySlFya24yYWt5TEpGLVE0bVB3ZzBxMWtpdmNNbnVzWS1TLVNQMGpfNlZXSXhLTmM?oc=5",
       "source": "人民日报",
@@ -108,51 +118,40 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-011",
-      "title": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DSElIcXIzMFlYRnV1WWJGdXlwZWdZNS1NS3MyRmd3dTJETjY3TnBodVdmM2ZvbkxXOUtSb0ZwOVFTM25ubUVKVkhSQVFpM1dyUDNOUg?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-08",
-      "body_snippet": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 虎嗅网",
-      "_query_boost": 0
-    },
-    {
       "id": "raw-012",
-      "title": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 - 紫牛新闻",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12SXlwdHRxNE5za3lBZG0walFZbE0xaWlORGQxSWNXTzk1YjZmRk1sT3lzTVQ1bnJqblZoTG9iM0RPblFPdTMzMTNzenVLUG9nQnRfTlRFa3hhY1lIWUJTby1NODlTWnRL?oc=5",
-      "source": "紫牛新闻",
-      "category": "监管",
+      "title": "防范“数字形式主义”，上海发布全国首部法律服务领域大模型部署应用指引 - 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxObzNKVWdSdnFic25sV1VhT0dMbFVMRmNxQWxzRWlyMmRyYnBvc3pXWFZjb2FBNHY3N0I2NXRMdmZ1VU5JYWJqOUZOcWVxZVpOMjAxWDM2a3ozZHJyMEg5dS1iM29zQTBOOVJWQmRMMDdKYTd6Zi0zSzRzWjBybHgxSng1d1Q5N0lld2NadW12al9uc1NKRnVJRGMxckdPeEZzNHFqb0lLSmFuMVF4cDBPeWt4Tm8xektkMDhjUkpwNkFxc1JMYWVOQzlzbHIwM0k4UTU0MkNsczl4ZTMwZElSMHJwNU1TdUJuUWlBWmd6RkNld3ExYlNKaTJNaS1kTktxTVlsLUIxeWZTU0Z5RFhpMV9BMzMwaW83TmFwTE1aMm1jRGJUcEVpNVVBV1hTei1Jcm1jUGROYmMyejhDYmpWOXUwOVJ5R0kzVktOQWlFcw?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "category": "政策",
       "published": "2026-12-07",
-      "body_snippet": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 紫牛新闻",
-      "_query_boost": 20
+      "body_snippet": "防范“数字形式主义”，上海发布全国首部法律服务领域大模型部署应用指引 新浪财经_金融信息服务商",
+      "_query_boost": 25
     },
     {
       "id": "raw-013",
-      "title": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "source": "量子位",
-      "published": "2026-12-08",
+      "title": "这里是“汽车创新中心”这里有“对赛车的热情” 全球赛车“奥斯卡”首次落沪",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261209/b86ef5bcd041410aa221c494f9b0db63.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-09",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-014",
-      "title": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56V3c4Mk8tc1JlNUREQkZtVG1FM1dZRFNFbXhkX19mU3YyazFlMHIyeHNoczE1VDNsaVI2V3FRekt4azFidXFDbTRRdFFEQ1ZGU2RmcA?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-08",
-      "body_snippet": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网",
-      "_query_boost": 0
+      "title": "黑灯实验室标准创新联合体成立",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261209/061e8a6a363c4e0aa2bce0076e76e7b3.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-09",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-015",
-      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
-      "url": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/",
-      "source": "ServeTheHome",
-      "published": "2026-12-03",
-      "body_snippet": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space / ServeTheHome",
+      "title": "第二十届上海金融服务实体经济洽谈会闭幕 18单高校科技园认股权登记落地",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261209/0502a7fec3c945b0bf1c3e821cb00995.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-09",
+      "body_snippet": "",
       "category": "技术"
     }
   ]

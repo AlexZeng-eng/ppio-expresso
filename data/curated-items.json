@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T11:23:20.019Z",
+  "generated_at": "2026-12-09T11:58:32.809Z",
   "week": "2026-W50",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 12,
+  "total_curated": 9,
   "attend_count": 3,
-  "silent_count": 9,
+  "silent_count": 6,
   "items": [
     {
       "id": "raw-001",
@@ -134,12 +134,12 @@
     },
     {
       "id": "raw-007",
-      "title": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVnk5MHY3elNXaDBWMUZZcDFMdnY2M0ZtN2tDY0h3M2pqTHJ4R0ZDc21BbUd0YWRvTE1xeG1RRVI2MDYxRzdGMw?oc=5",
-      "source": "品玩",
+      "title": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS - 潮起网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Fel92RlZWZ0owT0hmV1poRmplV0MyajhJanQ1QUV2OUcyZU5QcXVpR2l3WlZQY2RXRkt4WHJRU3FBTFZwazV3dkRhY2VUNTlTa09XZzVKZHRlMVZKekNaWWU5RQ?oc=5",
+      "source": "潮起网",
       "category": "政策",
-      "published": "2026-12-08",
-      "body_snippet": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "published": "2026-12-09",
+      "body_snippet": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS 潮起网",
       "_query_boost": 25,
       "lane": "silent",
       "signals": [
@@ -151,7 +151,7 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩 夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "summary_cn": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS - 潮起网 钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS 潮起",
       "ppio_signal": null,
       "_classified_by": "rule"
     },
@@ -207,14 +207,14 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-011",
-      "title": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DSElIcXIzMFlYRnV1WWJGdXlwZWdZNS1NS3MyRmd3dTJETjY3TnBodVdmM2ZvbkxXOUtSb0ZwOVFTM25ubUVKVkhSQVFpM1dyUDNOUg?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
+      "id": "raw-010",
+      "title": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVnk5MHY3elNXaDBWMUZZcDFMdnY2M0ZtN2tDY0h3M2pqTHJ4R0ZDc21BbUd0YWRvTE1xeG1RRVI2MDYxRzdGMw?oc=5",
+      "source": "品玩",
+      "category": "政策",
       "published": "2026-12-08",
-      "body_snippet": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 虎嗅网",
-      "_query_boost": 0,
+      "body_snippet": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
+      "_query_boost": 25,
       "lane": "silent",
       "signals": [
         "🔬"
@@ -225,75 +225,7 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 - 虎嗅网 国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 虎嗅网",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-012",
-      "title": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 - 紫牛新闻",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12SXlwdHRxNE5za3lBZG0walFZbE0xaWlORGQxSWNXTzk1YjZmRk1sT3lzTVQ1bnJqblZoTG9iM0RPblFPdTMzMTNzenVLUG9nQnRfTlRFa3hhY1lIWUJTby1NODlTWnRL?oc=5",
-      "source": "紫牛新闻",
-      "category": "监管",
-      "published": "2026-12-07",
-      "body_snippet": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 紫牛新闻",
-      "_query_boost": 20,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 - 紫牛新闻 2026腾冲科学家论坛专家聚焦人工智能：算力基础设施的下一站是自进化 紫牛新",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-013",
-      "title": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "source": "量子位",
-      "published": "2026-12-08",
-      "body_snippet": "",
-      "category": "技术",
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？ ",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-014",
-      "title": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56V3c4Mk8tc1JlNUREQkZtVG1FM1dZRFNFbXhkX19mU3YyazFlMHIyeHNoczE1VDNsaVI2V3FRekt4azFidXFDbTRRdFFEQ1ZGU2RmcA?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-08",
-      "body_snippet": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网",
-      "_query_boost": 0,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 - 虎嗅网 美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应",
+      "summary_cn": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩 夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
       "ppio_signal": null,
       "_classified_by": "rule"
     }
