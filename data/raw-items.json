@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T11:58:32.742Z",
+  "generated_at": "2026-12-11T15:44:32.986Z",
   "week": "2026-W50",
   "date_range": {
-    "from": "2026-12-02",
-    "to": "2026-12-09"
+    "from": "2026-12-04",
+    "to": "2026-12-11"
   },
   "fetch_method": "live",
   "item_count": 15,
@@ -43,116 +43,118 @@
       "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
       "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
       "source": "工信部-新闻",
-      "published": "2026-12-09",
+      "published": "2026-12-11",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-005",
-      "title": "不足5%！欧洲AI算力全球占比悬殊，德拉吉呼吁欧洲大规模建设AI数据中心 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMiswpBVV95cUxOR2hGU1ljZjVaWHJhN0NBN1JVdnV5R3FhRVlKTjVIcEc5dm1wTFVSYkF4SE1mUzZGSFVFR0p4VGlKQnBPS3VUNmVELTVkNXgzUmNEVGtwd1JlSDBnVzJ4dWhCUjBTNlY4TUtUUmx1UFRFUWJzcnlzUVk4Wmx3dFJMLU92UjVmTW9xTXphWkxCX1BweFY0VHZsQlIxTUMzNnpmVzRVTmROZ3VSUG9lUDJmOUMxUHhFaFF4ZVJSbXBJUVktakZMZUpTTXp4ZjREdExTaXp6TkRCZXlzVDJzMWY2RUlsckhsLXJEcllQSlNfb19MRXRZNy1NYkFEYW1fMHFtU1A1dDRkWGRPejg3WGZKUGRCR1dCMVRyV1NQV1BDTUpFN2lWTTBfcEVKTHV1N2o2ZDE0NWRlQTRRMVlzemhQLThmemV1VVF6R0diN24yNEk0aFBDX19ZeFNac2xzVWRNejJzc3dwQ0Jpa2YzUHJzdTJWTGJfZFlZX190OFI2MUszcHFPY1VpTU0zRS1vam5Mc0lsM3YwQzgyZjVGU055aUN6ZGc4T051dUp0YUg1c1pYRGFNQ2ZyTmdvTVVRWHVySDdUbkwtNk5NNXhZaGpDOEowdWhvVEhuVGJwWHFrOGF3bHhYajJfalR5ZVBqU1ZrNENvaTR5V0lTcjlCUTFwQkNJWWhkcjQ1a1lxMTJpSllCRWJiNnRrYnBBZkUxd0pJVXpJcmVPSTh1Zk9adHBZRVlha0lLbWROUVlXX2w0Y0M0cVNGZzVCd2lQRU1IZEtSNzN2alhNeW5KWl9rRVFvMkJhWU9SMTZ0c1NpZ2xvYW4wb2dzeC1xZTlxV0MxVWRlVEhYQVFJdWhUenQ4M3U2bXNhc0Rkb3FzbmRvWk0zV0hWTFN5eXdELVNGUEwzMzRwUHQtY1NGdEl6VVBGUkdnd3dkTzNsV1F2NHgtMjBnZUZSRG5iYkVCSWdMYjBlYkJMLVRjSlJvM1dGU0txRTRSd0lfMmQ3YWhObE5KZ3ozbHlnMDV2UHQ5UmoxRUxiZ1FxNDB6MnVvX3hqNWN2aGZKUkRhSlM4aE5tcm1wM2w1LUVCcVp1LXhEdVl0YUhLSlJ2aHIwX3ZGdkFBTnJmdEZCX0JxYk5kbHFWV1JzajByOUhRN3N1U2ZKVmREeUxmekdOaHdhTEhWQTJKRDZJd2VOY2Y4dUtFVEQtTWlmc3FWd1pOeWpOMV85TjZXZUI0NGpQWHBfVFRaSDNmMW9jNEZCOG1BcVNNSmhpbWZLMUR0U09RSFlTWGcxX2dyQ1AwTzJfaEgwRWVBZUpBQjNHdy1PeWk3dEg5TG9obzQyaThZVW5paVlSUzh1QnduMlkyRUVxaUloUEZLLWlNSXNQNldhM0lFeW56R3hGRGdYaVoxZ0k4UTRsTE9WaTVZQlNfNFQzOUZqd1FDN014NTFqdUR0Q055eUFaUEc5RlYxWXlqcHNGQXJybmJOck42amtyNmprNHhtdzJNVEhLbjRZcXE1UjlBN0hoZzFhMTNQNmFJelJMSWFZTjdSSHNieXo4cGdxTHlmZm9oNmJGaGNqaGtWZEw2UU8wZUZQZHRfWTlRUmlFM2Fnck1VSnNqenBfR21iZWtpWmVhRFlYVDhsUHh6Vlo5cm1kZjFPZ2RmaDc1MDd0anBtaEdvRHgxMGU4Z0RzWk5ybXZsRXQ0Uk1NbnVuNUluYTc1R0l2MkUwdVROMTlfUy10WWRJZHc4QVVjUXNILXpZdG01ZUdxM0hLeGstbm1Vdw?oc=5",
-      "source": "新浪财经",
-      "category": "海外",
-      "published": "2026-12-05",
-      "body_snippet": "不足5%！欧洲AI算力全球占比悬殊，德拉吉呼吁欧洲大规模建设AI数据中心 新浪财经",
-      "_query_boost": 25
+      "title": "人工智能周报｜超节点采购单周开标逾 250 亿元，算力计价从\"卡\"转向\"系统\" - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbXpCQmJ5MGtpQ3ItbGxaeWphWV8ydXczNk5GWXJTUFFxVXFmUGl5emdZbEI2cnBiN2o4QTFzUlZWWWUyeEpsV1IyMzIwaVhhRDhsTy1wcXk3dUNzaGh5dnJ3?oc=5",
+      "source": "证券之星",
+      "category": "政策",
+      "published": "2026-12-11",
+      "body_snippet": "人工智能周报｜超节点采购单周开标逾 250 亿元，算力计价从\"卡\"转向\"系统\" 证券之星",
+      "_query_boost": 30
     },
     {
       "id": "raw-006",
-      "title": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40UUpjME9JR01aTldKakdaNkRYaFZOb0ZXZGp4RXpkX2lETXJXWnRjMUZEbG4xbWpRU09xa3VFTm5icUp4Vmt3RzVlY0RhUUJ3dmc?oc=5",
+      "title": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1POXdnWWp5Z1lEUUV3MTEtWlFnZWdqRWhoNF9jRTVsVW85cFB3R1RvQXRqeWRvcHVObGQ1eXFEWWNnQnc3RW8zcGp0X0MzclJwbFE?oc=5",
       "source": "虎嗅网",
       "category": "技术",
-      "published": "2026-12-03",
-      "body_snippet": "DeepSeek开源华为昇腾推理代码，单卡每小时收入118元，国产算力大模型全链条跑通 虎嗅网",
+      "published": "2026-12-11",
+      "body_snippet": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU 虎嗅网",
       "_query_boost": 0
     },
     {
       "id": "raw-007",
-      "title": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS - 潮起网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Fel92RlZWZ0owT0hmV1poRmplV0MyajhJanQ1QUV2OUcyZU5QcXVpR2l3WlZQY2RXRkt4WHJRU3FBTFZwazV3dkRhY2VUNTlTa09XZzVKZHRlMVZKekNaWWU5RQ?oc=5",
-      "source": "潮起网",
-      "category": "政策",
-      "published": "2026-12-09",
-      "body_snippet": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS 潮起网",
-      "_query_boost": 25
-    },
-    {
-      "id": "raw-008",
-      "title": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0R3WnVRaWVTdm5hczVvZTM4cEMtcEFnTzdKNElCVFZwdDVsMnQ3MkRSQkpkTXZLcUxkZm91NzdwVVNKNU1YWExTSWRGWXdyRXRMaU9BeUtUc1Nqa2ZGY25yMkUxOGYtWXRQWTdGX2tLZkpnMnMxZ1BJSDlIMzg2cjkxYURwOVU3Z09zRUFTMA?oc=5",
+      "title": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ21sdFVwSktGdTYyTDdMUXpTWmpCbXJqWGJOdUtnaFJEcE9QVmZwWXNKOXBmQ1BoTWU5WEJZOE83UDJWdnFZY2pGZmw0b21hMVNESTJ6Y2dheE5ScUZLU3ZfOEdDR3dwWkc3ZE04YTJsYkFERHg5a2laNC00TmIxX3FEb2tQbUdMRUZTdTJOdw?oc=5",
       "source": "21财经",
       "category": "竞品",
-      "published": "2026-12-04",
-      "body_snippet": "“国模配国芯”跑通经济账，国产算力进入赚钱时刻？ 21财经",
+      "published": "2026-12-10",
+      "body_snippet": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 21财经",
       "_query_boost": 20
     },
     {
-      "id": "raw-009",
-      "title": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 - 千家网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CNWpqVy10a2Z2bG5TX3RqbHBLclVyRjZ1bUMxcms0MXJ3MkRwRzVnQzJFNXVJY3hQZ2pDbHo5NHVDX1FKLXROTHJhb2tmcmlGVHJpeWJMWHRPUkt5NjcwXw?oc=5",
-      "source": "千家网",
-      "category": "竞品",
-      "published": "2026-12-03",
-      "body_snippet": "美国施压，腾讯阿里字节跳动预计一半预算买华为等国产算力 千家网",
-      "_query_boost": 15
-    },
-    {
-      "id": "raw-010",
-      "title": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 - 品玩",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NVnk5MHY3elNXaDBWMUZZcDFMdnY2M0ZtN2tDY0h3M2pqTHJ4R0ZDc21BbUd0YWRvTE1xeG1RRVI2MDYxRzdGMw?oc=5",
-      "source": "品玩",
+      "id": "raw-008",
+      "title": "海南推出要素保障“组合拳” 打通“六张网”落地快车道-中新网 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBeDJsUDRadE1XZ0V5OEtlT1JoQXM4emd6SHBaanU3dzhHTFV3OXRiS3djZkNKSGwzS01SUWZhZWdKc0dmMGhtWGt0bGRFbGVvYUE4bUluWkNNeWFadFpEb19NdjVJSl9a?oc=5",
+      "source": "中国新闻网",
       "category": "政策",
-      "published": "2026-12-08",
-      "body_snippet": "夯实地面国产算力底座，探索太空算力新篇｜弘信电子助力庆阳打造 品玩",
-      "_query_boost": 25
-    },
-    {
-      "id": "raw-011",
-      "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） - 人民日报",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pd2t6MnEyR1FlWGlmRGlQejhDZml3Z1haNGxYQVFGV1JqQTlXUXVKaFRGX1lSbl91dGZ5V18zeHhHNE05ekFBXzlJU0hFZEoySlFya24yYWt5TEpGLVE0bVB3ZzBxMWtpdmNNbnVzWS1TLVNQMGpfNlZXSXhLTmM?oc=5",
-      "source": "人民日报",
-      "category": "政策",
-      "published": "2026-12-07",
-      "body_snippet": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） 人民日报",
+      "published": "2026-12-11",
+      "body_snippet": "海南推出要素保障“组合拳” 打通“六张网”落地快车道-中新网 中国新闻网",
       "_query_boost": 0
     },
     {
-      "id": "raw-012",
-      "title": "防范“数字形式主义”，上海发布全国首部法律服务领域大模型部署应用指引 - 新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxObzNKVWdSdnFic25sV1VhT0dMbFVMRmNxQWxzRWlyMmRyYnBvc3pXWFZjb2FBNHY3N0I2NXRMdmZ1VU5JYWJqOUZOcWVxZVpOMjAxWDM2a3ozZHJyMEg5dS1iM29zQTBOOVJWQmRMMDdKYTd6Zi0zSzRzWjBybHgxSng1d1Q5N0lld2NadW12al9uc1NKRnVJRGMxckdPeEZzNHFqb0lLSmFuMVF4cDBPeWt4Tm8xektkMDhjUkpwNkFxc1JMYWVOQzlzbHIwM0k4UTU0MkNsczl4ZTMwZElSMHJwNU1TdUJuUWlBWmd6RkNld3ExYlNKaTJNaS1kTktxTVlsLUIxeWZTU0Z5RFhpMV9BMzMwaW83TmFwTE1aMm1jRGJUcEVpNVVBV1hTei1Jcm1jUGROYmMyejhDYmpWOXUwOVJ5R0kzVktOQWlFcw?oc=5",
+      "id": "raw-009",
+      "title": "2026推理算力时代——国产AI算力厂商图谱与一站式定制选型解析 - 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40WUs3YkEzTnVQUk1YY25GNzczQ281dWxxcEg0OHpFS2RQbXFsOVJVZHM0VGttRUplQlF6dXdhZjk3UTlwazNFbjJzUS1xWnFncnp3SERNNlBlNEdXS1hLSV9PcktGdUFRR1ZyTUpnbw?oc=5",
       "source": "新浪财经_金融信息服务商",
-      "category": "政策",
-      "published": "2026-12-07",
-      "body_snippet": "防范“数字形式主义”，上海发布全国首部法律服务领域大模型部署应用指引 新浪财经_金融信息服务商",
-      "_query_boost": 25
+      "category": "监管",
+      "published": "2026-12-11",
+      "body_snippet": "2026推理算力时代——国产AI算力厂商图谱与一站式定制选型解析 新浪财经_金融信息服务商",
+      "_query_boost": 20
+    },
+    {
+      "id": "raw-010",
+      "title": "中共上海市委 上海市人民政府印发《上海国际金融中心建设“十五五”规划》的通知",
+      "url": "https://www.shanghai.gov.cn/nw44142/20261211/30a2e2d0369243b58978695f88765818.html",
+      "source": "上海市政府-政策文件",
+      "published": "2026-12-11",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-011",
+      "title": "国金证券称国产算力仍处加速期 产业由单卡适配走向集群部署 - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82SFE1R1VmUmNxWkNtLWFLemhYWnowZEJGMjVwWUsyQ2FIa19VeV95VS1mSmFYVTYxeEN6dDhWZUZEV2QxZFlGbDRNb0daU2llc2Y5N2h2VGJEM0VXbVE0MWp3?oc=5",
+      "source": "观点网",
+      "category": "竞品",
+      "published": "2026-12-10",
+      "body_snippet": "国金证券称国产算力仍处加速期 产业由单卡适配走向集群部署 观点网",
+      "_query_boost": 20
+    },
+    {
+      "id": "raw-012",
+      "title": "国金证券：国产算力仍在加速期，产业由单卡适配走向集群部署 - 大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtOWFURnE3a19DSkllTFJzdGdnYWpUZUxwd2VkaGZjYzBjUU9HRUJLWkgtNjl1OEdJMkR3ZU5jR3pUN2IxNVhIbUdQeVprODJ4MV8w?oc=5",
+      "source": "大河财立方",
+      "category": "竞品",
+      "published": "2026-12-10",
+      "body_snippet": "国金证券：国产算力仍在加速期，产业由单卡适配走向集群部署 大河财立方",
+      "_query_boost": 20
     },
     {
       "id": "raw-013",
-      "title": "这里是“汽车创新中心”这里有“对赛车的热情” 全球赛车“奥斯卡”首次落沪",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261209/b86ef5bcd041410aa221c494f9b0db63.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-09",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "国产算力进入“超节点时间”：从单卡竞速到集群系统工程 - 微博",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXFtQzRzelpvNGlIcEI1Rk1RQlhGcFZVcFR3YzNGYzM2V0hESVhWWFEyWm0zYW9QdS1qMVJmTEdMZ25ENndJZExTUGhHUjVWMk44R3pqS25IZ1pKeUZPOXRXRkVuUkNqSWFieng4VmctSDh2NnktcEZndjNqdl9aRkxNRjI?oc=5",
+      "source": "微博",
+      "category": "竞品",
+      "published": "2026-12-10",
+      "body_snippet": "国产算力进入“超节点时间”：从单卡竞速到集群系统工程 微博",
+      "_query_boost": 20
     },
     {
       "id": "raw-014",
-      "title": "黑灯实验室标准创新联合体成立",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261209/061e8a6a363c4e0aa2bce0076e76e7b3.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-09",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KTndQWWV6TjRiaWRWbUJYU0ptNkZmdnNVVzVpTW1kSzBXS2p4aGF2cldQYllSMFV6ZE5oQ0RuNG4xTlVxLWxDUVFrRnFUZnJxcDdzYlpBRUJvcDl3OFFDMGZHdnA4Q0VTZzBn?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-10",
+      "body_snippet": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道 联合早报",
+      "_query_boost": 0
     },
     {
       "id": "raw-015",
-      "title": "第二十届上海金融服务实体经济洽谈会闭幕 18单高校科技园认股权登记落地",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261209/0502a7fec3c945b0bf1c3e821cb00995.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-09",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "Fireworks AI, Baseten, Together AI, and Modular Named Leaders in ABI Research's Managed Inference Platform Providers Ranking - Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3FyRnhQNjgyLU1uNWJvTjFJTi1STE9NT0Ryb0xQb2VwWDZ4M25BTm1IUGpON19vU21UVDJTVGpBd1V1MXJhWHp2WnhzTGxjMUN2YXhYOUNCSV95d1ZEeFhyR2NyNy12T2xBMTRuSnljbFc3OUM3Tk94azhXakFGZ1Nfakc3eHl3WkRUWko4bXg4Z01qcDVQejdyQWxMVEw2em1WNTJVY19xMVlkR2UzbS1vcEtEMWU1d2pqNU9ZdXRKTzFtaVlLNkROTDRkUmNJYWdNbUdsampjR3BOLUJyMnp4VHM?oc=5",
+      "source": "Newswire",
+      "category": "竞品",
+      "published": "2026-12-10",
+      "body_snippet": "Fireworks AI, Baseten, Together AI, and Modular Named Leaders in ABI Research's Managed Inference Platform Providers Ranking Newswire",
+      "_query_boost": 0
     }
   ]
 }

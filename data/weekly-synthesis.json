@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T11:58:32.841Z",
-  "date": "2026-12-09",
-  "date_label": "2026-12-09",
+  "generated_at": "2026-12-11T15:44:33.111Z",
+  "date": "2026-12-11",
+  "date_label": "2026-12-11",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 0,
-    "📜": 0,
+    "📜": 1,
     "⚔️": 0,
     "💰": 0,
-    "🌏": 1,
-    "🔬": 8
+    "🌏": 2,
+    "🔬": 10
   },
   "speed_read": {
     "positive": [],
@@ -35,18 +35,18 @@
     },
     {
       "id": "2",
-      "title": "DeepSeek开源华为昇腾推理代码，单",
+      "title": "2026年底腾讯、字节、阿里密集调整组织",
       "policy_axis": 0,
-      "competition_axis": 0.1,
-      "impact_score": 2,
+      "competition_axis": 0.7,
+      "impact_score": 3,
       "axis_reason": "规则估算"
     },
     {
       "id": "3",
-      "title": "美国施压，腾讯阿里字节跳动预计一半预算买",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
-      "impact_score": 3,
+      "title": "美国会拟通过三项出口管制法案 收紧中国获",
+      "policy_axis": -0.5,
+      "competition_axis": 0.1,
+      "impact_score": 2,
       "axis_reason": "规则估算"
     }
   ],
@@ -57,8 +57,8 @@
       "policy_tailwind": 0,
       "competitive_pressure": 0,
       "capital_sentiment": 0,
-      "regulatory_risk": 0,
-      "overseas_headwind": -4
+      "regulatory_risk": -5,
+      "overseas_headwind": -8
     },
     "interpretation": "规则估算，仅供参考"
   },
