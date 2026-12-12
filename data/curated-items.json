@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T15:44:33.074Z",
-  "week": "2026-W50",
+  "generated_at": "2026-12-12T15:07:38.610Z",
+  "week": "2026-W51",
   "classifier": "rule-based",
   "total_raw": 15,
   "total_curated": 11,
-  "attend_count": 3,
-  "silent_count": 8,
+  "attend_count": 4,
+  "silent_count": 7,
   "items": [
     {
       "id": "raw-001",
@@ -83,6 +83,29 @@
     },
     {
       "id": "raw-005",
+      "title": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ21sdFVwSktGdTYyTDdMUXpTWmpCbXJqWGJOdUtnaFJEcE9QVmZwWXNKOXBmQ1BoTWU5WEJZOE83UDJWdnFZY2pGZmw0b21hMVNESTJ6Y2dheE5ScUZLU3ZfOEdDR3dwWkc3ZE04YTJsYkFERHg5a2laNC00TmIxX3FEb2tQbUdMRUZTdTJOdw?oc=5",
+      "source": "21财经",
+      "category": "竞品",
+      "published": "2026-12-10",
+      "body_snippet": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 21财经",
+      "_query_boost": 20,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经 国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 21财经",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-007",
       "title": "人工智能周报｜超节点采购单周开标逾 250 亿元，算力计价从\"卡\"转向\"系统\" - 证券之星",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbXpCQmJ5MGtpQ3ItbGxaeWphWV8ydXczNk5GWXJTUFFxVXFmUGl5emdZbEI2cnBiN2o4QTFzUlZWWWUyeEpsV1IyMzIwaVhhRDhsTy1wcXk3dUNzaGh5dnJ3?oc=5",
       "source": "证券之星",
@@ -105,7 +128,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-006",
+      "id": "raw-008",
       "title": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1POXdnWWp5Z1lEUUV3MTEtWlFnZWdqRWhoNF9jRTVsVW85cFB3R1RvQXRqeWRvcHVObGQ1eXFEWWNnQnc3RW8zcGp0X0MzclJwbFE?oc=5",
       "source": "虎嗅网",
@@ -133,17 +156,17 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-007",
-      "title": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ21sdFVwSktGdTYyTDdMUXpTWmpCbXJqWGJOdUtnaFJEcE9QVmZwWXNKOXBmQ1BoTWU5WEJZOE83UDJWdnFZY2pGZmw0b21hMVNESTJ6Y2dheE5ScUZLU3ZfOEdDR3dwWkc3ZE04YTJsYkFERHg5a2laNC00TmIxX3FEb2tQbUdMRUZTdTJOdw?oc=5",
-      "source": "21财经",
+      "id": "raw-009",
+      "title": "每周一家跳槽公司——无问芯穹 - 电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ha3lTYU9vTHVNaVlWei1FMC1NZ0VHMlZEUXMwNjAxT0pCUUVEcVZPa2E3MTZ5YkUtYWh3M29sRzhWQXN5Ulc0LUZoUjdZNTMzMHJF?oc=5",
+      "source": "电子工程专辑EE Times China",
       "category": "竞品",
-      "published": "2026-12-10",
-      "body_snippet": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 21财经",
+      "published": "2026-12-12",
+      "body_snippet": "每周一家跳槽公司——无问芯穹 电子工程专辑EE Times China",
       "_query_boost": 20,
-      "lane": "silent",
+      "lane": "attend",
       "signals": [
-        "🔬"
+        "⚔️"
       ],
       "is_deep_read": false,
       "compass_triggered": [
@@ -151,12 +174,17 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经 国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 21财经",
-      "ppio_signal": null,
+      "summary_cn": "每周一家跳槽公司——无问芯穹 - 电子工程专辑EE Times China 每周一家跳槽公司——无问芯穹 电子工程专辑EE Times China",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
       "_classified_by": "rule"
     },
     {
-      "id": "raw-009",
+      "id": "raw-012",
       "title": "2026推理算力时代——国产AI算力厂商图谱与一站式定制选型解析 - 新浪财经_金融信息服务商",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40WUs3YkEzTnVQUk1YY25GNzczQ281dWxxcEg0OHpFS2RQbXFsOVJVZHM0VGttRUplQlF6dXdhZjk3UTlwazNFbjJzUS1xWnFncnp3SERNNlBlNEdXS1hLSV9PcktGdUFRR1ZyTUpnbw?oc=5",
       "source": "新浪财经_金融信息服务商",
@@ -179,30 +207,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-011",
-      "title": "国金证券称国产算力仍处加速期 产业由单卡适配走向集群部署 - 观点网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82SFE1R1VmUmNxWkNtLWFLemhYWnowZEJGMjVwWUsyQ2FIa19VeV95VS1mSmFYVTYxeEN6dDhWZUZEV2QxZFlGbDRNb0daU2llc2Y5N2h2VGJEM0VXbVE0MWp3?oc=5",
-      "source": "观点网",
-      "category": "竞品",
-      "published": "2026-12-10",
-      "body_snippet": "国金证券称国产算力仍处加速期 产业由单卡适配走向集群部署 观点网",
-      "_query_boost": 20,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "国金证券称国产算力仍处加速期 产业由单卡适配走向集群部署 - 观点网 国金证券称国产算力仍处加速期 产业由单卡适配走向集群部署 观点网",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-012",
+      "id": "raw-013",
       "title": "国金证券：国产算力仍在加速期，产业由单卡适配走向集群部署 - 大河财立方",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtOWFURnE3a19DSkllTFJzdGdnYWpUZUxwd2VkaGZjYzBjUU9HRUJLWkgtNjl1OEdJMkR3ZU5jR3pUN2IxNVhIbUdQeVprODJ4MV8w?oc=5",
       "source": "大河财立方",
@@ -225,7 +230,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-013",
+      "id": "raw-014",
       "title": "国产算力进入“超节点时间”：从单卡竞速到集群系统工程 - 微博",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXFtQzRzelpvNGlIcEI1Rk1RQlhGcFZVcFR3YzNGYzM2V0hESVhWWFEyWm0zYW9QdS1qMVJmTEdMZ25ENndJZExTUGhHUjVWMk44R3pqS25IZ1pKeUZPOXRXRkVuUkNqSWFieng4VmctSDh2NnktcEZndjNqdl9aRkxNRjI?oc=5",
       "source": "微博",
@@ -248,7 +253,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-014",
+      "id": "raw-015",
       "title": "美国会拟通过三项出口管制法案 收紧中国获取先进AI算力渠道 - 联合早报",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KTndQWWV6TjRiaWRWbUJYU0ptNkZmdnNVVzVpTW1kSzBXS2p4aGF2cldQYllSMFV6ZE5oQ0RuNG4xTlVxLWxDUVFrRnFUZnJxcDdzYlpBRUJvcDl3OFFDMGZHdnA4Q0VTZzBn?oc=5",
       "source": "联合早报",
