@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12T15:07:38.640Z",
-  "date": "2026-12-12",
-  "date_label": "2026-12-12",
+  "generated_at": "2026-12-13T13:51:34.714Z",
+  "date": "2026-12-13",
+  "date_label": "2026-12-13",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 0,
-    "📜": 1,
+    "📜": 0,
     "⚔️": 1,
-    "💰": 0,
-    "🌏": 2,
-    "🔬": 9
+    "💰": 1,
+    "🌏": 0,
+    "🔬": 10
   },
   "speed_read": {
     "positive": [],
@@ -18,8 +18,8 @@
   "wind_indicators": {
     "policy_heat": 2,
     "competitor_heat": 3,
-    "capital_heat": 2,
-    "overseas_heat": 3,
+    "capital_heat": 3,
+    "overseas_heat": 2,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
   },
@@ -27,14 +27,6 @@
   "item_axes": [
     {
       "id": "1",
-      "title": "中国AI企业智谱被指靠英伟达晶片训练模型",
-      "policy_axis": -0.5,
-      "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "2",
       "title": "2026年底腾讯、字节、阿里密集调整组织",
       "policy_axis": 0,
       "competition_axis": 0.7,
@@ -42,7 +34,7 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "3",
+      "id": "2",
       "title": "每周一家跳槽公司——无问芯穹 - 电子工",
       "policy_axis": 0,
       "competition_axis": 0.7,
@@ -50,9 +42,9 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "4",
-      "title": "美国会拟通过三项出口管制法案 收紧中国获",
-      "policy_axis": -0.5,
+      "id": "3",
+      "title": "海南推算力券 企业每年最高获补贴200万",
+      "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
       "axis_reason": "规则估算"
@@ -64,9 +56,9 @@
     "components": {
       "policy_tailwind": 0,
       "competitive_pressure": -6,
-      "capital_sentiment": 0,
-      "regulatory_risk": -5,
-      "overseas_headwind": -8
+      "capital_sentiment": 5,
+      "regulatory_risk": 0,
+      "overseas_headwind": 0
     },
     "interpretation": "规则估算，仅供参考"
   },
