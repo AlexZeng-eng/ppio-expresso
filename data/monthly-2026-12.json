@@ -4,7 +4,7 @@
   "period": "2026-12-01 — 2026-12-15",
   "cutoff": "2026-12-15",
   "updated_at": "2026-12-15",
-  "mainline": "12 月的核心变化是“算力网从规划进入建设实施”与“国产 Token 工厂降本竞速”同时发生：中央经济工作会议把“六张网”写入 2027 年经济工作，国家数据局和各地算力券把政策推向需求端；无问芯穹、商汤、硅基流动在推理成本、Token 产能和 IPO 合规上给出新进展；DeepSeek / Kimi 加速上市，欧美则同步收紧 AI 内容标识与芯片/远程算力管制。",
+  "mainline": "12 月的核心变化是“算力网从规划进入建设实施”与“国产 Token 工厂降本竞速”同时发生：中央经济工作会议把“六张网”写入 2027 年经济工作，国家数据局和各地算力券把政策推向需求端；无问芯穹、商汤、硅基流动在推理成本、Token 产能和 IPO 合规上给出新进展；DeepSeek / Kimi 加速上市，AWS/Cloudflare 把 AI 工厂推入客户机房，欧美则同步收紧 AI 内容标识与芯片/远程算力管制。",
   "signal_labels": {
     "🏛️": "政策定调",
     "📜": "监管合规",
@@ -18,10 +18,11 @@
       "中央经济工作会议把“六张网”写入 2027 年经济工作，算力网从规划进入建设实施；金融机构支持和地方算力券/Token 补贴从“补建设”转向“补调用”，PPIO 边缘云和 Token 服务面临需求侧政策窗口。",
       "无问芯穹（线上推理成本降至 1/20）与商汤（20% 高阶算力实现同等 Token 产能）验证了国产异构算力和 Agent Token 需求的可持续性，PPIO 可在边缘节点复制多芯片/异构调度。",
       "硅基流动被证监会六问，短期可能放缓其港股 IPO 节奏；PPIO 若以边缘/私有部署和硬件协同为主，可在纯 Token 平台的竞争中获得差异化窗口。",
-      "AWS AI Factories 把 Anthropic/OpenAI 模型送进客户自有数据中心，验证了“AI 进企业机房/主权云”的需求；PPIO 边缘/私有 AI 工厂可以定位为更轻、更贴近区域和数据驻留的替代方案。"
+      "AWS AI Factories 与 Cloudflare Everywhere 把前沿模型/Agent 托管推向客户自有数据中心，验证了“AI 进企业机房/主权云”的需求；PPIO 边缘/私有 AI 工厂可以定位为更轻、更贴近区域和数据驻留的替代方案。"
     ],
     "risk": [
       "无问芯穹（1/20 成本、翼芯智能的运营商渠道）与商汤（日均 6 万亿 Token、1.25 倍 NVIDIA H 系列性价比）可能把推理/Token 价格打到第三方难以匹配，PPIO 边缘云毛利承压。",
+      "AWS AI Factories 与 Cloudflare Everywhere 以标准化私有 AI 工厂抢占大型企业/主权客户预算；PPIO 需要强化边缘时延、国产模型/芯片和中立性差异化。",
       "硅基流动六问直指股权定价、员工持股平台、外部人员激励和利益输送；PPIO 的 VIE/CSRC 备案/ESOP 需要提前自查。其 2025 年净亏 3.45 亿元、毛利率 -24%，也提示独立 Token 平台的商业模式风险。",
       "美国 2027 财年国防授权法案纳入 AI Overwatch、Chip Security、MATCH、Remote Access Security 和反蒸馏法案，若成法将加严芯片/算力/远程访问管制；PPIO 海外 AI 业务、供应链和跨境算力服务风险上升。",
       "欧盟 AI 法案新增非自愿私密内容/儿童性虐待禁令，生成内容标识过渡期结束；内容类客户合规成本上升。中央经济工作会议同时强调 AI 治理、就业影响监测和“内卷式竞争”整治，价格策略和合规叙事需要调整。"
@@ -29,14 +30,14 @@
     "watch": [
       "2027 年“六张网”项目清单与资金投向；国家数据局数据基础设施试点；各地算力券/Token 补贴预算及国家人工智能券试点。",
       "无问芯穹 HIKER 商业化、翼芯智能订单与 IPO 进度；商汤 Token 工厂 2027 年 10 万亿 Token/日目标；硅基流动证监会反馈回复与港交所聆讯。",
-      "AWS AI Factories 的客户、定价与亚洲/中国市场进展。",
+      "AWS AI Factories、Cloudflare Everywhere 的客户、定价与亚洲/中国市场进展。",
       "美国 NDAA 最终成法与 BIS 实施细则、远程算力/云服务是否被纳入；欧盟 AI 法案执法案例与标识技术标准。"
     ],
     "action": [
       "GR / IPO：以硅基流动六问为清单，做一次股权定价、员工持股平台、外部人员激励、关联交易与境外外汇自查；跟踪六张网、算力券、数据基础设施项目。",
       "竞品：更新无问芯穹、商汤、硅基流动档案；拆解 1/20 成本与 Token 工厂经济性；明确 PPIO 边缘/私有部署的差异化（时延、数据驻留、异构调度）。",
       "产品：Sandbox 增加 AI 内容标识/深伪检测/Agent 沙盒测试；边缘云做多芯片/异构调度 benchmark，形成可对外的成本/时延数据。",
-      "海外：做 NDAA 与 AWS AI Factories 情景预案；评估远程算力、跨境数据和美国模型/芯片依赖；准备国产芯片/区域节点方案。"
+      "海外：做 NDAA、AWS AI Factories、Cloudflare Everywhere 情景预案；评估远程算力、跨境数据和美国模型/芯片依赖；准备国产芯片/区域节点方案。"
     ]
   },
   "competitor_updates": [
@@ -59,6 +60,11 @@
       "name": "AWS AI Factories",
       "meta": "2026-12-02 · re:Invent",
       "summary": "客户提供数据中心场地/电力，AWS 负责构建和托管，客户通过 Bedrock 接口调用 Anthropic Claude 与 OpenAI 模型；Nitro 对 AI 芯片零操作员访问，推理数据留在客户受控设施内。"
+    },
+    {
+      "name": "Cloudflare Everywhere",
+      "meta": "2026-12-15 · The Register",
+      "summary": "允许特定企业和主权实体在私有云/自有数据中心部署 Workers 与 Durable Objects；报道称其主张“世界没有足够 CPU 跑 Agent”，并提到同日公布的 79 亿美元 CPU 算力基础设施交易。"
     },
     {
       "name": "Baseten",
@@ -240,6 +246,26 @@
         "risk": "AWS 以托管服务 + 前沿模型 + Nitro 安全把 AI 工厂标准化，可能抢走大型企业/主权客户的私有 AI 基础设施预算；PPIO 需要明确差异化（边缘时延、成本、国产模型/芯片、中立性）。",
         "watch": "AWS AI Factories 客户与定价；是否进入中国/亚洲市场；Anthropic/OpenAI 模型部署范围。",
         "action": "海外/边缘云：对标 AWS AI Factories，形成“边缘/私有 AI 工厂”方案；与国产模型/芯片伙伴合作；监测其渠道。"
+      },
+      "related": []
+    },
+    {
+      "title": "Cloudflare 推出 Everywhere：把 Workers/Durable Objects 部署进企业/主权自有数据中心，警告“世界没有足够 CPU 跑 Agent”",
+      "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "source": "The Register",
+      "date": "2026-12-15",
+      "category": "竞品",
+      "signals": [
+        "⚔️"
+      ],
+      "lane": "attend",
+      "deep": true,
+      "summary": "Cloudflare 推出 Everywhere，允许特定企业和主权实体在私有云或自有数据中心部署部分平台服务，主推 Workers 和 Durable Objects；The Register 称其主张“世界没有足够的 CPU 来跑 Agent”，并提到同日公布的另一笔交易包含 79 亿美元的 CPU 算力基础设施。",
+      "ppio_signal": {
+        "positive": "验证企业/主权客户希望在自有数据中心运行 Agent/平台工作负载，CPU/边缘算力正在成为 Agent 时代的瓶颈；PPIO 边缘云可以定位为区域/数据驻留的 Agent 运行环境。",
+        "risk": "Cloudflare Everywhere 把 Workers/Durable Objects 部署到客户机房，叠加 AWS AI Factories，可能抢走 PPIO 的边缘/私有 AI 基础设施预算；Cloudflare 的全球网络和开发者生态是强渠道。",
+        "watch": "Cloudflare Everywhere 的客户、定价和中国区进展；79 亿美元 CPU 采购的供应商；Agent 工作负载在边缘/私有云的规模。",
+        "action": "海外/边缘云：对标 Cloudflare Everywhere，明确 PPIO 在 Agent 运行环境、边缘 CPU、数据驻留上的差异；与国产芯片/模型伙伴合作；监测其渠道。"
       },
       "related": []
     },
