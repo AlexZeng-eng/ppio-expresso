@@ -136,6 +136,7 @@ function renderHeader(week) {
   </span>
   <nav class="header-nav" aria-label="导航">
     <a href="manage.html">管理</a>
+    <a href="monthly.html">月报</a>
     <a href="archive.html">日报存档 →</a>
   </nav>
 </header>`;
@@ -1421,7 +1422,7 @@ function renderArchiveHTML(archive) {
 <header class="page-header">
   <span class="brand">PPIO 产业政策信息流</span>
   <span class="header-meta">日报存档</span>
-  <nav class="header-nav"><a href="index.html">← 今日</a></nav>
+  <nav class="header-nav"><a href="monthly.html">月报</a><a href="index.html">← 今日</a></nav>
 </header>
 <main style="max-width:960px;margin:0 auto;padding:1.4rem 1.4rem 4rem">
   <h1 style="font-family:var(--mono);font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink);margin:0 0 0.2rem">日报存档</h1>

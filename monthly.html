@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPIO 产业政策信息流 — 2026 年 12 月月报</title>
+<meta name="description" content="12 月的核心变化是“算力网从规划进入建设实施”与“国产 Token 工厂降本竞速”同时发生：中央经济工作会议把“六张网”写入 2027 年经济工作，国家数据局和各地算力券把政策推向需求端；无问芯穹、商汤、硅基流动在推理成本、Token 产能和 IPO 合规上给出新进展；DeepSeek / Kimi 加速上市，欧美则同步收紧 AI 内容标识与芯片/远程算力管制。">
+<link rel="stylesheet" href="reader.css">
+<style>
+  /* ============ Swiss 基座覆盖（覆盖 course.css 的 :root）============
+     瑞士国际主义 + 柠檬黄 #FFD500 单色锚点。
+     --serif 别名到 --sans：一处封死，所有引用 --serif 的组件自动无衬线。 */
+  :root{
+    --paper:#fafaf8; --paper-rgb:250,250,248;
+    --ink:#0a0a0a; --ink-soft:#525252; --ink-mute:#737373;
+    --grey-1:#f0f0ee; --grey-2:#d4d4d2; --grey-3:#737373;
+    --rule:#e0e0e0; --rule-soft:#ececec;
+    --bg:#fafaf8; --bg-soft:#f0f0ee; --bg-code:#f0f0ee;
+    --accent:#FFD500; --accent-rgb:255,213,0; --accent-on:#0a0a0a;
+    --link:#0a0a0a;
+    --sans:"Inter","Helvetica Neue","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei UI",sans-serif;
+    --serif:var(--sans);
+    --mono:"JetBrains Mono","SF Mono","IBM Plex Mono",Menlo,monospace;
+  }
+  body.feed-page,body.archive-page,body.article-page{
+    font-family:var(--sans); background:var(--paper); color:var(--ink);
+    font-feature-settings:"ss01","cv11";
+    -webkit-font-smoothing:antialiased;
+  }
+  /* 全局直角 + 去阴影（瑞士风硬规则，!important 压过内联与 reader.css）*/
+  .feed-page *,.archive-page *,.article-page *{border-radius:0!important; box-shadow:none!important}
+  .feed-page .feed-card:hover{box-shadow:none!important}
+
+  .ppio-signal {
+    margin-top: 0.45rem;
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    background: var(--bg-soft);
+    border-left: 3px solid var(--rule);
+    padding: 0.45rem 0.7rem;
+    border-radius: 0 3px 3px 0;
+  }
+  .ppio-signal summary {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--ink-mute);
+    cursor: pointer;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .ppio-signal summary:hover { color: var(--ink-soft); }
+  .ppio-signal p { margin: 0.25rem 0 0; }
+
+  .ppio-speed-read {
+    margin-top: 4rem;
+    padding-top: 1.6rem;
+    border-top: 2px solid var(--ink);
+  }
+  .speed-read-title {
+    font-family: var(--mono);
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 0 0 1rem;
+    font-weight: 600;
+  }
+  .speed-read-mainline {
+    font-family: var(--sans);
+    font-size: 1.3rem;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 0 0 1.4rem;
+    padding: 1rem 1.2rem;
+    background: var(--grey-1);
+    border-left: 3px solid var(--accent);
+  }
+  .speed-read-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+  }
+  @media (max-width: 640px) {
+    .speed-read-grid { grid-template-columns: 1fr; }
+  }
+  .speed-card {
+    padding: 0.8rem 0.9rem;
+    border-radius: 3px;
+    font-family: var(--sans);
+    font-size: 0.84rem;
+    line-height: 1.55;
+  }
+  .speed-card h4 {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 0.5rem;
+  }
+  .speed-card ul { margin: 0; padding-left: 1.1rem; }
+  .speed-card li { margin-bottom: 0.28rem; color: var(--ink-soft); }
+  .speed-card li:last-child { margin-bottom: 0; }
+  .signal-positive { background: var(--grey-1); border: 1px solid var(--rule); }
+  .signal-positive h4 { color: var(--ink); }
+  .signal-risk { background: var(--accent); border: 1px solid var(--accent); color: var(--accent-on); }
+  .signal-risk h4 { color: var(--accent-on); }
+  .speed-card ul li.muted { color: var(--ink-mute); font-style: italic; list-style: none; }
+  .signal-watch { background: var(--grey-1); border: 1px solid var(--rule); }
+  .signal-watch h4 { color: var(--ink); }
+  .signal-action { background: var(--grey-1); border: 1px solid var(--rule); }
+  .signal-action h4 { color: var(--ink); }
+
+  /* ── Policy Momentum ── */
+  .momentum-section {
+    margin-top: 4rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  .momentum-row {
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.6rem;
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+  }
+  .momentum-thread {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+  }
+  .momentum-arrow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    margin-bottom: 0.4rem;
+  }
+  .momentum-from { color: var(--ink-mute); }
+  .momentum-chevron { color: var(--ink-mute); }
+  .momentum-to { color: var(--ink); font-weight: 600; }
+  .momentum-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.12rem 0.5rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .momentum-interp {
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .momentum-absent {
+    margin-top: 0.8rem;
+    padding: 0.6rem 0.9rem;
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--ink);
+    font-family: var(--sans);
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.5rem;
+    align-items: baseline;
+  }
+  .momentum-absent-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--ink);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    text-transform: uppercase;
+  }
+  .momentum-absent-item {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.12rem 0.45rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+  }
+  .word-cloud-section {
+    margin-top: 4rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  .word-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.8rem;
+    align-items: baseline;
+    padding: 0.8rem 0;
+    line-height: 1.8;
+  }
+  .wc-word {
+    font-family: var(--sans);
+    color: var(--ink);
+    cursor: default;
+    transition: opacity 0.15s, background 0.15s, color 0.15s;
+    white-space: nowrap;
+    padding: 0 0.2rem;
+  }
+  .wc-word:hover { opacity: 1 !important; background: var(--accent); color: var(--accent-on); }
+
+  /* ── Wind indicators ── */
+  .wind-section {
+    margin-top: 4rem;
+    padding: 1.2rem 1.3rem;
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+  }
+  .wind-header { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.5rem; }
+  .wind-header .speed-read-title { margin: 0; }
+  .wind-sentiment {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.15rem 0.55rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .wind-summary {
+    font-family: var(--sans);
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    margin: 0 0 1rem;
+    line-height: 1.55;
+  }
+  .wind-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.6rem;
+  }
+  @media (max-width: 640px) { .wind-grid { grid-template-columns: repeat(2, 1fr); } }
+  .wind-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 0.6rem 0.75rem;
+  }
+  .wind-label { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-mute); letter-spacing: 0.06em; text-transform: uppercase; }
+  .wind-bar { display: flex; gap: 3px; align-items: center; }
+  .heat-dot { width: 8px; height: 8px; }
+  .heat-on { background: var(--ink); }
+  .heat-off { background: var(--grey-2); }
+
+  /* ── Feed cards ── */
+  .feed-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.4rem; }
+  .feed-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 1.1rem 1.3rem 1rem;
+    transition: border-color 0.15s;
+    border-left: 3px solid transparent;
+  }
+  .feed-card:hover { border-color: var(--ink); border-left-color: var(--accent); }
+  .feed-card.is-tab-hidden { display: none; }
+  .card-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.45rem;
+    margin-bottom: 0.55rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--ink-mute);
+  }
+  .card-source { font-weight: 600; color: var(--ink); letter-spacing: 0.02em; }
+  .card-sep { color: var(--rule); }
+  .card-date { color: var(--ink-mute); }
+  .card-cat {
+    padding: 0.12rem 0.5rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+    letter-spacing: 0.02em;
+  }
+  .card-badge--en {
+    padding: 0.12rem 0.45rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    background: var(--ink);
+    color: var(--paper);
+    letter-spacing: 0.04em;
+  }
+  .card-rank { margin-left: auto; color: var(--ink-mute); font-size: 0.68rem; font-family: var(--mono); }
+  .card-title {
+    font-family: var(--sans);
+    font-size: 1.3rem;
+    font-weight: 200;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.6rem;
+    color: var(--ink);
+  }
+  .card-title a { color: inherit; text-decoration: none; }
+  .card-title a:hover { background: var(--accent); color: var(--accent-on); }
+  .card-excerpt {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    margin: 0;
+    font-weight: 300;
+  }
+
+  /* ── Analysis sub-tabs ── */
+  .analysis-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 1.6rem;
+  }
+  .atab {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.55rem 1.1rem;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    background: none;
+    color: var(--ink-mute);
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+    text-transform: uppercase;
+  }
+  .atab:hover { color: var(--ink); }
+  .atab.is-active { color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* ── History table ── */
+  .hist-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.84rem; }
+  .hist-table th { font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-mute); border-bottom: 2px solid var(--ink); padding: 0.45rem 0.55rem; text-align: left; }
+  .hist-table td { padding: 0.5rem 0.55rem; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-soft); }
+  .hist-table tr:hover td { background: var(--grey-1); }
+  .hist-table a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  .hist-table a:hover { background: var(--accent); color: var(--accent-on); }
+  .hist-mainline { max-width: 320px; line-height: 1.4; font-size: 0.8rem; }
+
+  /* ── Trend grid ── */
+  .trend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem; }
+  @media (max-width: 600px) { .trend-grid { grid-template-columns: 1fr; } }
+  .trend-card { background: var(--grey-1); border: 1px solid var(--rule); padding: 0.9rem 1rem; }
+  .trend-card-title { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-mute); letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 0.6rem; }
+  .view-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--ink);
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  .view-tab {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.6rem 1.3rem;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    background: none;
+    color: var(--ink-mute);
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+    text-transform: uppercase;
+  }
+  .view-tab:hover { color: var(--ink); }
+  .view-tab.is-active { color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* ── Analysis panel ── */
+  .analysis-panel { max-width: 860px; margin: 0 auto; padding: 1.5rem; }
+  .analysis-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2.4rem;
+  }
+  @media (max-width: 560px) { .analysis-summary { grid-template-columns: 1fr; } }
+  .ppio-index-card {
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+    padding: 1.3rem 1.5rem;
+  }
+  .ppio-index-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 0.5rem;
+  }
+  .ppio-index-score {
+    font-family: var(--sans);
+    font-size: min(8vw, 5rem);
+    font-weight: 200;
+    color: var(--ink);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    margin-bottom: 0.4rem;
+  }
+  .ppio-index-delta {
+    font-size: 1.1rem;
+    font-weight: 200;
+    margin-left: 0.5rem;
+  }
+  .ppio-index-interp {
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    font-weight: 300;
+  }
+  .analysis-section {
+    margin-bottom: 2.8rem;
+    padding-bottom: 2.2rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .analysis-section:last-child { border-bottom: none; }
+  .analysis-title {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 0 0 0.35rem;
+  }
+  .analysis-desc {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    color: var(--ink-mute);
+    margin: 0 0 1.2rem;
+    font-weight: 300;
+  }
+  .chart-wrap { position: relative; }
+  .chart-wrap--quadrant { max-width: 540px; margin: 0 auto; }
+  .chart-wrap--bar { max-width: 560px; }
+  .chart-wrap--donut { max-width: 380px; margin: 0 auto; }
+  .quadrant-bg {
+    position: absolute;
+    inset: 32px 8px 32px 48px;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .quadrant-bg .ql {
+    position: absolute;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.5rem;
+    opacity: 0.85;
+  }
+  .ql-tl { top: 4px; left: 4px; background: var(--ink); color: var(--paper); }
+  .ql-tr { top: 4px; right: 4px; background: var(--grey-2); color: var(--ink); }
+  .ql-bl { bottom: 4px; left: 4px; background: var(--accent); color: var(--accent-on); }
+  .ql-br { bottom: 4px; right: 4px; background: var(--grey-1); color: var(--ink); border: 1px solid var(--rule); }
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.9rem;
+    margin-top: 0.9rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+  }
+  .legend-item { display: flex; align-items: center; gap: 0.35rem; }
+  .legend-dot { width: 10px; height: 10px; flex-shrink: 0; }
+
+  .monthly-hero { margin: 1.5rem 0 1.2rem; padding-bottom: 1rem; border-bottom: 2px solid var(--ink); }
+  .monthly-kicker { display: block; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 0.45rem; }
+  .monthly-hero h1 { font-family: var(--sans); font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; letter-spacing: -0.03em; margin: 0 0 0.55rem; max-width: 820px; }
+  .monthly-meta { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-mute); margin: 0; }
+  .monthly-signals { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0.8rem 0 1rem; }
+  .monthly-signal-label { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.05em; color: var(--ink-mute); margin-right: 0.15rem; }
+  .monthly-signal-stat { display: inline-flex; align-items: center; gap: 0.28rem; padding: 0.2rem 0.45rem; border: 1px solid var(--rule); background: var(--bg); font-family: var(--mono); font-size: 0.7rem; color: var(--ink-soft); }
+  .monthly-signal-stat strong { color: var(--ink); }
+  .monthly-section { margin-top: 2.2rem; padding-top: 1.1rem; border-top: 2px solid var(--ink); }
+  .monthly-section-title { font-family: var(--mono); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); margin: 0 0 0.8rem; display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+  .monthly-count { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0; text-transform: none; color: var(--ink-mute); }
+  .monthly-deep { font-family: var(--mono); font-size: 0.64rem; color: var(--ink-mute); border: 1px solid var(--rule); padding: 0.05rem 0.3rem; margin-left: 0.15rem; }
+  .monthly-card-excerpt { margin: 0.25rem 0 0; }
+  .monthly-related { margin: 0.45rem 0 0; font-family: var(--mono); font-size: 0.7rem; color: var(--ink-mute); line-height: 1.5; }
+  .monthly-related a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+  .monthly-related a:hover { color: var(--link); border-bottom-color: var(--link); }
+  .monthly-related .sep { margin: 0 0.35rem; color: var(--rule); }
+  .monthly-speed-note { font-family: var(--sans); font-size: 0.78rem; color: var(--ink-mute); margin: -0.35rem 0 0.8rem; }
+  .monthly-speed-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+  .monthly-speed-card { border: 1px solid var(--rule); background: var(--bg); padding: 0.85rem 0.95rem; }
+  .monthly-speed-card h4 { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.05em; text-transform: uppercase; margin: 0 0 0.5rem; color: var(--ink); }
+  .monthly-speed-card ul { margin: 0; padding-left: 1.05rem; }
+  .monthly-speed-card li { font-family: var(--sans); font-size: 0.82rem; line-height: 1.55; color: var(--ink-soft); margin-bottom: 0.32rem; }
+  .monthly-speed-card li:last-child { margin-bottom: 0; }
+  .monthly-speed-card.positive { border-left: 4px solid #2f6f3a; }
+  .monthly-speed-card.risk { border-left: 4px solid #a13d2b; }
+  .monthly-speed-card.watch { border-left: 4px solid #a2781a; }
+  .monthly-speed-card.action { border-left: 4px solid #2e5c8a; }
+  .monthly-competitor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }
+  .monthly-competitor-card { border: 1px solid var(--rule); background: var(--bg); padding: 0.85rem 0.95rem; }
+  .monthly-competitor-card h4 { font-family: var(--mono); font-size: 0.8rem; margin: 0 0 0.15rem; color: var(--ink); }
+  .monthly-competitor-meta { font-family: var(--mono); font-size: 0.66rem; color: var(--ink-mute); margin: 0 0 0.4rem; }
+  .monthly-competitor-card p { font-family: var(--sans); font-size: 0.82rem; line-height: 1.55; color: var(--ink-soft); margin: 0; }
+  .monthly-footer { margin-top: 2.6rem; padding-top: 1.1rem; border-top: 1px dotted var(--rule); font-family: var(--mono); font-size: 0.75rem; color: var(--ink-mute); text-align: center; line-height: 1.8; }
+  .monthly-footer a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px dotted var(--rule); }
+  .monthly-footer a:hover { color: var(--link); border-bottom-color: var(--link); }
+  @media (max-width: 640px) {
+    .monthly-speed-grid { grid-template-columns: 1fr; }
+    .monthly-hero h1 { font-size: 1.55rem; }
+  }
+</style>
+</head>
+<body class="feed-page monthly-page">
+<header class="page-header">
+  <span class="brand">PPIO 产业政策信息流</span>
+  <span class="header-meta">2026-12 月报</span>
+  <nav class="header-nav" aria-label="导航">
+    <a href="index.html">今日</a>
+    <a href="monthly.html" aria-current="page">月报</a>
+    <a href="archive.html">日报存档 →</a>
+    <a href="manage.html">管理</a>
+  </nav>
+</header>
+<main class="feed">
+  <section class="monthly-hero">
+    <span class="monthly-kicker">PPIO 产业政策信息流 · Monthly</span>
+    <h1>2026 年 12 月：算力网进入建设实施，国产 Token 工厂开始降本竞速</h1>
+    <p class="monthly-meta">覆盖 2026-12-01 — 2026-12-15 · 更新 2026-12-15 · 数据来自 12 月日报与公开来源</p>
+  </section>
+  <p class="speed-read-mainline"><strong>本月主线：</strong>12 月的核心变化是“算力网从规划进入建设实施”与“国产 Token 工厂降本竞速”同时发生：中央经济工作会议把“六张网”写入 2027 年经济工作，国家数据局和各地算力券把政策推向需求端；无问芯穹、商汤、硅基流动在推理成本、Token 产能和 IPO 合规上给出新进展；DeepSeek / Kimi 加速上市，欧美则同步收紧 AI 内容标识与芯片/远程算力管制。</p>
+  <div class="monthly-signals" aria-label="本月信号概览"><span class="monthly-signal-label">本月信号</span><span class="monthly-signal-stat"><span class="signal-chip" data-tip="政策定调" aria-label="政策定调">🏛️</span> 政策定调 <strong>3</strong></span><span class="monthly-signal-stat"><span class="signal-chip" data-tip="监管合规" aria-label="监管合规">📜</span> 监管合规 <strong>3</strong></span><span class="monthly-signal-stat"><span class="signal-chip" data-tip="竞品动向" aria-label="竞品动向">⚔️</span> 竞品动向 <strong>4</strong></span><span class="monthly-signal-stat"><span class="signal-chip" data-tip="资本风向" aria-label="资本风向">💰</span> 资本风向 <strong>3</strong></span><span class="monthly-signal-stat"><span class="signal-chip" data-tip="海外镜像" aria-label="海外镜像">🌏</span> 海外镜像 <strong>2</strong></span><span class="monthly-signal-stat"><span class="signal-chip" data-tip="技术信号" aria-label="技术信号">🔬</span> 技术信号 <strong>3</strong></span></div>
+  <nav class="feed-tabs monthly-tabs" role="tablist" aria-label="按分类筛选"><button class="tab is-active" data-tab="all" role="tab" aria-selected="true">全部 <span class="tab-count">14</span></button>
+<button class="tab" data-tab="政策" role="tab" aria-selected="false">政策 <span class="tab-count">3</span></button>
+<button class="tab" data-tab="竞品" role="tab" aria-selected="false">竞品 <span class="tab-count">3</span></button>
+<button class="tab" data-tab="监管" role="tab" aria-selected="false">监管 <span class="tab-count">2</span></button>
+<button class="tab" data-tab="资本" role="tab" aria-selected="false">资本 <span class="tab-count">3</span></button>
+<button class="tab" data-tab="海外" role="tab" aria-selected="false">海外 <span class="tab-count">1</span></button>
+<button class="tab" data-tab="技术" role="tab" aria-selected="false">技术 <span class="tab-count">2</span></button>
+<button class="tab" data-tab="治理" role="tab" aria-selected="false">治理 <span class="tab-count">0</span></button></nav>
+  <section class="monthly-section">
+    <h2 class="monthly-section-title">本月重点 <span class="monthly-count">14 条 · 深度 9 条</span></h2>
+    <ol class="feed-list">
+      <li class="feed-card" data-deep="true" data-tags="政策">
+        <div class="card-header">
+          <span class="card-source">新华社 / 中国政府网</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-10</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">政策</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="政策定调" aria-label="政策定调">🏛️</span></span>
+          <span class="card-rank">#01</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm" target="_blank" rel="noopener">中央经济工作会议：“六张网”写入 2027 年经济工作，算力网从规划进入建设实施</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 9 日至 10 日，中央经济工作会议在北京举行。会议部署 2027 年经济工作，提出加快推进“十五五”规划 109 项重大工程项目和“六张网”规划建设，引导金融机构加大对科技创新、“六张网”建设等领域的支持；同时提出深入实施“人工智能+”行动、建立完善人工智能治理和风险防范处置体系、加强对人工智能就业影响的监测评估和有效应对。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>算力网被纳入 2027 年经济工作和“六张网”建设实施，金融机构支持力度上升；PPIO 边缘节点可作为算力网末端/区域节点，参与地方“六张网”项目、算力券和算电协同试点。“人工智能+”行动继续推进，也扩大了 Token/Agent 服务需求。</p>
+        <p><strong>🔴 风险信号：</strong>会议同时强调 AI 治理、风险防范处置和就业影响监测，后续可能出台更细的合规要求；“深入整治内卷式竞争”可能影响算力/Token 价格战，PPIO 的低价竞争策略需要评估。</p>
+        <p><strong>🟡 待观察：</strong>2027 年“六张网”项目清单、中央预算内投资/政策性金融工具的具体投向；AI 治理与就业影响监测的配套文件。</p>
+        <p><strong>📋 行动建议：</strong>GR/招股书引用会议表述，把 PPIO 定位为算力网末端/边缘节点；主动对接地方算力券、算电协同和“六张网”项目；同步准备 AI 治理合规材料。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://finance.people.com.cn/BIG5/n1/2026/1211/c70846-40849804.html" target="_blank" rel="noopener">人民日报：“六张网”打开投资新空间</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="政策">
+        <div class="card-header">
+          <span class="card-source">国家数据局</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-01</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">政策</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="政策定调" aria-label="政策定调">🏛️</span></span>
+          <span class="card-rank">#02</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.nda.gov.cn/sjj/ywpd/szjj/1201/20261127234140760832647_pc.html" target="_blank" rel="noopener">国家数据局《数字经济发展“十五五”行动计划》：加快全国一体化算力网，探索数据赋能“六张网”</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">国家数据局组织实施《数字经济发展“十五五”行动计划》，提出到 2030 年数字经济核心产业增加值占 GDP 比重达到 12.5%；加快构建全国一体化算力网、建设运营国家数据基础设施，在有条件的地区探索数据赋能“六张网”规划协同、标准衔接、运管协调、服务联动；发展数据、算力等数智服务交付新业态，探索布局数据跨境流动服务基础设施。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>全国一体化算力网、国家数据基础设施、“六张网”数据协同，为 PPIO 边缘算力/数据服务提供政策入口；数据跨境流动服务基础设施对海外 AI 事业部有利。</p>
+        <p><strong>🔴 风险信号：</strong>数据要素流通、价格形成、收益分配和跨境规则趋严；数字经济促进法推进；若数据/算力服务被纳入监管，合规成本上升。</p>
+        <p><strong>🟡 待观察：</strong>国家数据基础设施试点、“六张网”数据协同试点、数据跨境流动服务基础设施落地；地方数据局的项目/采购。</p>
+        <p><strong>📋 行动建议：</strong>GR/边缘云：梳理 PPIO 节点如何接入全国一体化算力网/国家数据基础设施；关注地方数据局试点；海外 AI 评估数据跨境服务基础设施。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://dzswgf.mofcom.gov.cn/news/phone/43/2026/12/m-1796104617648.html" target="_blank" rel="noopener">人民邮电报：数字经济发展“十五五”行动计划实施</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="政策">
+        <div class="card-header">
+          <span class="card-source">证券时报 / 21世纪经济报道</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-10</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">政策</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="政策定调" aria-label="政策定调">🏛️</span><span class="signal-chip" data-tip="技术信号" aria-label="技术信号">🔬</span></span>
+          <span class="card-rank">#03</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://stcn.com/article/detail/4374634.html" target="_blank" rel="noopener">算力需求侧升温：多地算力券进入“亿元时代”，中国电信 253 亿元超节点集采候选人公示</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 10 日，媒体报道武汉新版算力券年度补贴总额从 1000 万元提高到 1 亿元、单个主体年度补贴上限从 20 万元提高到 300 万元，并将 Token 服务、量子算力、OPC 纳入补贴；上海 6 亿元、深圳 5 亿元、杭州 2.5 亿元等也加大补贴。12 月 8 至 9 日，中国电信 2026 年智算超节点（N 系列）集采公示中标候选人，平均报价约 253 亿元，采购 5248 台智算服务器及配套存储/RoCE 交换机，多家华为生态厂商入围。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>算力券从“补建设”转向“补调用、补 Token”，降低客户使用边缘算力/Token 的成本；超节点/系统级采购说明推理需求向集群和系统能力集中，PPIO 可提供边缘节点、异构调度和 Token 服务。</p>
+        <p><strong>🔴 风险信号：</strong>补贴和集采偏向运营商、华为生态和大型集群，第三方边缘云可能拿不到份额；Token 补贴可能压低价格，PPIO 毛利承压。</p>
+        <p><strong>🟡 待观察：</strong>2027 年算力券预算/Token 补贴范围；运营商超节点集采份额；国家人工智能券试点。</p>
+        <p><strong>📋 行动建议：</strong>GR/边缘云：申请地方算力券/Token 补贴资质；与运营商/国产芯片生态合作；用边缘节点承接区域推理/低时延场景。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://www.ccidcom.com/jisuan/20261209/yHvHi2YRxTnpxbr5x1d56pe6ordi8.html" target="_blank" rel="noopener">通信世界：253 亿超节点大单，六家厂商入围</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="竞品">
+        <div class="card-header">
+          <span class="card-source">量子位</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-14</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">竞品</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="竞品动向" aria-label="竞品动向">⚔️</span></span>
+          <span class="card-rank">#04</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.163.com/dy/article/LE4AE1HO0511DSSR.html" target="_blank" rel="noopener">无问芯穹夏立雪：线上推理成本降至 1/20，HIKER 算子优化智能体开始“用 Agent 反哺 Infra”</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 14 日，无问芯穹 CEO 夏立雪在 MEET2027 上称，公司线上生产系统推理成本已降到原来的 1/20；自研 PDD 异构混推架构较单一芯片集群降本 10%-15%；平台 Token 量今年增长 130 倍，95% 需求来自 Agent。公司推出算子优化智能体 HIKER，在 NVIDIA SOL-ExecBench 四大赛道获第一，并在海光 BW1100 上使 GLM-5.3-Flash 单并发解码速度达原实现的 3.21 倍。此前 11 月 26 日，天翼云与无问芯穹合资的翼芯智能揭牌。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>无问芯穹验证了 Agent 驱动的 Token 需求与国产异构算力降本路径，PPIO 可以在边缘节点复刻“多芯片 + Agent 优化”，承接低时延/数据本地化场景。</p>
+        <p><strong>🔴 风险信号：</strong>直接竞品：1/20 成本、HIKER、翼芯智能的运营商渠道，可能把 Token 推理价格打到 PPIO 难以匹配；其“企业级智能体服务平台”继续向 Agent 平台延伸，与 Sandbox 形成重叠。</p>
+        <p><strong>🟡 待观察：</strong>HIKER 客户/商业化；翼芯智能的推理引擎与政企订单；无问芯穹 IPO 进展（此前 C 轮/累计融资）。</p>
+        <p><strong>📋 行动建议：</strong>竞品档案更新；对 1/20 成本口径做拆解；明确 PPIO 边缘/私有部署的差异化（时延、数据驻留、异构调度）；监测其 Agent 平台/渠道。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://www.stdaily.com/web/gdxw/2026-11/30/content_621671.html" target="_blank" rel="noopener">科技日报：天翼云与无问芯穹合资公司揭牌</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="竞品">
+        <div class="card-header">
+          <span class="card-source">量子位</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-09</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">竞品</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="竞品动向" aria-label="竞品动向">⚔️</span></span>
+          <span class="card-rank">#05</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.163.com/dy/article/LE1M35J00511DSSR.html" target="_blank" rel="noopener">商汤大装置：异构混推仅用 20% 高阶算力实现同等 Token 产能，日均服务 6 万亿 Token</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 9 日，商汤大装置 CTO 宣善明在 MEET2027 上称，公司用国产卡 + 高阶卡混合异构 PD 分离推理，仅需原来 20% 的高阶算力即可实现同等 Token 产能；主流国产芯片 MFU 提升 85%-152%，推理性价比约为 NVIDIA H 系列的 1.25 倍。截至 2026 年 10 月，Token 工厂日均服务量 6 万亿，预计全年增长 25 倍；2027 年押注超节点与全国产化集群。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>商汤验证了异构混推/国产算力在 Token 工厂的规模化价值，PPIO 边缘云可以采用类似的多芯片调度，服务区域/低时延推理。</p>
+        <p><strong>🔴 风险信号：</strong>商汤的集群规模、运营商/政企渠道、1.25 倍 NVIDIA H 的性价比，可能压缩第三方推理/Token 服务空间；其 Token 工厂与 PPIO 的 AI Infra 叙事直接竞争。</p>
+        <p><strong>🟡 待观察：</strong>2027 年 10 万亿 Token/日目标；超节点/全国产化进展；客户结构与价格。</p>
+        <p><strong>📋 行动建议：</strong>竞品档案更新；对比商汤 Token 工厂与 PPIO 边缘云的场景边界；强化私有化/边缘/异构调度差异。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://www.infoq.cn/article/sd7guGlqoshQQlLxrKBI" target="_blank" rel="noopener">InfoQ：商汤大装置 Token 工厂实践</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="监管">
+        <div class="card-header">
+          <span class="card-source">凤凰网 / 观察者网</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-11</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">监管</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="监管合规" aria-label="监管合规">📜</span><span class="signal-chip" data-tip="竞品动向" aria-label="竞品动向">⚔️</span></span>
+          <span class="card-rank">#06</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.ifeng.com/c/8ynxGxm1UKD" target="_blank" rel="noopener">证监会六问硅基流动境外上市备案：股权定价、员工持股与利益输送；Token 平台盈利承压</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">中国证监会对硅基流动境外发行上市备案提出六项补充材料要求，聚焦递表前 12 个月新增股东入股定价、四家员工持股平台的 GP/份额安排、外部顾问与劳务人员参与股权激励、境外子公司外汇合规、国有股东标识及“全流通”股份权利瑕疵等。硅基流动 2026 年 6 月 30 日递交港交所申请，2026 年累计融资近 29 亿元，B+ 轮后估值超 70 亿元；2025 年营收 5533 万元、净亏损 3.45 亿元、综合毛利率 -24%。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>监管对 Token 平台 IPO 的穿透式问询，可能放缓硅基流动上市节奏，给 PPIO 留出窗口；PPIO 若以边缘/私有部署和硬件/平台协同为主，商业模式可与纯 Token 平台区分。</p>
+        <p><strong>🔴 风险信号：</strong>六问指向的股权定价、员工持股平台、外部人员激励、利益输送等问题，是 PPIO 未来 CSRC/港交所备案同样会面对的；硅基流动的负毛利和亏损说明独立 Token 平台盈利困难，若 PPIO 的 Token/推理业务被拿来对标，估值与盈利叙事会受压。</p>
+        <p><strong>🟡 待观察：</strong>证监会反馈回复、港交所聆讯、2025/2026 财务数据、2026 年 6 月融资后估值 77.4 亿元与 2026 年 29 亿元融资；硅基流动 IPO 进度。</p>
+        <p><strong>📋 行动建议：</strong>IPO/GR：以硅基流动六问为清单做一次股权/ESOP/定价/关联交易自查；准备境外子公司外汇、国有股东标识、全流通股份材料；竞品档案更新；监测其上市进度。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://www.stcn.com/article/detail/4315964.html" target="_blank" rel="noopener">证券时报：硅基流动赴港 IPO 进程提速</a><span class="sep">·</span><a href="https://36kr.com/p/4066517419922564" target="_blank" rel="noopener">36氪：Token 生意火了，但头部中间商还没赚到钱</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="竞品">
+        <div class="card-header">
+          <span class="card-source">IT之家</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-02</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">竞品</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="竞品动向" aria-label="竞品动向">⚔️</span></span>
+          <span class="card-rank">#07</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.163.com/dy/article/LD80CUP60511B8LM.html" target="_blank" rel="noopener">AWS 推出 AI Factories：Anthropic、OpenAI 模型可部署进客户自有数据中心</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 2 日，AWS 在 re:Invent 上宣布 AI Factories：客户提供数据中心场地与电力，AWS 负责构建、托管 AI 基础设施，客户可通过 Bedrock 接口调用 Anthropic Claude 和 OpenAI 模型；AWS Nitro 对 AI 芯片实行零操作员访问权限，推理数据留在客户受控设施内。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>验证了“AI 进客户自有数据中心/主权云”的需求，PPIO 边缘云/私有化部署可以定位为更轻、更贴近区域/数据驻留的替代方案，尤其在国内/亚洲客户。</p>
+        <p><strong>🔴 风险信号：</strong>AWS 以托管服务 + 前沿模型 + Nitro 安全把 AI 工厂标准化，可能抢走大型企业/主权客户的私有 AI 基础设施预算；PPIO 需要明确差异化（边缘时延、成本、国产模型/芯片、中立性）。</p>
+        <p><strong>🟡 待观察：</strong>AWS AI Factories 客户与定价；是否进入中国/亚洲市场；Anthropic/OpenAI 模型部署范围。</p>
+        <p><strong>📋 行动建议：</strong>海外/边缘云：对标 AWS AI Factories，形成“边缘/私有 AI 工厂”方案；与国产模型/芯片伙伴合作；监测其渠道。</p>
+      </details>
+        
+      </li>
+<li class="feed-card" data-deep="false" data-tags="资本">
+        <div class="card-header">
+          <span class="card-source">智东西</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-04</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">资本</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="资本风向" aria-label="资本风向">💰</span></span>
+          <span class="card-rank">#08</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://m.sohu.com/coo/zmtq/1110399973_122014422" target="_blank" rel="noopener">Baseten 完成 30 亿美元 G 轮融资，估值达 300 亿美元</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 4 日，AI Infra 公司 Baseten 宣布完成 30 亿美元 G 轮融资，估值 300 亿美元；Sands Capital、Altimeter Capital 领投，英伟达、Google CapitalG 等参投。2026 年三轮累计融资 48 亿美元，估值从年初 50 亿美元升至 300 亿美元。Baseten 通过多云 GPU 调度/推理优化降低企业模型运行成本。</p>
+        
+        
+      </li>
+<li class="feed-card" data-deep="false" data-tags="资本">
+        <div class="card-header">
+          <span class="card-source">观察者网 / 路透</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-10</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">资本</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="资本风向" aria-label="资本风向">💰</span></span>
+          <span class="card-rank">#09</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.163.com/dy/article/LDQH608R051481US.html" target="_blank" rel="noopener">DeepSeek 据报寻求约 2500 亿美元估值 IPO，计划 2027 年 2 月提交上海上市申请</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">据路透社 12 月 10 日报道，DeepSeek 寻求在 IPO 中取得约 2500 亿美元估值，计划 2027 年 2 月初提交上海上市申请。2026 年 10 月一轮融资超 1000 亿元、估值超 6000 亿元；6 月融资约 500 亿元、估值近 4000 亿元。公司未回应。</p>
+        
+        
+      </li>
+<li class="feed-card" data-deep="false" data-tags="资本">
+        <div class="card-header">
+          <span class="card-source">华尔街见闻 / 晚点 LatePost</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-07</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">资本</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="资本风向" aria-label="资本风向">💰</span></span>
+          <span class="card-rank">#10</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://wallstreetcn.com/livenews/3159292" target="_blank" rel="noopener">月之暗面 Kimi 据报秘密递交港交所 A1，拟以 500 亿美元投前估值融资</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">据晚点 LatePost 12 月 7 日报道，月之暗面（Kimi）本周以保密形式向港交所递交 A1 文件，启动港股 IPO；公司回应“对市场传闻不予置评”。同时据报正以 500 亿美元投前估值推进新一轮融资，可能是 IPO 前最后一轮。</p>
+        
+        
+      </li>
+<li class="feed-card" data-deep="false" data-tags="技术">
+        <div class="card-header">
+          <span class="card-source">The Register</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-14</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">技术</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="技术信号" aria-label="技术信号">🔬</span></span>
+          <span class="card-rank">#11</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510" target="_blank" rel="noopener">DeepSeek V4.1-Flash-1214 训练同时使用华为昇腾 950DT 与英伟达芯片</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">DeepSeek 发布说明称，V4.1-Flash-1214 的训练同时使用华为昇腾 950DT 与英伟达芯片，但未披露英伟达芯片型号、两家芯片各自占比或用于哪个训练阶段。新版支持并行工具调用，API 价格不变，Terminal-Bench 4.1 得分从 39.2 升至 61.1。</p>
+        
+        
+      </li>
+<li class="feed-card" data-deep="false" data-tags="技术">
+        <div class="card-header">
+          <span class="card-source">OpenAI</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-14</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">技术</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="技术信号" aria-label="技术信号">🔬</span></span>
+          <span class="card-rank">#12</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI 推出 Skydive：ChatGPT 用实时屏幕视频操作电脑；Gemini 同步上线后台 Agent</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">OpenAI 在 macOS 版 ChatGPT 推出 Skydive，用实时屏幕视频和语音驱动电脑操作，OSWorld 2.1 单任务用时从约 11 分钟降至约 2 分钟。同日 Google 在美国、加拿大、澳大利亚、韩国推出 Gemini Agent，支持在同一对话中交办后台任务、查邮件、打电话和通过 UCP 下单。</p>
+        
+        <p class="monthly-related">相关：<a href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent" target="_blank" rel="noopener">The Verge：Google Gemini Agent</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="海外">
+        <div class="card-header">
+          <span class="card-source">欧盟 / 希腊政府</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-02</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">海外</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="监管合规" aria-label="监管合规">📜</span><span class="signal-chip" data-tip="海外镜像" aria-label="海外镜像">🌏</span></span>
+          <span class="card-rank">#13</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://ai.gov.gr/en/announcements/eu-ai-act-new-prohibitions-and-mandatory-marking-of-ai-generated-content-for-all-systems-apply-from-2-december/" target="_blank" rel="noopener">欧盟 AI 法案两项关键条款生效：新增非自愿私密内容/儿童性虐待禁令，生成内容标识过渡期结束</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">12 月 2 日，欧盟 AI 法案两项条款生效：一是新增禁止生成/操纵未经同意的不良性内容及儿童性虐待内容的 AI 系统，提供者和部署者均受约束；二是既有生成式 AI 系统（2026 年 8 月 2 日前投放市场）的机器可读标识过渡期结束。违反禁令最高可罚 3500 万欧元或全球年营收 7%。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>内容标识与禁令带来 AI 内容合规测试/溯源需求，Sandbox 可切入；PPIO 的私有/合规推理可以承接对数据/内容合规要求高的客户。</p>
+        <p><strong>🔴 风险信号：</strong>内容类客户面临禁令/罚款；标识技术可能被压缩/转码规避；AI Office 执法加强；PPIO 海外客户需做内容合规。</p>
+        <p><strong>🟡 待观察：</strong>执法案例/指南；标识技术标准；成员国执行差异；中国 AI 内容标识规则是否跟进。</p>
+        <p><strong>📋 行动建议：</strong>海外 AI/Sandbox：把 AI 内容标识/深伪检测纳入测试用例；客户梳理；合规地图更新。</p>
+      </details>
+        <p class="monthly-related">相关：<a href="https://m.gmw.cn/2026-12/04/content_1304591754.htm" target="_blank" rel="noopener">光明网：欧盟 AI 法案两项关键规定正式生效</a></p>
+      </li>
+<li class="feed-card" data-deep="true" data-tags="监管">
+        <div class="card-header">
+          <span class="card-source">商务部</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-10</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">监管</span>
+          <span class="monthly-deep">深度</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="监管合规" aria-label="监管合规">📜</span><span class="signal-chip" data-tip="海外镜像" aria-label="海外镜像">🌏</span></span>
+          <span class="card-rank">#14</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://cacs.mofcom.gov.cn/article/gnwjmdt/sb/zm/202612/190027.html" target="_blank" rel="noopener">美国 2027 财年国防授权法案纳入多项 AI/芯片管制法案，商务部回应将坚决反制</a>
+        </h2>
+        <p class="card-excerpt monthly-card-excerpt">美国会把《硬件技术控制多边协同法案》（MATCH）、《人工智能监管法案》、《远程访问安全法案》、《芯片安全法案》及《阻止大规模对抗性蒸馏活动法案》等涉华法案主要内容纳入 2027 财年国防授权法案审议文本，可能在年底前成法。商务部回应称相关法案将进一步加严芯片和算力对华出口管制、胁迫第三方配合、炮制“模型提取”威胁制裁，中方坚决反对并将坚决反制。</p>
+        <details class="ppio-signal">
+        <summary>PPIO 信号</summary>
+        <p><strong>🟢 利好信号：</strong>美国管制升级强化国内自主可控算力叙事，PPIO 多芯片/边缘调度可受益；国内客户加速转向国产算力。</p>
+        <p><strong>🔴 风险信号：</strong>芯片/算力/远程访问/模型蒸馏管制可能覆盖 PPIO 海外算力服务和客户；第三方/远程云访问受限；供应链和合规风险。</p>
+        <p><strong>🟡 待观察：</strong>NDAA 最终成法/生效；BIS 实施细则；“远程访问安全”是否覆盖云服务；中方反制。</p>
+        <p><strong>📋 行动建议：</strong>海外 AI/GR：做 NDAA 情景预案；评估远程算力/跨境云风险；采购端国产芯片/多元异构；招股书风险因素。</p>
+      </details>
+        
+      </li>
+    </ol>
+  </section>
+  <section class="monthly-section">
+    <h2 class="monthly-section-title">PPIO 信号速读 <span class="monthly-count">仅 lane:attend 条目</span></h2>
+    <p class="monthly-speed-note">本月重点条目中的深度处理部分；lane:silent 条目保留在上方要闻区，不进入速读。</p>
+    <div class="monthly-speed-grid"><div class="monthly-speed-card positive">
+        <h4>🟢 利好信号</h4>
+        <ul><li>中央经济工作会议把“六张网”写入 2027 年经济工作，算力网从规划进入建设实施；金融机构支持和地方算力券/Token 补贴从“补建设”转向“补调用”，PPIO 边缘云和 Token 服务面临需求侧政策窗口。</li><li>无问芯穹（线上推理成本降至 1/20）与商汤（20% 高阶算力实现同等 Token 产能）验证了国产异构算力和 Agent Token 需求的可持续性，PPIO 可在边缘节点复制多芯片/异构调度。</li><li>硅基流动被证监会六问，短期可能放缓其港股 IPO 节奏；PPIO 若以边缘/私有部署和硬件协同为主，可在纯 Token 平台的竞争中获得差异化窗口。</li><li>AWS AI Factories 把 Anthropic/OpenAI 模型送进客户自有数据中心，验证了“AI 进企业机房/主权云”的需求；PPIO 边缘/私有 AI 工厂可以定位为更轻、更贴近区域和数据驻留的替代方案。</li></ul>
+      </div><div class="monthly-speed-card risk">
+        <h4>🔴 风险信号</h4>
+        <ul><li>无问芯穹（1/20 成本、翼芯智能的运营商渠道）与商汤（日均 6 万亿 Token、1.25 倍 NVIDIA H 系列性价比）可能把推理/Token 价格打到第三方难以匹配，PPIO 边缘云毛利承压。</li><li>硅基流动六问直指股权定价、员工持股平台、外部人员激励和利益输送；PPIO 的 VIE/CSRC 备案/ESOP 需要提前自查。其 2025 年净亏 3.45 亿元、毛利率 -24%，也提示独立 Token 平台的商业模式风险。</li><li>美国 2027 财年国防授权法案纳入 AI Overwatch、Chip Security、MATCH、Remote Access Security 和反蒸馏法案，若成法将加严芯片/算力/远程访问管制；PPIO 海外 AI 业务、供应链和跨境算力服务风险上升。</li><li>欧盟 AI 法案新增非自愿私密内容/儿童性虐待禁令，生成内容标识过渡期结束；内容类客户合规成本上升。中央经济工作会议同时强调 AI 治理、就业影响监测和“内卷式竞争”整治，价格策略和合规叙事需要调整。</li></ul>
+      </div><div class="monthly-speed-card watch">
+        <h4>🟡 待观察</h4>
+        <ul><li>2027 年“六张网”项目清单与资金投向；国家数据局数据基础设施试点；各地算力券/Token 补贴预算及国家人工智能券试点。</li><li>无问芯穹 HIKER 商业化、翼芯智能订单与 IPO 进度；商汤 Token 工厂 2027 年 10 万亿 Token/日目标；硅基流动证监会反馈回复与港交所聆讯。</li><li>AWS AI Factories 的客户、定价与亚洲/中国市场进展。</li><li>美国 NDAA 最终成法与 BIS 实施细则、远程算力/云服务是否被纳入；欧盟 AI 法案执法案例与标识技术标准。</li></ul>
+      </div><div class="monthly-speed-card action">
+        <h4>📋 行动建议</h4>
+        <ul><li>GR / IPO：以硅基流动六问为清单，做一次股权定价、员工持股平台、外部人员激励、关联交易与境外外汇自查；跟踪六张网、算力券、数据基础设施项目。</li><li>竞品：更新无问芯穹、商汤、硅基流动档案；拆解 1/20 成本与 Token 工厂经济性；明确 PPIO 边缘/私有部署的差异化（时延、数据驻留、异构调度）。</li><li>产品：Sandbox 增加 AI 内容标识/深伪检测/Agent 沙盒测试；边缘云做多芯片/异构调度 benchmark，形成可对外的成本/时延数据。</li><li>海外：做 NDAA 与 AWS AI Factories 情景预案；评估远程算力、跨境数据和美国模型/芯片依赖；准备国产芯片/区域节点方案。</li></ul>
+      </div></div>
+  </section>
+  <section class="monthly-section">
+    <h2 class="monthly-section-title">竞品档案更新 <span class="monthly-count">5 条</span></h2>
+    <div class="monthly-competitor-grid"><article class="monthly-competitor-card">
+        <h4>无问芯穹</h4>
+        <p class="monthly-competitor-meta">2026-12-14 · MEET2027</p>
+        <p>线上生产系统推理成本降至 1/20；自研 PDD 异构混推较单一芯片集群降本 10%-15%；平台 Token 量今年增长 130 倍、95% 来自 Agent；算子优化智能体 HIKER 在 NVIDIA SOL-ExecBench 四大赛道第一，在海光 BW1100 上使 GLM-5.3-Flash 单并发解码提速 3.21 倍。11 月 26 日与天翼云合资的翼芯智能揭牌；10 月据智东西报道完成 23 亿元 C 轮、累计融资 43 亿元并筹备 IPO。</p>
+      </article><article class="monthly-competitor-card">
+        <h4>商汤大装置</h4>
+        <p class="monthly-competitor-meta">2026-12-09 · MEET2027</p>
+        <p>异构混推仅用原来 20% 的高阶算力即可实现同等 Token 产能；主流国产芯片 MFU 提升 85%-152%，推理性价比约为 NVIDIA H 系列的 1.25 倍；截至 2026 年 10 月日均 Token 服务量 6 万亿，预计全年增长 25 倍；2027 年押注超节点与全国产化集群。11 月获信通院 Token 工厂“全栈服务型·领先级”评级。</p>
+      </article><article class="monthly-competitor-card">
+        <h4>硅基流动</h4>
+        <p class="monthly-competitor-meta">2026-12-11 · CSRC 备案反馈</p>
+        <p>证监会六问聚焦股权定价、员工持股平台、外部人员激励、利益输送等；2026 年 6 月 30 日递交港交所申请，2026 年累计融资近 29 亿元，B+ 轮后估值超 70 亿元；2025 年营收 5533 万元、净亏 3.45 亿元、综合毛利率 -24%。</p>
+      </article><article class="monthly-competitor-card">
+        <h4>AWS AI Factories</h4>
+        <p class="monthly-competitor-meta">2026-12-02 · re:Invent</p>
+        <p>客户提供数据中心场地/电力，AWS 负责构建和托管，客户通过 Bedrock 接口调用 Anthropic Claude 与 OpenAI 模型；Nitro 对 AI 芯片零操作员访问，推理数据留在客户受控设施内。</p>
+      </article><article class="monthly-competitor-card">
+        <h4>Baseten</h4>
+        <p class="monthly-competitor-meta">2026-12-04 · G 轮</p>
+        <p>完成 30 亿美元 G 轮融资，估值 300 亿美元；Sands Capital、Altimeter 领投，英伟达、Google CapitalG 等参投；2026 年三轮累计 48 亿美元，估值从年初 50 亿美元升至 300 亿美元。</p>
+      </article></div>
+  </section>
+  <div class="monthly-footer">
+    <a href="archive.html">日报存档 →</a> · <a href="index.html">今日信息流 →</a> · <a href="manage.html">管理</a><br>
+    月报不替代日报；日报与数据见 <a href="https://github.com/AlexZeng-eng/ppio-expresso" target="_blank" rel="noopener">GitHub 仓库</a>。
+  </div>
+</main>
+<script>
+  (function () {
+    const tabs = document.querySelectorAll('.monthly-tabs .tab');
+    const rows = document.querySelectorAll('.feed-card');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => { t.classList.remove('is-active'); t.setAttribute('aria-selected', 'false'); });
+        tab.classList.add('is-active');
+        tab.setAttribute('aria-selected', 'true');
+        const tag = tab.dataset.tab;
+        rows.forEach((row) => {
+          if (tag === 'all') row.classList.remove('is-tab-hidden');
+          else row.classList.toggle('is-tab-hidden', !(row.dataset.tags || '').split(/\s+/).includes(tag));
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
