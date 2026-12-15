@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T14:52:51.760Z",
+  "generated_at": "2026-12-15T19:51:31.218Z",
   "week": "2026-W51",
   "classifier": "rule-based",
   "total_raw": 15,
-  "total_curated": 9,
-  "attend_count": 3,
-  "silent_count": 6,
+  "total_curated": 10,
+  "attend_count": 5,
+  "silent_count": 5,
   "items": [
     {
       "id": "raw-002",
@@ -37,6 +37,29 @@
     },
     {
       "id": "raw-003",
+      "title": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sS09rNHZrQURsb2hRTElDNHRfeE5TSE1hS0o4OFF4ZDlWdzI3NUhGWWk4LU5YT1hZQWpYOG5HOVk1VFdST2tyN3V4Wl9uRDA5Z3VRRA?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-14",
+      "body_snippet": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 虎嗅网",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 - 虎嗅网 国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 虎嗅",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-004",
       "title": "从“卖算力”到“卖Token”：运营商Token工厂的五种模式（附六个案例） - QQ News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fLVdWVzBmS1hTd2lsSWkzRkhYQlpfZG9SV3VKWHMybGs5MWUya2N3eDFCZjRpNmVfbkZsZm5mcTV3eXRWUmtxUlRsQWZiWi02ejVzLVJn?oc=5",
       "source": "QQ News",
@@ -59,7 +82,7 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-004",
+      "id": "raw-005",
       "title": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ21sdFVwSktGdTYyTDdMUXpTWmpCbXJqWGJOdUtnaFJEcE9QVmZwWXNKOXBmQ1BoTWU5WEJZOE83UDJWdnFZY2pGZmw0b21hMVNESTJ6Y2dheE5ScUZLU3ZfOEdDR3dwWkc3ZE04YTJsYkFERHg5a2laNC00TmIxX3FEb2tQbUdMRUZTdTJOdw?oc=5",
       "source": "21财经",
@@ -82,17 +105,17 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-005",
-      "title": "一张“网”，如何让算力随需可达 - 人民网－江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PWF9PMmQ0Nk9SM0RDOElCaDlMaWZNSkhtR3phLXE5b1psbW1INjJGUzJlajhUU0RHSFlqVEgzY2xqSUlVOFc3UkFtVnByUDFHYUdnYlRwSDFzZExGdjRMTTVSWUd3Wms5VkE?oc=5",
-      "source": "人民网－江苏频道",
-      "category": "政策",
-      "published": "2026-12-13",
-      "body_snippet": "一张“网”，如何让算力随需可达 人民网－江苏频道",
+      "id": "raw-006",
+      "title": "“AI办事”成为核心卖点阶跃星辰发布首款手机 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wYUlpbnZpSXA5SWl1UWRFc2EyN3hFU0FQV0RWVU5PWnVvck5TbnhIRE1fN0lOdjREUTQtR0RVQVNXTllWWXJLaVhxUmZRSVBKd0lrLTRSVWRzLTMtcDBYc3RJXzBKNXI4ckJqRTVlMA?oc=5",
+      "source": "上观新闻",
+      "category": "竞品",
+      "published": "2026-12-14",
+      "body_snippet": "“AI办事”成为核心卖点阶跃星辰发布首款手机 上观新闻",
       "_query_boost": 25,
-      "lane": "silent",
+      "lane": "attend",
       "signals": [
-        "🔬"
+        "—"
       ],
       "is_deep_read": false,
       "compass_triggered": [
@@ -100,8 +123,13 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "一张“网”，如何让算力随需可达 - 人民网－江苏频道 一张“网”，如何让算力随需可达 人民网－江苏频道",
-      "ppio_signal": null,
+      "summary_cn": "“AI办事”成为核心卖点阶跃星辰发布首款手机 - 上观新闻 “AI办事”成为核心卖点阶跃星辰发布首款手机 上观新闻",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
       "_classified_by": "rule"
     },
     {
@@ -156,14 +184,42 @@
       "_classified_by": "rule"
     },
     {
-      "id": "raw-013",
-      "title": "中国多地密集推出“算力券” 算力政策从建设转向消费端 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HY1oyZEg0X1J1U1hTeGVFc2h4cVNZSEZFZGllY1dqdFNmTlVaQXhOTGdUdjZPR2czRjRkRXlmam8xa0o4TlFvTjRDdlFqR2xldWhPOUd6d2VBc3RDYy1rMVVleFp3LTlsQnI4?oc=5",
+      "id": "raw-009",
+      "title": "消息：英伟达暂停对中国交付多款合规AI晶片 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaMXotS2VkZHoyRGpYUDlVbko0RmdlXzB1ZXpIV040VGU5NkNNT2l0c29IbDB6c1VKRUFfZ0xiblFKWms4X2ZfNjhNazNTYlBnSnFtc2toZ0RuN2RqWmJYdUxsUnh4VXJzMHJR?oc=5",
       "source": "联合早报",
       "category": "海外",
-      "published": "2026-12-13",
-      "body_snippet": "中国多地密集推出“算力券” 算力政策从建设转向消费端 联合早报",
+      "published": "2026-12-15",
+      "body_snippet": "消息：英伟达暂停对中国交付多款合规AI晶片 联合早报",
       "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "📜"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "英伟达暂停对中国交付多款合规AI晶片 - 联合早报 消息：英伟达暂停对中国交付多款合规AI晶片 联合早报",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-010",
+      "title": "一张“网”，如何让算力随需可达 - 人民网－江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PWF9PMmQ0Nk9SM0RDOElCaDlMaWZNSkhtR3phLXE5b1psbW1INjJGUzJlajhUU0RHSFlqVEgzY2xqSUlVOFc3UkFtVnByUDFHYUdnYlRwSDFzZExGdjRMTTVSWUd3Wms5VkE?oc=5",
+      "source": "人民网－江苏频道",
+      "category": "政策",
+      "published": "2026-12-13",
+      "body_snippet": "一张“网”，如何让算力随需可达 人民网－江苏频道",
+      "_query_boost": 25,
       "lane": "silent",
       "signals": [
         "🔬"
@@ -174,22 +230,22 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "中国多地密集推出“算力券” 算力政策从建设转向消费端 - 联合早报 中国多地密集推出“算力券” 算力政策从建设转向消费端 联合早报",
+      "summary_cn": "一张“网”，如何让算力随需可达 - 人民网－江苏频道 一张“网”，如何让算力随需可达 人民网－江苏频道",
       "ppio_signal": null,
       "_classified_by": "rule"
     },
     {
-      "id": "raw-014",
-      "title": "每周一家跳槽公司——无问芯穹 - 电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ha3lTYU9vTHVNaVlWei1FMC1NZ0VHMlZEUXMwNjAxT0pCUUVEcVZPa2E3MTZ5YkUtYWh3M29sRzhWQXN5Ulc0LUZoUjdZNTMzMHJF?oc=5",
-      "source": "电子工程专辑EE Times China",
-      "category": "竞品",
-      "published": "2026-12-12",
-      "body_snippet": "每周一家跳槽公司——无问芯穹 电子工程专辑EE Times China",
-      "_query_boost": 20,
+      "id": "raw-013",
+      "title": "数美科技参编中国信通院《智能体安全护栏能力要求》 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LQjl0SGVQWWpwU3hwX3JaczV0SmVob3FEbExvUkU1NGlXeHVIdzhWZF9mR0RZaHZqajJoaC10elpGUlNBVEY5T0l3bFpfRmVLaHFTQXltMmo?oc=5",
+      "source": "驱动之家",
+      "category": "监管",
+      "published": "2026-12-15",
+      "body_snippet": "数美科技参编中国信通院《智能体安全护栏能力要求》 驱动之家",
+      "_query_boost": 15,
       "lane": "attend",
       "signals": [
-        "⚔️"
+        "—"
       ],
       "is_deep_read": false,
       "compass_triggered": [
@@ -197,36 +253,13 @@
         "c2",
         "c3"
       ],
-      "summary_cn": "每周一家跳槽公司——无问芯穹 - 电子工程专辑EE Times China 每周一家跳槽公司——无问芯穹 电子工程专辑EE Times China",
+      "summary_cn": "数美科技参编中国信通院《智能体安全护栏能力要求》 - 驱动之家 数美科技参编中国信通院《智能体安全护栏能力要求》 驱动之家",
       "ppio_signal": {
         "positive": "（待 AI 填写）",
         "risk": "（待 AI 填写）",
         "beneficiaries": "（待 AI 填写）",
         "pressure_parties": "（待 AI 填写）"
       },
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-015",
-      "title": "估值超70亿！证监会六问硅基流动，Token工厂深陷盈利困境 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WN3lqLWpKaTVfX1hxRmpkUndnYnMwZVk5cmFsa21meHJmSUxjOWRQNE8xd0lGMmRSNzQzQVRBelpWNmdQNWdKXzFzVXhnSnliUmc?oc=5",
-      "source": "Sohu",
-      "category": "竞品",
-      "published": "2026-12-12",
-      "body_snippet": "估值超70亿！证监会六问硅基流动，Token工厂深陷盈利困境 Sohu",
-      "_query_boost": 20,
-      "lane": "silent",
-      "signals": [
-        "💰"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "估值超70亿！证监会六问硅基流动，Token工厂深陷盈利困境 - Sohu 估值超70亿！证监会六问硅基流动，Token工厂深陷盈利困境 Sohu",
-      "ppio_signal": null,
       "_classified_by": "rule"
     }
   ]
