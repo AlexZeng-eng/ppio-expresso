@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T19:51:31.250Z",
+  "generated_at": "2026-12-16T11:57:10.712Z",
   "date": "2026-12-16",
   "date_label": "2026-12-16",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 0,
-    "📜": 1,
+    "📜": 0,
     "⚔️": 0,
     "💰": 0,
     "🌏": 0,
-    "🔬": 7
+    "🔬": 9
   },
   "speed_read": {
     "positive": [],
@@ -48,22 +48,6 @@
       "competition_axis": 0.7,
       "impact_score": 3,
       "axis_reason": "规则估算"
-    },
-    {
-      "id": "4",
-      "title": "消息：英伟达暂停对中国交付多款合规AI晶",
-      "policy_axis": -0.5,
-      "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "5",
-      "title": "数美科技参编中国信通院《智能体安全护栏能",
-      "policy_axis": 0,
-      "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
     }
   ],
   "ppio_index": {
@@ -73,7 +57,7 @@
       "policy_tailwind": 0,
       "competitive_pressure": 0,
       "capital_sentiment": 0,
-      "regulatory_risk": -5,
+      "regulatory_risk": 0,
       "overseas_headwind": 0
     },
     "interpretation": "规则估算，仅供参考"

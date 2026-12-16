@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:51:31.158Z",
+  "generated_at": "2026-12-16T11:57:10.616Z",
   "week": "2026-W51",
   "date_range": {
     "from": "2026-12-09",
@@ -19,22 +19,22 @@
     },
     {
       "id": "raw-002",
+      "title": "AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94cy1jcERnVlpaMEh1eWhmcF9QRXdOMENOMnNOTDdPVXJ4WEw2aXV2Wno0TlNER1VjM2tId1lOOEVYN3g3ZHpjR21RLWVzZnI2a21YbUd1eHJGV0RkUUVDTTR6U0w0TV9G?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-15",
+      "body_snippet": "AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌 联合早报",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-003",
       "title": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rWUdfVklTbE1ZNmg0aEFiQng3b21TX2tSSmtCdC1BSzNTcmNmQ3ZKUWVNeVpYNFZ3N1BsV19aOXVQVGx3X1ZRRUZ1NGVYTFJaRjhXbg?oc=5",
       "source": "虎嗅网",
       "category": "技术",
       "published": "2026-12-14",
       "body_snippet": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 虎嗅网",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-003",
-      "title": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sS09rNHZrQURsb2hRTElDNHRfeE5TSE1hS0o4OFF4ZDlWdzI3NUhGWWk4LU5YT1hZQWpYOG5HOVk1VFdST2tyN3V4Wl9uRDA5Z3VRRA?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-14",
-      "body_snippet": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 虎嗅网",
       "_query_boost": 0
     },
     {
@@ -59,6 +59,16 @@
     },
     {
       "id": "raw-006",
+      "title": "HAIC 2026｜我们相信，中国AI算力还有另一种可能 - 热点科技",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44TTIxa1BjYy0tdTBtWm15NS03Nk53R1ZibEF4NzVtTy1xY0M1MG9TTDB4RW5NbmhYVzVfYXdtbE8zeU1GQjdLQi1qamkzVjQ?oc=5",
+      "source": "热点科技",
+      "category": "竞品",
+      "published": "2026-12-16",
+      "body_snippet": "HAIC 2026｜我们相信，中国AI算力还有另一种可能 热点科技",
+      "_query_boost": 20
+    },
+    {
+      "id": "raw-007",
       "title": "“AI办事”成为核心卖点阶跃星辰发布首款手机 - 上观新闻",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wYUlpbnZpSXA5SWl1UWRFc2EyN3hFU0FQV0RWVU5PWnVvck5TbnhIRE1fN0lOdjREUTQtR0RVQVNXTllWWXJLaVhxUmZRSVBKd0lrLTRSVWRzLTMtcDBYc3RJXzBKNXI4ckJqRTVlMA?oc=5",
       "source": "上观新闻",
@@ -68,7 +78,7 @@
       "_query_boost": 25
     },
     {
-      "id": "raw-007",
+      "id": "raw-008",
       "title": "人工智能周报｜超节点采购单周开标逾 250 亿元，算力计价从\"卡\"转向\"系统\" - 证券之星",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbXpCQmJ5MGtpQ3ItbGxaeWphWV8ydXczNk5GWXJTUFFxVXFmUGl5emdZbEI2cnBiN2o4QTFzUlZWWWUyeEpsV1IyMzIwaVhhRDhsTy1wcXk3dUNzaGh5dnJ3?oc=5",
       "source": "证券之星",
@@ -78,7 +88,7 @@
       "_query_boost": 30
     },
     {
-      "id": "raw-008",
+      "id": "raw-009",
       "title": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1POXdnWWp5Z1lEUUV3MTEtWlFnZWdqRWhoNF9jRTVsVW85cFB3R1RvQXRqeWRvcHVObGQ1eXFEWWNnQnc3RW8zcGp0X0MzclJwbFE?oc=5",
       "source": "虎嗅网",
@@ -88,27 +98,36 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-009",
-      "title": "消息：英伟达暂停对中国交付多款合规AI晶片 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaMXotS2VkZHoyRGpYUDlVbko0RmdlXzB1ZXpIV040VGU5NkNNT2l0c29IbDB6c1VKRUFfZ0xiblFKWms4X2ZfNjhNazNTYlBnSnFtc2toZ0RuN2RqWmJYdUxsUnh4VXJzMHJR?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-15",
-      "body_snippet": "消息：英伟达暂停对中国交付多款合规AI晶片 联合早报",
+      "id": "raw-010",
+      "title": "算力上天：商业航天将云边端算力网络延伸至轨道，需求明确但散热、辐射与维护风险突出 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UZDk2WjJWT2ZqQWp1VzFoSEVjZ1VGUktBbkxIa3ZrZGIyY3Z0Y0dBT1FxcmR4VlFFZEtDQUtDYkdxRjc2TEVDbnVmMHMtSWpxaVV6bQ?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-16",
+      "body_snippet": "算力上天：商业航天将云边端算力网络延伸至轨道，需求明确但散热、辐射与维护风险突出 虎嗅网",
       "_query_boost": 0
     },
     {
-      "id": "raw-010",
-      "title": "一张“网”，如何让算力随需可达 - 人民网－江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PWF9PMmQ0Nk9SM0RDOElCaDlMaWZNSkhtR3phLXE5b1psbW1INjJGUzJlajhUU0RHSFlqVEgzY2xqSUlVOFc3UkFtVnByUDFHYUdnYlRwSDFzZExGdjRMTTVSWUd3Wms5VkE?oc=5",
-      "source": "人民网－江苏频道",
-      "category": "政策",
-      "published": "2026-12-13",
-      "body_snippet": "一张“网”，如何让算力随需可达 人民网－江苏频道",
-      "_query_boost": 25
+      "id": "raw-011",
+      "title": "关于印发《上海市生物医药产业“十五五”急需紧缺人才目录》的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/zhtz/20261216/846e61230af6467ab523b40df34b39e9.html",
+      "source": "上海市科委",
+      "published": "2026-12-16",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
-      "id": "raw-011",
+      "id": "raw-012",
+      "title": "嘉善2026年前三季度GDP增长7.6%，固定资产投资下降7.4%，算力与光模块产业成增长支点 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvdXhnN3hkY2ZMU0tDVnFPcGdpMlNvakhyeFlGMmRRNXdmdWg0YS0wUEZzd0NkOUFPQW9xNVN6VU1GUndFV0FzMTkxRjk4NVdUOGczUA?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-15",
+      "body_snippet": "嘉善2026年前三季度GDP增长7.6%，固定资产投资下降7.4%，算力与光模块产业成增长支点 虎嗅网",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-013",
       "title": "上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知",
       "url": "https://www.shanghai.gov.cn/nw12344/20261215/a218e8cbcad34006ae184e38d1e731dd.html",
       "source": "上海市政府-政策文件",
@@ -117,30 +136,11 @@
       "category": "技术"
     },
     {
-      "id": "raw-012",
+      "id": "raw-014",
       "title": "关于下达2026年度第二批科技金融保费补贴经费的通知",
       "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261215/7b38c8b08488452e82e2dfeeb5213f1f.html",
       "source": "上海市科委",
       "published": "2026-12-15",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
-      "id": "raw-013",
-      "title": "数美科技参编中国信通院《智能体安全护栏能力要求》 - 驱动之家",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LQjl0SGVQWWpwU3hwX3JaczV0SmVob3FEbExvUkU1NGlXeHVIdzhWZF9mR0RZaHZqajJoaC10elpGUlNBVEY5T0l3bFpfRmVLaHFTQXltMmo?oc=5",
-      "source": "驱动之家",
-      "category": "监管",
-      "published": "2026-12-15",
-      "body_snippet": "数美科技参编中国信通院《智能体安全护栏能力要求》 驱动之家",
-      "_query_boost": 15
-    },
-    {
-      "id": "raw-014",
-      "title": "以制度创新为产业赋能 让医药创新有能力站在世界前沿 浦东临床试验跑出“全球首例”",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261214/13da02dd08bc4648b6e42b668ab4d5fe.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-14",
       "body_snippet": "",
       "category": "技术"
     },

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-15T19:51:31.288Z",
+  "updated_at": "2026-12-16T11:57:10.748Z",
   "days": [
     {
       "date": "2026-12-16",
       "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
       "signal_summary": {
         "🏛️": 0,
-        "📜": 1,
+        "📜": 0,
         "⚔️": 0,
         "💰": 0,
         "🌏": 0,
-        "🔬": 7
+        "🔬": 9
       },
       "wind_indicators": {
         "policy_heat": 2,
@@ -27,15 +27,15 @@
           "policy_tailwind": 0,
           "competitive_pressure": 0,
           "capital_sentiment": 0,
-          "regulatory_risk": -5,
+          "regulatory_risk": 0,
           "overseas_headwind": 0
         },
         "interpretation": "规则估算，仅供参考"
       },
       "item_count": {
         "total": 10,
-        "attend": 5,
-        "silent": 5
+        "attend": 3,
+        "silent": 7
       },
       "competitor_updates": []
     },
