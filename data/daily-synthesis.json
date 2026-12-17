@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T04:04:56.027Z",
+  "generated_at": "2026-12-17T06:43:40.288Z",
   "date": "2026-12-17",
   "date_label": "2026-12-17",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 0,
     "📜": 0,
-    "⚔️": 0,
-    "💰": 0,
-    "🌏": 2,
-    "🔬": 7
+    "⚔️": 1,
+    "💰": 2,
+    "🌏": 0,
+    "🔬": 9
   },
   "speed_read": {
     "positive": [],
@@ -17,9 +17,9 @@
   },
   "wind_indicators": {
     "policy_heat": 2,
-    "competitor_heat": 2,
-    "capital_heat": 2,
-    "overseas_heat": 3,
+    "competitor_heat": 3,
+    "capital_heat": 3,
+    "overseas_heat": 2,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
   },
@@ -27,7 +27,7 @@
   "item_axes": [
     {
       "id": "1",
-      "title": "2026年底腾讯、字节、阿里密集调整组织",
+      "title": "月之暗面据悉完成IPO前融资，最新估值约",
       "policy_axis": 0,
       "competition_axis": 0.7,
       "impact_score": 3,
@@ -35,7 +35,7 @@
     },
     {
       "id": "2",
-      "title": "“AI办事”成为核心卖点阶跃星辰发布首款",
+      "title": "海南推算力券 企业每年最高获补贴200万",
       "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
@@ -43,10 +43,10 @@
     },
     {
       "id": "3",
-      "title": "数美科技参编中国信通院《智能体安全护栏能",
-      "policy_axis": 0,
+      "title": "工信部原党组成员、总工程师张峰：把握技术",
+      "policy_axis": 0.6,
       "competition_axis": 0.1,
-      "impact_score": 2,
+      "impact_score": 4,
       "axis_reason": "规则估算"
     }
   ],
@@ -55,10 +55,10 @@
     "delta": 0,
     "components": {
       "policy_tailwind": 0,
-      "competitive_pressure": 0,
-      "capital_sentiment": 0,
+      "competitive_pressure": -6,
+      "capital_sentiment": 10,
       "regulatory_risk": 0,
-      "overseas_headwind": -8
+      "overseas_headwind": 0
     },
     "interpretation": "规则估算，仅供参考"
   },

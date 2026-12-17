@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:04:56.061Z",
+  "updated_at": "2026-12-17T06:43:40.326Z",
   "days": [
     {
       "date": "2026-12-17",
@@ -7,16 +7,16 @@
       "signal_summary": {
         "🏛️": 0,
         "📜": 0,
-        "⚔️": 0,
-        "💰": 0,
-        "🌏": 2,
-        "🔬": 7
+        "⚔️": 1,
+        "💰": 2,
+        "🌏": 0,
+        "🔬": 9
       },
       "wind_indicators": {
         "policy_heat": 2,
-        "competitor_heat": 2,
-        "capital_heat": 2,
-        "overseas_heat": 3,
+        "competitor_heat": 3,
+        "capital_heat": 3,
+        "overseas_heat": 2,
         "overall_sentiment": "平稳",
         "summary": "规则估算，AI合成不可用时的占位数据。"
       },
@@ -25,17 +25,17 @@
         "delta": 0,
         "components": {
           "policy_tailwind": 0,
-          "competitive_pressure": 0,
-          "capital_sentiment": 0,
+          "competitive_pressure": -6,
+          "capital_sentiment": 10,
           "regulatory_risk": 0,
-          "overseas_headwind": -8
+          "overseas_headwind": 0
         },
         "interpretation": "规则估算，仅供参考"
       },
       "item_count": {
-        "total": 10,
+        "total": 11,
         "attend": 3,
-        "silent": 7
+        "silent": 8
       },
       "competitor_updates": []
     },
