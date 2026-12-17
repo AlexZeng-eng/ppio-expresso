@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:59:56.043Z",
+  "updated_at": "2026-12-17T04:04:56.061Z",
   "days": [
     {
       "date": "2026-12-17",
@@ -9,8 +9,8 @@
         "📜": 0,
         "⚔️": 0,
         "💰": 0,
-        "🌏": 1,
-        "🔬": 8
+        "🌏": 2,
+        "🔬": 7
       },
       "wind_indicators": {
         "policy_heat": 2,
@@ -28,7 +28,7 @@
           "competitive_pressure": 0,
           "capital_sentiment": 0,
           "regulatory_risk": 0,
-          "overseas_headwind": -4
+          "overseas_headwind": -8
         },
         "interpretation": "规则估算，仅供参考"
       },

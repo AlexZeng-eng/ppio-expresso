@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:59:55.999Z",
+  "generated_at": "2026-12-17T04:04:56.027Z",
   "date": "2026-12-17",
   "date_label": "2026-12-17",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
@@ -8,8 +8,8 @@
     "📜": 0,
     "⚔️": 0,
     "💰": 0,
-    "🌏": 1,
-    "🔬": 8
+    "🌏": 2,
+    "🔬": 7
   },
   "speed_read": {
     "positive": [],
@@ -27,14 +27,6 @@
   "item_axes": [
     {
       "id": "1",
-      "title": "腾讯阿里字节调整2027年算力预算，国产",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
-      "impact_score": 3,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "2",
       "title": "2026年底腾讯、字节、阿里密集调整组织",
       "policy_axis": 0,
       "competition_axis": 0.7,
@@ -42,8 +34,16 @@
       "axis_reason": "规则估算"
     },
     {
-      "id": "3",
+      "id": "2",
       "title": "“AI办事”成为核心卖点阶跃星辰发布首款",
+      "policy_axis": 0,
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "3",
+      "title": "数美科技参编中国信通院《智能体安全护栏能",
       "policy_axis": 0,
       "competition_axis": 0.1,
       "impact_score": 2,
@@ -58,7 +58,7 @@
       "competitive_pressure": 0,
       "capital_sentiment": 0,
       "regulatory_risk": 0,
-      "overseas_headwind": -4
+      "overseas_headwind": -8
     },
     "interpretation": "规则估算，仅供参考"
   },
