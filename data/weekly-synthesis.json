@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T11:57:10.712Z",
-  "date": "2026-12-16",
-  "date_label": "2026-12-16",
+  "generated_at": "2026-12-17T01:59:55.999Z",
+  "date": "2026-12-17",
+  "date_label": "2026-12-17",
   "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
     "🏛️": 0,
     "📜": 0,
     "⚔️": 0,
     "💰": 0,
-    "🌏": 0,
-    "🔬": 9
+    "🌏": 1,
+    "🔬": 8
   },
   "speed_read": {
     "positive": [],
@@ -19,7 +19,7 @@
     "policy_heat": 2,
     "competitor_heat": 2,
     "capital_heat": 2,
-    "overseas_heat": 2,
+    "overseas_heat": 3,
     "overall_sentiment": "平稳",
     "summary": "规则估算，AI合成不可用时的占位数据。"
   },
@@ -35,18 +35,18 @@
     },
     {
       "id": "2",
-      "title": "“AI办事”成为核心卖点阶跃星辰发布首款",
-      "policy_axis": 0,
-      "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
-    },
-    {
-      "id": "3",
       "title": "2026年底腾讯、字节、阿里密集调整组织",
       "policy_axis": 0,
       "competition_axis": 0.7,
       "impact_score": 3,
+      "axis_reason": "规则估算"
+    },
+    {
+      "id": "3",
+      "title": "“AI办事”成为核心卖点阶跃星辰发布首款",
+      "policy_axis": 0,
+      "competition_axis": 0.1,
+      "impact_score": 2,
       "axis_reason": "规则估算"
     }
   ],
@@ -58,7 +58,7 @@
       "competitive_pressure": 0,
       "capital_sentiment": 0,
       "regulatory_risk": 0,
-      "overseas_headwind": 0
+      "overseas_headwind": -4
     },
     "interpretation": "规则估算，仅供参考"
   },

@@ -1,24 +1,15 @@
 {
-  "generated_at": "2026-12-16T11:57:10.616Z",
+  "generated_at": "2026-12-17T01:59:55.872Z",
   "week": "2026-W51",
   "date_range": {
-    "from": "2026-12-09",
-    "to": "2026-12-16"
+    "from": "2026-12-10",
+    "to": "2026-12-17"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
-      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
-      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
-      "source": "工信部-新闻",
-      "published": "2026-12-16",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
-      "id": "raw-002",
       "title": "AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌 - 联合早报",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94cy1jcERnVlpaMEh1eWhmcF9QRXdOMENOMnNOTDdPVXJ4WEw2aXV2Wno0TlNER1VjM2tId1lOOEVYN3g3ZHpjR21RLWVzZnI2a21YbUd1eHJGV0RkUUVDTTR6U0w0TV9G?oc=5",
       "source": "联合早报",
@@ -28,7 +19,7 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-003",
+      "id": "raw-002",
       "title": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rWUdfVklTbE1ZNmg0aEFiQng3b21TX2tSSmtCdC1BSzNTcmNmQ3ZKUWVNeVpYNFZ3N1BsV19aOXVQVGx3X1ZRRUZ1NGVYTFJaRjhXbg?oc=5",
       "source": "虎嗅网",
@@ -38,47 +29,7 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-004",
-      "title": "从“卖算力”到“卖Token”：运营商Token工厂的五种模式（附六个案例） - QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fLVdWVzBmS1hTd2lsSWkzRkhYQlpfZG9SV3VKWHMybGs5MWUya2N3eDFCZjRpNmVfbkZsZm5mcTV3eXRWUmtxUlRsQWZiWi02ejVzLVJn?oc=5",
-      "source": "QQ News",
-      "category": "竞品",
-      "published": "2026-12-10",
-      "body_snippet": "从“卖算力”到“卖Token”：运营商Token工厂的五种模式（附六个案例） QQ News",
-      "_query_boost": 15
-    },
-    {
-      "id": "raw-005",
-      "title": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ21sdFVwSktGdTYyTDdMUXpTWmpCbXJqWGJOdUtnaFJEcE9QVmZwWXNKOXBmQ1BoTWU5WEJZOE83UDJWdnFZY2pGZmw0b21hMVNESTJ6Y2dheE5ScUZLU3ZfOEdDR3dwWkc3ZE04YTJsYkFERHg5a2laNC00TmIxX3FEb2tQbUdMRUZTdTJOdw?oc=5",
-      "source": "21财经",
-      "category": "竞品",
-      "published": "2026-12-10",
-      "body_snippet": "国金证券：国产算力仍在加速期 产业由单卡适配走向集群部署 21财经",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-006",
-      "title": "HAIC 2026｜我们相信，中国AI算力还有另一种可能 - 热点科技",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44TTIxa1BjYy0tdTBtWm15NS03Nk53R1ZibEF4NzVtTy1xY0M1MG9TTDB4RW5NbmhYVzVfYXdtbE8zeU1GQjdLQi1qamkzVjQ?oc=5",
-      "source": "热点科技",
-      "category": "竞品",
-      "published": "2026-12-16",
-      "body_snippet": "HAIC 2026｜我们相信，中国AI算力还有另一种可能 热点科技",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-007",
-      "title": "“AI办事”成为核心卖点阶跃星辰发布首款手机 - 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wYUlpbnZpSXA5SWl1UWRFc2EyN3hFU0FQV0RWVU5PWnVvck5TbnhIRE1fN0lOdjREUTQtR0RVQVNXTllWWXJLaVhxUmZRSVBKd0lrLTRSVWRzLTMtcDBYc3RJXzBKNXI4ckJqRTVlMA?oc=5",
-      "source": "上观新闻",
-      "category": "竞品",
-      "published": "2026-12-14",
-      "body_snippet": "“AI办事”成为核心卖点阶跃星辰发布首款手机 上观新闻",
-      "_query_boost": 25
-    },
-    {
-      "id": "raw-008",
+      "id": "raw-003",
       "title": "人工智能周报｜超节点采购单周开标逾 250 亿元，算力计价从\"卡\"转向\"系统\" - 证券之星",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbXpCQmJ5MGtpQ3ItbGxaeWphWV8ydXczNk5GWXJTUFFxVXFmUGl5emdZbEI2cnBiN2o4QTFzUlZWWWUyeEpsV1IyMzIwaVhhRDhsTy1wcXk3dUNzaGh5dnJ3?oc=5",
       "source": "证券之星",
@@ -88,7 +39,7 @@
       "_query_boost": 30
     },
     {
-      "id": "raw-009",
+      "id": "raw-004",
       "title": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1POXdnWWp5Z1lEUUV3MTEtWlFnZWdqRWhoNF9jRTVsVW85cFB3R1RvQXRqeWRvcHVObGQ1eXFEWWNnQnc3RW8zcGp0X0MzclJwbFE?oc=5",
       "source": "虎嗅网",
@@ -96,6 +47,54 @@
       "published": "2026-12-11",
       "body_snippet": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU 虎嗅网",
       "_query_boost": 0
+    },
+    {
+      "id": "raw-005",
+      "title": "为“十五五”良好开局贡献智慧 市政协召开主席会议",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261217/102cbabe5e9c4b55892efcb357fe1470.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-17",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-006",
+      "title": "“2026上海台北城市论坛”在台北举行 沪台签署时尚产业交通经验交流合作备忘录",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261217/c38fe79201d34fcb9ec7fdf287de63ef.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-17",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-007",
+      "title": "HAIC 2026｜我们相信，中国AI算力还有另一种可能 - 热点科技",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LcUZCLUJSaDBBVk92bVYyTE16V1NyUDV4WXFJMVE3bUR6NWowTG45N3lrWEktdlhGdzY0dWMtUEl3NWx2Smc3STFPY2pNeVg1M3VDdGhkWnBFWnVP?oc=5",
+      "source": "热点科技",
+      "category": "竞品",
+      "published": "2026-12-16",
+      "body_snippet": "HAIC 2026｜我们相信，中国AI算力还有另一种可能 热点科技",
+      "_query_boost": 20
+    },
+    {
+      "id": "raw-008",
+      "title": "美出口管制下英伟达芯片在中国黑市价格翻倍 - 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWtud3BHeVNJWDkzbVZyOTdhUlFDZm1ZbzRCbUFfOUxFM0xiOVdoWVNLNGs2a2NNSTN2YlFXSlo1My1NMHo1R1RjcU9zSWxrUkhRNnJsaWlsMHE3T1g5cWRLcDRFcTU0bW40ZFJvM0RLRi1CWWc?oc=5",
+      "source": "朝鮮日報中文版",
+      "category": "海外",
+      "published": "2026-12-16",
+      "body_snippet": "美出口管制下英伟达芯片在中国黑市价格翻倍 朝鮮日報中文版",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-009",
+      "title": "“AI办事”成为核心卖点阶跃星辰发布首款手机 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wYUlpbnZpSXA5SWl1UWRFc2EyN3hFU0FQV0RWVU5PWnVvck5TbnhIRE1fN0lOdjREUTQtR0RVQVNXTllWWXJLaVhxUmZRSVBKd0lrLTRSVWRzLTMtcDBYc3RJXzBKNXI4ckJqRTVlMA?oc=5",
+      "source": "上观新闻",
+      "category": "竞品",
+      "published": "2026-12-14",
+      "body_snippet": "“AI办事”成为核心卖点阶跃星辰发布首款手机 上观新闻",
+      "_query_boost": 25
     },
     {
       "id": "raw-010",
@@ -109,15 +108,6 @@
     },
     {
       "id": "raw-011",
-      "title": "关于印发《上海市生物医药产业“十五五”急需紧缺人才目录》的通知",
-      "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/zhtz/20261216/846e61230af6467ab523b40df34b39e9.html",
-      "source": "上海市科委",
-      "published": "2026-12-16",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
-      "id": "raw-012",
       "title": "嘉善2026年前三季度GDP增长7.6%，固定资产投资下降7.4%，算力与光模块产业成增长支点 - 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvdXhnN3hkY2ZMU0tDVnFPcGdpMlNvakhyeFlGMmRRNXdmdWg0YS0wUEZzd0NkOUFPQW9xNVN6VU1GUndFV0FzMTkxRjk4NVdUOGczUA?oc=5",
       "source": "虎嗅网",
@@ -125,6 +115,15 @@
       "published": "2026-12-15",
       "body_snippet": "嘉善2026年前三季度GDP增长7.6%，固定资产投资下降7.4%，算力与光模块产业成增长支点 虎嗅网",
       "_query_boost": 0
+    },
+    {
+      "id": "raw-012",
+      "title": "关于印发《上海市生物医药产业“十五五”急需紧缺人才目录》的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/zhtz/20261216/846e61230af6467ab523b40df34b39e9.html",
+      "source": "上海市科委",
+      "published": "2026-12-16",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-013",
@@ -146,12 +145,13 @@
     },
     {
       "id": "raw-015",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch",
+      "title": "锚定金融科技底座之争，陆家嘴金融沙龙第四十四期共探算力数据资本融合新局 - 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXJUb005Z0tBak9kS0txbEdIX3lPcmF2RWMxYXIzeWFoblpnTlNZTUFleVVPT21mQXh4N1lvNVl4RGlsR243aVBGZllmdGc3TlZr?oc=5",
+      "source": "第一财经",
+      "category": "政策",
       "published": "2026-12-15",
-      "body_snippet": "",
-      "category": "海外"
+      "body_snippet": "锚定金融科技底座之争，陆家嘴金融沙龙第四十四期共探算力数据资本融合新局 第一财经",
+      "_query_boost": 0
     }
   ]
 }
