@@ -1,68 +1,133 @@
 {
-  "generated_at": "2026-12-17T06:43:40.288Z",
+  "generated_at": "2026-12-17T07:25:59.080Z",
   "date": "2026-12-17",
   "date_label": "2026-12-17",
-  "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
+  "mainline": "算力政策口径从「扩机架」转向「有效供给」，边缘分布式算力叙事获政策背书；但Cloudflare 86亿美元押注CPU+边缘推理算力，直接对标PPIO主赛道，竞争强度抬升。",
   "signal_summary": {
-    "🏛️": 0,
+    "🏛️": 3,
     "📜": 0,
-    "⚔️": 1,
+    "⚔️": 4,
     "💰": 2,
-    "🌏": 0,
-    "🔬": 9
+    "🌏": 1,
+    "🔬": 3
   },
   "speed_read": {
-    "positive": [],
-    "risk": []
+    "positive": [
+      "《算力提质，重在有效供给》直指枢纽节点上架率偏低、供需错配，主张从「增加机架」转向「有效算力供给」——PPIO边缘分布式算力天然贴合「提效率」口径，基建叙事获央媒级背书",
+      "上海金融「十五五」规划将算力、语料纳入金融AI基础设施，河南将算力资源供给列入重大项目，地方算力需求端持续加码，为边缘推理节点提供落地场景",
+      "微软苏莱曼称有意让模型落后前沿2-3个月以换取成本与规模回报，叠加AI付费常态化，推理侧成本敏感度上升，利好低成本边缘推理供给"
+    ],
+    "risk": [
+      "Cloudflare 86亿美元算力大单明确押注CPU+网络+边缘节点而非GPU，与PPIO边缘推理定位正面重叠，且以全球网络规模形成降维竞争",
+      "优刻得前三季度扣非扭亏、Q3单季填平上半年亏空，AI算力租赁进入盈利兑现期，头部云厂商规模与资本优势将进一步拉大",
+      "「有效供给」若转化为上架率/利用率考核指标，中小算力平台运营门槛提高，PPIO需提前准备效率口径的量化自证材料"
+    ]
   },
   "wind_indicators": {
-    "policy_heat": 2,
-    "competitor_heat": 3,
+    "policy_heat": 4,
+    "competitor_heat": 4,
     "capital_heat": 3,
     "overseas_heat": 2,
-    "overall_sentiment": "平稳",
-    "summary": "规则估算，AI合成不可用时的占位数据。"
+    "overall_sentiment": "升温",
+    "summary": "政策端从规模转向效率、地方项目密集跟进，赛道叙事升温；但边缘推理赛道同时迎来Cloudflare级别的重资本对手，竞争与政策同步升温。"
   },
-  "competitor_updates": [],
+  "competitor_updates": [
+    "优刻得：2026前三季度扣非扭亏，Q3单季主业盈利填平上半年亏空，AI算力租赁业务进入盈利兑现期，需更新其智算业务毛利与客户结构",
+    "Cloudflare：披露86亿美元算力采购大单，明确以CPU为主+网络+边缘节点布局推理侧算力，需新增为边缘推理直接竞品档案",
+    "九章云极（Alaya NeW）：GITEX GLOBAL 2026主打「算力建在本地、效率算到每瓦」，私有化一体化智算平台+低能耗比，需跟踪其海外与私有化交付路线",
+    "百度智能云：GLM-5云推理达91.9 token/s，推理性能成为云基础设施差异化维度，需补充其推理性能基准数据"
+  ],
   "item_axes": [
     {
       "id": "1",
-      "title": "月之暗面据悉完成IPO前融资，最新估值约",
-      "policy_axis": 0,
-      "competition_axis": 0.7,
+      "title": "优刻得2026年前三季度扣非扭亏",
+      "policy_axis": 0.1,
+      "competition_axis": 0.6,
       "impact_score": 3,
-      "axis_reason": "规则估算"
+      "axis_reason": "同业AI算力租赁首次盈利转折，验证商业模式但强化头部规模优势，对PPIO构成中等竞争压力"
     },
     {
       "id": "2",
-      "title": "海南推算力券 企业每年最高获补贴200万",
-      "policy_axis": 0,
+      "title": "算力提质，重在有效供给",
+      "policy_axis": 0.7,
       "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
+      "impact_score": 4,
+      "axis_reason": "央媒定调从扩规模转向提效率，边缘分布式算力更易被纳入「有效供给」评价口径，政策利好明确"
     },
     {
       "id": "3",
-      "title": "工信部原党组成员、总工程师张峰：把握技术",
+      "title": "86亿美元算力大单，Cloudflare",
+      "policy_axis": 0,
+      "competition_axis": 0.9,
+      "impact_score": 5,
+      "axis_reason": "重资本押注CPU+边缘推理，与PPIO主赛道正面重叠且规模悬殊，是今日最高竞争威胁信号"
+    },
+    {
+      "id": "4",
+      "title": "九章云极亮相 GITEX GLOBAL",
+      "policy_axis": 0,
+      "competition_axis": 0.5,
+      "impact_score": 3,
+      "axis_reason": "私有化本地算力+每瓦效率路线与PPIO边缘交付存在部分重叠，且已启动海外市场拓展"
+    },
+    {
+      "id": "5",
+      "title": "河南将围绕算力资源供给等实施",
+      "policy_axis": 0.6,
+      "competition_axis": 0,
+      "impact_score": 3,
+      "axis_reason": "算力供给纳入省级重大项目建设范畴，地方需求端扩张，但未披露投资规模故影响有限"
+    },
+    {
+      "id": "6",
+      "title": "上海金融「十五五」规划：推动",
       "policy_axis": 0.6,
       "competition_axis": 0.1,
-      "impact_score": 4,
-      "axis_reason": "规则估算"
+      "impact_score": 3,
+      "axis_reason": "算力与语料纳入金融AI基础设施五年部署，指向高价值合规场景，利好但落地周期长"
+    },
+    {
+      "id": "7",
+      "title": "云推理性能新突破：GLM-5模型",
+      "policy_axis": 0,
+      "competition_axis": 0.5,
+      "impact_score": 3,
+      "axis_reason": "推理性能成为云厂商差异化维度，PPIO需在边缘推理吞吐/时延指标上建立可比基准"
     }
   ],
   "ppio_index": {
-    "score": 55,
-    "delta": 0,
+    "score": 58,
+    "delta": 3,
     "components": {
-      "policy_tailwind": 0,
-      "competitive_pressure": -6,
-      "capital_sentiment": 10,
-      "regulatory_risk": 0,
-      "overseas_headwind": 0
+      "policy_tailwind": 40,
+      "competitive_pressure": -26,
+      "capital_sentiment": 15,
+      "regulatory_risk": -11,
+      "overseas_headwind": -8
     },
-    "interpretation": "规则估算，仅供参考"
+    "interpretation": "政策从「扩规模」转向「有效供给」抬升边缘算力叙事，但Cloudflare重资本入场与优刻得扭亏使竞争压力同步放大，指数小幅上行3点。"
   },
-  "policy_momentum": [],
-  "expected_but_absent": [],
-  "_generated_by": "template"
+  "policy_momentum": [
+    {
+      "thread": "算力供给结构",
+      "last_signal": "国家枢纽节点与数据中心集群规模建设推进",
+      "this_signal": "央媒定调转向「有效供给」，直指上架率偏低与供需错配",
+      "level_delta": "升级",
+      "interpretation": "评价口径从机架数转向利用率，边缘分布式算力更易被计入有效供给"
+    },
+    {
+      "thread": "地方算力基建",
+      "last_signal": "多地十五五前期算力部署表态",
+      "this_signal": "河南重大项目 + 上海金融十五五算力语料基建",
+      "level_delta": "升级",
+      "interpretation": "地方与行业规划双线落地，为边缘推理节点提供场景与订单入口"
+    }
+  ],
+  "expected_but_absent": [
+    "人工智能法草案征求意见稿或立法计划进展（AI立法节奏信号缺失）",
+    "香港IPO/VIE备案相关监管口径更新",
+    "美国AI安全审查机制新进展及对华算力出口管制细则",
+    "国常会/三部门层面算力或AI专项政策（今日仅有央媒与地方信号）"
+  ],
+  "_generated_by": "ai"
 }

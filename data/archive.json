@@ -1,43 +1,48 @@
 {
-  "updated_at": "2026-12-17T06:43:40.326Z",
+  "updated_at": "2026-12-17T07:25:59.168Z",
   "days": [
     {
       "date": "2026-12-17",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
+      "mainline": "算力政策口径从「扩机架」转向「有效供给」，边缘分布式算力叙事获政策背书；但Cloudflare 86亿美元押注CPU+边缘推理算力，直接对标PPIO主赛道，竞争强度抬升。",
       "signal_summary": {
-        "🏛️": 0,
+        "🏛️": 3,
         "📜": 0,
-        "⚔️": 1,
+        "⚔️": 4,
         "💰": 2,
-        "🌏": 0,
-        "🔬": 9
+        "🌏": 1,
+        "🔬": 3
       },
       "wind_indicators": {
-        "policy_heat": 2,
-        "competitor_heat": 3,
+        "policy_heat": 4,
+        "competitor_heat": 4,
         "capital_heat": 3,
         "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
+        "overall_sentiment": "升温",
+        "summary": "政策端从规模转向效率、地方项目密集跟进，赛道叙事升温；但边缘推理赛道同时迎来Cloudflare级别的重资本对手，竞争与政策同步升温。"
       },
       "ppio_index": {
-        "score": 55,
-        "delta": 0,
+        "score": 58,
+        "delta": 3,
         "components": {
-          "policy_tailwind": 0,
-          "competitive_pressure": -6,
-          "capital_sentiment": 10,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
+          "policy_tailwind": 40,
+          "competitive_pressure": -26,
+          "capital_sentiment": 15,
+          "regulatory_risk": -11,
+          "overseas_headwind": -8
         },
-        "interpretation": "规则估算，仅供参考"
+        "interpretation": "政策从「扩规模」转向「有效供给」抬升边缘算力叙事，但Cloudflare重资本入场与优刻得扭亏使竞争压力同步放大，指数小幅上行3点。"
       },
       "item_count": {
-        "total": 11,
-        "attend": 3,
-        "silent": 8
+        "total": 13,
+        "attend": 7,
+        "silent": 6
       },
-      "competitor_updates": []
+      "competitor_updates": [
+        "优刻得：2026前三季度扣非扭亏，Q3单季主业盈利填平上半年亏空，AI算力租赁业务进入盈利兑现期，需更新其智算业务毛利与客户结构",
+        "Cloudflare：披露86亿美元算力采购大单，明确以CPU为主+网络+边缘节点布局推理侧算力，需新增为边缘推理直接竞品档案",
+        "九章云极（Alaya NeW）：GITEX GLOBAL 2026主打「算力建在本地、效率算到每瓦」，私有化一体化智算平台+低能耗比，需跟踪其海外与私有化交付路线",
+        "百度智能云：GLM-5云推理达91.9 token/s，推理性能成为云基础设施差异化维度，需补充其推理性能基准数据"
+      ]
     },
     {
       "date": "2026-12-16",
