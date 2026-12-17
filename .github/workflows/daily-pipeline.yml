@@ -87,7 +87,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add index.html archive.html reports/ \
             data/archive.json data/curated-items.json \
-            data/weekly-synthesis.json data/raw-items.json
+            data/daily-synthesis.json data/weekly-synthesis.json \
+            data/raw-items.json data/seen-titles.json
           git diff --cached --quiet && echo "No changes to commit" || \
             git commit -m "Daily update: $(date -u '+%Y-%m-%d') [actions]"
           git push origin main

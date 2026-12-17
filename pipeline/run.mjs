@@ -10,7 +10,9 @@
  *
  * Environment:
  *   PPIO_DEEPSEEK_API_KEY   — DeepSeek API key (required for AI classification)
- *   PPIO_DEEPSEEK_BASE_URL  — DeepSeek API base URL (default: https://api.deepseek.com/v1)
+ *   PPIO_DEEPSEEK_BASE_URL  — OpenAI-compatible API base URL (default: https://apiproxy.paigod.work/v1)
+ *   PPIO_DEEPSEEK_MODEL     — primary model id (default: deepseek/deepseek-v4.1-flash-1214)
+ *   PPIO_BACKUP_MODELS      — comma-separated fallback model ids
  */
 
 import { execSync } from 'node:child_process';
@@ -70,7 +72,7 @@ function main() {
     console.log('  Set via: export PPIO_DEEPSEEK_API_KEY="your-key"');
   }
   if (!process.env.PPIO_DEEPSEEK_BASE_URL && !dryRun) {
-    console.log('  ℹ PPIO_DEEPSEEK_BASE_URL not set — using default https://api.deepseek.com/v1');
+    console.log('  ℹ PPIO_DEEPSEEK_BASE_URL not set — using default https://apiproxy.paigod.work/v1');
   }
 
   const stepsToRun = targetStep

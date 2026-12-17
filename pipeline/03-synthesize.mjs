@@ -4,7 +4,7 @@
  * PPIO 产业政策信息流 — Step 3: Synthesize
  * Takes curated items and generates the daily PPIO Signal Speed-Read.
  *
- * Uses DeepSeek V4 Pro. Falls back to rule-based template if API unavailable.
+ * Uses latest available OpenAI-compatible models. Falls back to rule-based template if API unavailable.
  *
  * Input:  data/curated-items.json + pipeline/config.json
  * Output: data/daily-synthesis.json
@@ -24,8 +24,8 @@ const LEGACY_PATH = resolve(ROOT, 'data', 'weekly-synthesis.json');
 
 const DEEPSEEK_API_KEY = process.env.PPIO_DEEPSEEK_API_KEY || '';
 const DEEPSEEK_BASE_URL = process.env.PPIO_DEEPSEEK_BASE_URL || 'https://apiproxy.paigod.work/v1';
-const DEEPSEEK_MODEL = process.env.PPIO_DEEPSEEK_MODEL || 'deepseek/deepseek-v4-pro';
-const BACKUP_MODELS = (process.env.PPIO_BACKUP_MODELS || 'deepseek/deepseek-v4-flash,pa/claude-sonnet-4-6-ppinfra,pa/claude-opus-4-8-ppinfra')
+const DEEPSEEK_MODEL = process.env.PPIO_DEEPSEEK_MODEL || 'deepseek/deepseek-v4.1-flash-1214';
+const BACKUP_MODELS = (process.env.PPIO_BACKUP_MODELS || 'openai/gpt-6.3-astra,google/gemini-4-argon-es,anthropic/claude-sonnet-5-5-cc')
   .split(',').map(s => s.trim()).filter(Boolean);
 
 function loadJSON(path) {

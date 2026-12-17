@@ -5,7 +5,7 @@
  * Runs each raw news item through the PPIO signal detection system.
  * Routes items into lane:attend or lane:silent. lane:skip items are dropped.
  *
- * Uses DeepSeek V4 Pro (OpenAI-compatible API) to classify items.
+ * Uses latest available OpenAI-compatible models to classify items.
  * Falls back to rule-based classification if API is unavailable.
  *
  * Input:  data/raw-items.json + pipeline/config.json
@@ -27,8 +27,8 @@ const OUT_PATH = resolve(ROOT, 'data', 'curated-items.json');
 const DEEPSEEK_API_KEY = process.env.PPIO_DEEPSEEK_API_KEY || '';
 const DEEPSEEK_BASE_URL = process.env.PPIO_DEEPSEEK_BASE_URL || 'https://apiproxy.paigod.work/v1';
 // Model name in the proxy: deepseek/deepseek-v4-pro
-const DEEPSEEK_MODEL = process.env.PPIO_DEEPSEEK_MODEL || 'deepseek/deepseek-v4-pro';
-const BACKUP_MODELS = (process.env.PPIO_BACKUP_MODELS || 'deepseek/deepseek-v4-flash,pa/claude-sonnet-4-6-ppinfra,pa/claude-opus-4-8-ppinfra')
+const DEEPSEEK_MODEL = process.env.PPIO_DEEPSEEK_MODEL || 'deepseek/deepseek-v4.1-flash-1214';
+const BACKUP_MODELS = (process.env.PPIO_BACKUP_MODELS || 'openai/gpt-6.3-astra,google/gemini-4-argon-es,anthropic/claude-sonnet-5-5-cc')
   .split(',').map(s => s.trim()).filter(Boolean);
 
 // ---- helpers ---------------------------------------------------------------
