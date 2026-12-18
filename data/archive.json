@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-17T07:25:59.168Z",
+  "updated_at": "2026-12-18T02:42:58.726Z",
   "days": [
+    {
+      "date": "2026-12-18",
+      "mainline": "今日主线：字节大模型年入破500亿且行业推理算力消耗超60%，商业化需求井喷；但美商务部遭国会严拷芯片流向，硬件断供阴霾重现。",
+      "signal_summary": {
+        "🏛️": 0,
+        "📜": 1,
+        "⚔️": 3,
+        "💰": 1,
+        "🌏": 1,
+        "🔬": 3
+      },
+      "wind_indicators": {
+        "policy_heat": 2,
+        "competitor_heat": 4,
+        "capital_heat": 3,
+        "overseas_heat": 3,
+        "overall_sentiment": "活跃",
+        "summary": "大厂商业化兑现与推理技术迭代双双提速，但海外芯片管制审查加剧供应链担忧，整体呈技术与竞争高热态势。"
+      },
+      "ppio_index": {
+        "score": 59,
+        "delta": 1,
+        "components": {
+          "policy_tailwind": 15,
+          "competitive_pressure": -35,
+          "capital_sentiment": 25,
+          "regulatory_risk": -10,
+          "overseas_headwind": -15
+        },
+        "interpretation": "字节500亿收入与推理算力高占比极大提振IPO商业化叙事，但被大厂/独角兽竞争加剧及美国会芯片审查风险对冲，指数微升1分。"
+      },
+      "item_count": {
+        "total": 11,
+        "attend": 6,
+        "silent": 5
+      },
+      "competitor_updates": [
+        "无问芯穹：累计融资已超10亿元人民币，近期人才流入活跃，重点发力异构算力平台与软硬协同推理优化，需警惕其企业级平台与PPIO业务的重叠。",
+        "字节跳动（火山引擎）：大模型业务年化收入突破500亿元，Token调用及企业级服务放量，展现极强的生态虹吸效应。",
+        "百度智能云：发布新一代大模型推理框架及Web端开源部署工具，强化KV Cache复用与P/D分离，争夺推理算力底座标准。"
+      ]
+    },
     {
       "date": "2026-12-17",
       "mainline": "算力政策口径从「扩机架」转向「有效供给」，边缘分布式算力叙事获政策背书；但Cloudflare 86亿美元押注CPU+边缘推理算力，直接对标PPIO主赛道，竞争强度抬升。",
@@ -3385,44 +3427,6 @@
         "total": 10,
         "attend": 3,
         "silent": 7
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-15",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 1,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 0,
-        "🌏": 0,
-        "🔬": 13
-      },
-      "wind_indicators": {
-        "policy_heat": 3,
-        "competitor_heat": 2,
-        "capital_heat": 2,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 8,
-          "competitive_pressure": 0,
-          "capital_sentiment": 0,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 14,
-        "attend": 2,
-        "silent": 12
       },
       "competitor_updates": []
     }

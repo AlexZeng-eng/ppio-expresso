@@ -1,301 +1,63 @@
 {
-  "generated_at": "2026-12-17T07:25:39.627Z",
+  "generated_at": "2026-12-18T02:11:40.514Z",
   "week": "2026-W51",
   "classifier": "deepseek-v4-pro",
   "total_raw": 15,
-  "total_curated": 13,
-  "attend_count": 7,
-  "silent_count": 6,
+  "total_curated": 11,
+  "attend_count": 6,
+  "silent_count": 5,
   "items": [
     {
-      "id": "raw-001",
-      "title": "王兴兴看好太空算力，商业航天能否从整星交付转向持续算力服务 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRno1NTQ1SUphWGFSbFVNMVQyUUlwS0FraWplYzFnNmhJc1hfbi1KVGlheU9pSG1XbW1Lb3ZlQUQ1QUFTM3prVDBaMkxvOW1aQ3FhTA?oc=5",
-      "source": "虎嗅网",
+      "id": "raw-002",
+      "title": "一张“网”，如何让算力随需可达 - 人民网－江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PWF9PMmQ0Nk9SM0RDOElCaDlMaWZNSkhtR3phLXE5b1psbW1INjJGUzJlajhUU0RHSFlqVEgzY2xqSUlVOFc3UkFtVnByUDFHYUdnYlRwSDFzZExGdjRMTTVSWUd3Wms5VkE?oc=5",
+      "source": "人民网－江苏频道",
       "category": "技术",
       "published": "2026-12-13",
-      "body_snippet": "王兴兴看好太空算力，商业航天能否从整星交付转向持续算力服务 虎嗅网",
-      "_query_boost": 0,
+      "body_snippet": "一张“网”，如何让算力随需可达 人民网－江苏频道",
+      "_query_boost": 25,
       "lane": "silent",
       "signals": [
         "🔬"
       ],
       "is_deep_read": false,
       "compass_triggered": [
-        "c2"
+        "c1"
       ],
-      "summary_cn": "宇树王兴兴看好太空算力，商业航天或从一次性整星交付转向持续在轨算力服务。该方向属于远期“算力泛在化”想象，与PPIO的地面边缘节点没有实质重叠，暂不具备可比的商业模型。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-002",
-      "title": "微软AI CEO苏莱曼称有意让模型落后前沿两到三个月，以成本与规模换取算力回报 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15OVBnTVZ1VEo2YlIwNlQySzg1aDFZMWpmYU1sdkpqLXVLb1laVTRNRlNuX1l3Y3FIQ1FPVFA0bThZZlBKQU5FRmlTVTRxN2dPUG1aWENXcEluc3NvZUxZ?oc=5",
-      "source": "虎嗅网",
-      "category": "海外",
-      "published": "2026-12-13",
-      "body_snippet": "微软AI CEO苏莱曼称有意让模型落后前沿两到三个月，以成本与规模换取算力回报 虎嗅网",
-      "_query_boost": 0,
-      "lane": "silent",
-      "signals": [
-        "🌏",
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "微软AI CEO苏莱曼称有意让模型落后前沿两到三个月，以成本与规模换取算力回报，表明海外巨头从追求模型能力领先转向比拼单位推理成本，低价、高利用率的算力供给会更受重视。",
+      "summary_cn": "人民网江苏频道报道算力“一张网”如何让算力随需可达，指向地方算力并网调度与统一纳管，利好边缘分布式算力接入需求；但报道没有给出政策文件与量化数据。",
       "ppio_signal": null
     },
     {
       "id": "raw-003",
-      "title": "优刻得2026年前三季度扣非扭亏，第三季度主业盈利填平上半年亏空 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZHdxTFFVallEeTdmWGVVaTV1cFluNzRmMWQ4VzAybFA2YW5ZRXZkM0RIVHJFdFhHbU12bnpLZWlVektnZlltUV9LUktoS25PbXVCcA?oc=5",
-      "source": "虎嗅网",
+      "title": "每周一家跳槽公司——无问芯穹 - 电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ha3lTYU9vTHVNaVlWei1FMC1NZ0VHMlZEUXMwNjAxT0pCUUVEcVZPa2E3MTZ5YkUtYWh3M29sRzhWQXN5Ulc0LUZoUjdZNTMzMHJF?oc=5",
+      "source": "电子工程专辑EE Times China",
       "category": "竞品",
-      "published": "2026-12-13",
-      "body_snippet": "优刻得2026年前三季度扣非扭亏，第三季度主业盈利填平上半年亏空 虎嗅网",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "⚔️",
-        "💰"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c2"
-      ],
-      "summary_cn": "①事件：优刻得披露，2026年前三季度扣非净利润实现扭亏，其中第三季度单季主营业务盈利就填平了上半年全部亏空。这意味着，这家以公有云和智算服务为主业的厂商在连续多年亏损后首次出现经营转折，AI算力租赁与GPU云业务的毛利改善是主要驱动。\n②对PPIO的影响：优刻得是边缘云与智算服务方向的直接对标公司。其扭亏说明国内算力租赁的价格战正在缓和，上架率与利用率提升后能够形成正向现金流；这对PPIO港股IPO的估值参照是正面信号，可以验证分布式算力模型的可持续盈利。但反过来，优刻得在华东的边缘节点与GPU云资源会更有经营资源去打价格战和扩张竞争，PPIO则需在低时延边缘推理和跨境算力（Modelhub 海外算力）上更快建立差异化壁垒。",
-      "ppio_signal": {
-        "positive": "同业首次实现扣非净利润扭亏，为“算力租赁和边缘算力能够盈利”提供了可审计的财务证据，有利于PPIO港股IPO时与投资人沟通估值锚和盈利路径，也说明行业价格战已经缓解、利用率在回升。",
-        "risk": "优刻得现金流改善后有能力加大边缘节点、GPU资源与政企渠道的投入，直接挤压PPIO在华东和政企客户的份额；其上市主体身份也使其在融资与品牌背书上更占优势。",
-        "beneficiaries": "具备真实利用率和客户结构的边缘云、智算租赁厂商（优刻得、七牛云、青云科技），以及为它们提供GPU资源的国产算力供应商（海光、寒武纪）。",
-        "pressure_parties": "以低价转售算力为生、没有节点与调度壁垒的中小IDC和算力中间商；以及仍处在亏损扩张期、议价能力弱的中小公有云厂商。"
-      }
-    },
-    {
-      "id": "raw-004",
-      "title": "2026年AI付费进入常态化：五类用户年度账单显示订阅与算力支出持续上升 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tdWxPRWp0OWhTWl9ta3RVWGo3SWJxMVpHUTVKc2tybGdmTzhsWXpGQkl2akJ1X2Z2dVQ2dm9nVGpSajJiS2taUWVYdjdtcXo5YzJwQg?oc=5",
-      "source": "虎嗅网",
-      "category": "资本",
       "published": "2026-12-12",
-      "body_snippet": "2026年AI付费进入常态化：五类用户年度账单显示订阅与算力支出持续上升 虎嗅网",
-      "_query_boost": 0,
-      "lane": "silent",
+      "body_snippet": "每周一家跳槽公司——无问芯穹 电子工程专辑EE Times China",
+      "_query_boost": 20,
+      "lane": "attend",
       "signals": [
-        "💰"
+        "⚔️"
       ],
       "is_deep_read": false,
       "compass_triggered": [
         "c2"
       ],
-      "summary_cn": "2026年AI付费进入常态化，五类用户的年度账单显示，订阅与算力支出持续上升，需求端验证了推理算力消费刚性，整体利好低成本、分布式的推理供给方。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-005",
-      "title": "算力提质，重在有效供给 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtTWVCYkxodnlZUWpYRThkNHN2SkFjWElEcG1QMG1CNUR6Z1JxZThXZG5PbzlFZmhQSjN1MURQSTNLcGlLaG1GNzZ2dXRqcVhBUEFUUGtPM3p4VUxUX19yNGpjZF9tWlVXVElHOHhESzlfcEQzYUxkbzFSZVlQQQ?oc=5",
-      "source": "新浪网",
-      "category": "政策",
-      "published": "2026-12-16",
-      "body_snippet": "算力提质，重在有效供给 新浪网",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "🏛️"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1"
-      ],
-      "summary_cn": "①事件：《算力提质，重在有效供给》聚焦算力建设“重规模、轻效率”的结构性问题，直指在八大国家算力枢纽节点和十大数据中心集群中，机架上架率偏低、供需错配；文章主张从“增加机架”转向“有效算力供给”，评价核心也由投资额与机架数变成利用率、调度效率、端到端时延与PUE。\n②对PPIO的影响：这一政策定调与PPIO的边缘云定位高度契合。如果考核指标从“建了多少算力”变成“用了多少算力”，那么就近部署、按需调度的分布式边缘算力就会比集中式大机房更受益，招股材料中也可将“提升存量算力利用率”作为政策有利因素来引用。风险在于，如果“有效供给”被落实为对存量国有智算中心的补贴和国产化采购倾斜，订单与资源可能回流国资大型枢纽，进而挤压第三方边缘算力平台的政企客户空间。",
+      "summary_cn": "电子工程专辑《每周一家跳槽公司》栏目本期聚焦无问芯穹，梳理其人才流动与招聘动向。无问芯穹成立于2023年，源自清华大学电子工程系，据公开报道累计融资已超10亿元人民币，主打异构算力平台与软硬协同推理优化，是PPIO在AI Infra赛道最直接的对手之一。本期以“跳槽”视角切入，反映其团队扩张节奏与人员流动情况，也间接显示其业务仍在快速铺开。\n\n对PPIO而言，人才争夺是分布式算力赛道中容易被忽视的竞争领域：无问芯穹以“异构算力+推理优化”的定位争夺同一批客户（模型厂商、地方算力平台）与同一批工程人才。PPIO在港股IPO筹备期需强化核心团队稳定性与技术差异化（边缘节点+海外算力调度），并在招股书中清晰区隔于“异构算力中间层”叙事，避免估值被同类公司锚定。",
       "ppio_signal": {
-        "positive": "政策考核从建设规模转向利用率与时延，直接利好分布式、就近部署的边缘算力平台，PPIO可以将自身定位为国资委认可的“存量算力效率提升方案”，从而为港股IPO叙事加分。",
-        "risk": "“有效供给”可能被落实为对存量国有智算中心的补贴与国产算力集采倾斜，订单向国资枢纽集中，第三方平台的算力需求被分流；利用率考核也可能带来新的合规与统计责任。",
-        "beneficiaries": "分布式算力调度与边缘节点运营商（PPIO、优刻得、七牛云），提供提高利用率的调度软件与推理优化的厂商（硅基流动、无问芯穹），以及能效与液冷厂商（英维克、高澜股份）。",
-        "pressure_parties": "以低价转售算力为主、不掌握调度与节点资源的算力中间商；只靠扩充机架数来获取补贴、上架率长期偏低的地方智算中心和传统IDC。"
-      }
-    },
-    {
-      "id": "raw-001",
-      "title": "86亿美元算力大单，Cloudflare押注的不是GPU - BT财经",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1seVNrQUNiSUZDM2Uzb2lObzhST0RLdV9qMWFMWEVIYU9Mb2o3czlZVERrZmZzNXFNUDdta2VVWlhGcmZsN0lqeGhkYnN0MERBejJhQnJ0ZllMTFZE?oc=5",
-      "source": "BT财经",
-      "category": "竞品",
-      "published": "2026-12-15",
-      "body_snippet": "86亿美元算力大单，Cloudflare押注的不是GPU BT财经",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "⚔️",
-        "🔬",
-        "💰"
-      ],
-      "is_deep_read": true,
-      "compass_triggered": [
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "Cloudflare 披露一笔规模达 86 亿美元的算力采购大单，但明确押注方向并非 GPU，而是以 CPU 为主、结合网络与边缘节点的推理侧算力基础设施。这意味着边缘网络厂商正把服务器无状态计算、全球 Anycast 网络和本地化推理堆在一起，用「低延迟 + 靠近用户」的方式切走原本属于中心化 GPU 云的部分推理流量，采购规模远超其年度常规资本开支节奏。\n\n对 PPIO 而言，这是对「边缘节点承接 AI 推理」路线最强的第三方背书：81 亿级订单证明超大规模需求方已认可非 GPU 的分布式算力经济性。风险在于 Cloudflare 拥有覆盖 100 多个国家、300 余城市的边缘节点网络，若其把边缘推理能力商品化，PPIO 在亚太及海外的边缘算力出海叙事将面临正面竞争。PPIO 需加速以「中心训练/边缘推理」分层定位与港股资本市场沟通，强调成本与调度效率差异。",
-      "ppio_signal": {
-        "positive": "非 GPU 边缘算力获 86 亿美元级需求验证，PPIO 的边缘云/分布式推理叙事与港股募资故事高度契合，易被机构投资者对标理解",
-        "risk": "Cloudflare 凭借 300+ 城市边缘网络与全球带宽议价能力切入边缘推理，可能压缩 PPIO 在海外边缘算力市场的定价空间；同时抬高中小边缘算力玩家的资本开支门槛",
-        "beneficiaries": "边缘云与 CDN 出身厂商（Cloudflare、Akamai、Fastly）、边缘节点运营商、国产 CPU/ARM 服务器厂商（海光、飞腾、安晟培）、推理调度软件厂商",
-        "pressure_parties": "以 GPU 租赁为核心收入的中小智算中心、纯 GPU 算力集成商、传统中心化 IDC 与云厂商的通用算力租赁业务"
-      }
-    },
-    {
-      "id": "raw-003",
-      "title": "AI大模型接入云服务后的性能差异分析：稳定性与功能完整性的平衡之道 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xeW9naW85XzdwV1NCNVlqanZRcENKMEU4UHJ5cFkyR0djV3NRVmtPcV95U191aTJhYlZaU2JxV3lLNVp1anpZQUQtZ0w4RGtnZ2ZZWk9qazNaOFU?oc=5",
-      "source": "Baidu AI Cloud",
-      "category": "技术",
-      "published": "2026-12-16",
-      "body_snippet": "AI大模型接入云服务后的性能差异分析：稳定性与功能完整性的平衡之道 Baidu AI Cloud",
-      "_query_boost": 0,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c2"
-      ],
-      "summary_cn": "百度智能云发布分析文章，讨论大模型接入云服务后在不同云环境下的稳定性与功能完整性差异，属厂商技术解读，非架构级突破。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-004",
-      "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦 - icloudnews.net",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NeU1MeUI1TmFTU2tHend3bEo2ZldQNU1vOGJSTk4zenRVclFLVjg0aWlpZnJNeVZnWVNTSm9mUk9YLXF6UjNnakhsSF9YdjFoMnc?oc=5",
-      "source": "icloudnews.net",
-      "category": "竞品",
-      "published": "2026-12-14",
-      "body_snippet": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦 icloudnews.net",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "⚔️",
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c2"
-      ],
-      "summary_cn": "九章云极（Alaya NeW）在迪拜 GITEX GLOBAL 2026 上展示其本地化算力方案，主题为「算力建在本地，效率算到每瓦」，主打一体化智算平台与极低能耗比的私有化算力交付，展会汇集 170 多个国家、数千家展商，该公司借此面向中东与全球市场推广自主算力底座。这是继无问芯穹、硅基流动之后，AI Infra 厂商又一次以「能效比」为核心卖点的全球化输出。\n\n对 PPIO 而言，九章云极与 PPIO 在算力调度与异构资源整合上存在间接重叠，但其重心在政企私有化与本地智算中心，PPIO 则以边缘分布式公共算力为路径，短期不构成直接替代。真正值得关注的是其「每瓦效率」叙事正在成为 AI Infra 厂商的统一话术，PPIO 在与香港投资者沟通时，需用量化能效与节点覆盖数据讲清自身成本优势差异，避免与本地化智算一体机被归为同一类标的。",
-      "ppio_signal": {
-        "positive": "AI Infra 厂商集体出海找增量，验证分布式/异构算力需求全球化，PPIO 的边缘算力节点模式可在中东、东南亚等区域复制",
-        "risk": "九章云极以能效与本地化部署切入政企与跨境市场，可能在中东等海外市场与 PPIO 争夺同一批算力客户与合作伙伴，并稀释其「效率优势」差异化定位",
-        "beneficiaries": "AI Infra 平台厂商（九章云极、无问芯穹、硅基流动）、国产液冷/高能效服务器厂商（曙光、浪潮信息）、智算中心集成商",
-        "pressure_parties": "传统 GPU 租赁型云厂商、能耗高的老旧 IDC、缺乏能效叙事的纯算力贸易商"
-      }
-    },
-    {
-      "id": "raw-001",
-      "title": "马来西亚拒绝配合美国卡中国脖子：英伟达等先进芯片在我这落地 卖给谁我说了算 - 驱动之家",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GY3BFaC1qOTlGZGRhRDNRZ1NiVkRDN1lhaWwwelZ3WTVnV0hOVTVYVTZWRWQtLUFzcjhuTW1KSzdNQk9NTnJoVlduZGRVb3dPd2pvUFp1RE8?oc=5",
-      "source": "驱动之家",
-      "category": "海外",
-      "published": "2026-12-12",
-      "body_snippet": "马来西亚拒绝配合美国卡中国脖子：英伟达等先进芯片在我这落地 卖给谁我说了算 驱动之家",
-      "_query_boost": 0,
-      "lane": "silent",
-      "signals": [
-        "🌏"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c3"
-      ],
-      "summary_cn": "马来西亚据报拒绝配合美国限制先进芯片对华销售，东南亚算力供应链或保留一定灵活性，仍需核实具体监管规则。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-002",
-      "title": "河南将围绕算力资源供给等实施一批重大项目和重大工程 - 大河财立方",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVlRalEyUkhIZEE4c1o0QzJHRTAxbzVKcXBWUjFrNmEzYm5KaVFlUFJWVkJCUmVBZnQzSmhQS3h0QTV4MlB3ZFdhd3Zma1JkVGl0ZldWb251UTRUalZfT0xwMG5KT2djbUtFUmhualJjVVphMFJ6b2d5YVVHTFJtcndXQ29hQQ?oc=5",
-      "source": "大河财立方",
-      "category": "政策",
-      "published": "2026-12-11",
-      "body_snippet": "河南将围绕算力资源供给等实施一批重大项目和重大工程 大河财立方",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "🏛️"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1"
-      ],
-      "summary_cn": "12月11日，据大河财立方报道，河南将围绕算力资源供给等方向实施一批重大项目和重大工程。算力资源供给被纳入地方重大项目建设范畴，释放出河南持续加强数字基础设施建设的政策信号。目前报道未披露具体投资规模、算力建设目标、项目数量及实施时间表，尚需跟踪后续政策文件和项目清单。\n\n对PPIO而言，河南新增算力基础设施可能带来分布式算力资源接入、跨区域调度及边缘节点运营机会。建议重点关注当地国资算力平台、智算中心的合作及招投标安排，探索存量算力整合与利用率提升服务。同时警惕地方自建平台形成资源壁垒及供给过剩压低算力价格，港股IPO叙事应突出轻资产调度能力与资源运营效率。",
-      "ppio_signal": {
-        "positive": "地方算力重大工程有望扩大可接入资源池，创造算力调度、节点运营和资源整合需求。",
-        "risk": "地方国资平台可能优先采用自有调度体系，新增供给也可能加剧算力价格竞争。",
-        "beneficiaries": "国产算力设备厂商（浪潮信息、中科曙光）、算力运营商（中国移动、中国电信）、分布式算力平台（PPIO）",
-        "pressure_parties": "缺乏差异化调度能力的中小算力租赁商、依赖单一区域供需价差的GPU资源转售商"
-      }
-    },
-    {
-      "id": "raw-003",
-      "title": "上海金融“十五五”规划：推动金融领域算力、语料等AI应用基础设施建设 - 移动支付网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ybnI1ZnA2WWFkTUZBZ29MMzRQUjRXZHhoOTlJRnBsVGg5ZlEyS3RYcWotSWRWTjN1NG9PVlU5VGxzT3RpYVhxRzR6bVFXeWdwaDl4VmxPYVJ3TzYySmV3dEJOSQ?oc=5",
-      "source": "移动支付网",
-      "category": "政策",
-      "published": "2026-12-11",
-      "body_snippet": "上海金融“十五五”规划：推动金融领域算力、语料等AI应用基础设施建设 移动支付网",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "🏛️"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1"
-      ],
-      "summary_cn": "12月11日，据移动支付网报道，上海金融“十五五”规划提出推动金融领域算力、语料等AI应用基础设施建设。“十五五”覆盖2026年至2030年，相关部署将算力与语料纳入金融智能化基础设施建设方向，释放出金融行业持续完善AI应用底层支撑体系的政策信号。目前报道未披露专项资金、建设规模及具体准入要求。\n\n对PPIO而言，上海金融机构的模型推理、私有化部署及弹性算力需求值得重点跟踪，可探索与金融科技服务商合作，提供专属资源池、混合云调度及低时延推理服务。但金融数据安全、业务连续性和供应商准入要求可能限制公共分布式节点的应用。港股IPO叙事可突出合规算力服务能力及高价值行业拓展潜力。",
-      "ppio_signal": {
-        "positive": "金融AI基础设施建设有望带动高可靠推理、专属算力及混合云调度需求。",
-        "risk": "金融行业严格的数据隔离、供应商准入及业务连续性要求，可能提高分布式算力服务交付成本。",
-        "beneficiaries": "金融云服务商（阿里云、华为云、腾讯云）、金融科技厂商（恒生电子、长亮科技）、合规推理服务平台",
-        "pressure_parties": "缺乏金融级安全认证的公共算力平台、依赖异构共享节点的低价GPU租赁商"
+        "positive": "竞品人才流动活跃，说明AI Infra赛道资本与关注度仍在，有利于PPIO在港股IPO中获得赛道估值参照与投资者认知。",
+        "risk": "无问芯穹以清华系团队与异构算力叙事争夺核心工程人才与客户，可能推高PPIO的招聘成本并造成关键人员流失。",
+        "beneficiaries": "AI Infra创业公司（无问芯穹、硅基流动）、具备高校背景的算力调度团队、AI推理优化工程师群体",
+        "pressure_parties": "PPIO等边缘云/分布式算力平台的人才留存、异构算力中间层厂商（估值锚定压力）"
       }
     },
     {
       "id": "raw-004",
-      "title": "云推理性能新突破：GLM-5模型每秒91.9 token的深度解析 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBESFhvaDhKT3drYWFuWXBnSUhlU0tjMWd1Sy11UFVqME1IZHpoWXpzUDJpQVhSV2xrcFpXdWc0NEtGa1lSZVFqNDB6Y283c2p0TEVQVENXVElTekk?oc=5",
-      "source": "Baidu AI Cloud",
-      "category": "竞品",
-      "published": "2026-12-16",
-      "body_snippet": "云推理性能新突破：GLM-5模型每秒91.9 token的深度解析 Baidu AI Cloud",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "⚔️",
-        "🔬"
-      ],
-      "is_deep_read": true,
-      "compass_triggered": [
-        "c2"
-      ],
-      "summary_cn": "12月16日，百度智能云发布GLM-5模型云推理性能解析，标题披露推理速度达到每秒91.9个Token。该指标体现云厂商围绕大模型推理性能展开竞争，模型服务能力正成为云基础设施差异化的重要维度。现有材料未披露硬件配置、量化精度、并发规模、上下文长度及测试口径，暂不能判断其相对性能优势。\n\n对PPIO而言，百度智能云与Modelhub在模型托管、推理加速及API服务方面存在直接业务重叠。建议针对GLM-5开展同等条件下的性能与成本对标，重点比较首Token时延、持续生成速度、并发吞吐和单位Token成本。港股IPO叙事需强化异构资源调度效率及推理性价比优势，避免仅以算力资源规模体现技术竞争力。",
-      "ppio_signal": {
-        "positive": "头部云厂商持续优化GLM推理性能，有助于扩大模型应用需求及推理服务市场。",
-        "risk": "百度智能云可能凭借软硬件协同和规模优势提高推理性能门槛，挤压独立模型服务平台的定价空间。",
-        "beneficiaries": "推理优化能力较强的云厂商（百度智能云、阿里云）、模型厂商（智谱）、低时延AI应用开发商",
-        "pressure_parties": "独立模型API聚合平台（PPIO Modelhub、硅基流动）、缺乏推理优化能力的GPU租赁商"
-      }
-    },
-    {
-      "id": "raw-005",
-      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 &#124; MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
       "source": "量子位",
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "body_snippet": "",
       "category": "技术",
       "lane": "silent",
@@ -303,9 +65,211 @@
         "🔬"
       ],
       "is_deep_read": false,
-      "compass_triggered": [],
-      "summary_cn": "FaceMind钱金阳提出大模型Scaling正从参数规模转向计算深度，若趋势延续，或提升推理阶段算力需求及动态调度价值。",
+      "compass_triggered": [
+        "c2"
+      ],
+      "summary_cn": "量子位报道威云创达探索空间智能与算力协同，属于物理AI、具身智能方向的算力需求探索，规模尚小，对PPIO边缘推理场景构成间接正向信号。",
       "ppio_signal": null
+    },
+    {
+      "id": "raw-005",
+      "title": "国产AI算力从单卡竞争转向系统突围，昇腾百万发货与DeepSeek联合训练进入验证期 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVTE1bk5kc3M5WndJWlo4dGdKNDFkbEYzREsyVHZuSW5wZVlMdF9kN0ZQZzFuZEhNOFV3ZXFUR1pmWFBQMHZrUFE0aUw2dDhlamx1Rw?oc=5",
+      "source": "虎嗅网",
+      "category": "竞品",
+      "published": "2026-12-17",
+      "body_snippet": "国产AI算力从单卡竞争转向系统突围，昇腾百万发货与DeepSeek联合训练进入验证期 虎嗅网",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "⚔️",
+        "🔬"
+      ],
+      "is_deep_read": true,
+      "compass_triggered": [
+        "c2",
+        "c1"
+      ],
+      "summary_cn": "虎嗅报道国产AI算力正从单卡性能竞争转向系统级突围：华为昇腾累计发货量已达百万卡级别，并与DeepSeek开展联合训练验证，标志着国产“芯片—框架—模型”协同进入实测阶段。竞争焦点从制程与单卡算力转向集群互联、调度效率与推理成本，国产算力供给的规模化拐点正在形成。\n\n对PPIO而言，国产算力系统成熟将降低对英伟达的依赖，边缘云可承接国产卡推理下沉与跨厂商异构调度的增量需求，有利于Modelhub类海外算力叙事与成本结构优化；但华为、阿里云等全栈厂商的闭环能力同步增强，可能挤压第三方算力调度平台的议价空间。港股IPO阶段需突出跨厂商异构调度与边缘侧低时延场景的不可替代性，避免被归为“可被全栈厂商替代”的中间层。",
+      "ppio_signal": {
+        "positive": "国产算力规模化（昇腾百万卡发货）降低边缘云采购成本与供应链风险，为PPIO提供国产卡异构调度与推理下沉的新增供给池。",
+        "risk": "华为全栈闭环（芯片+框架+云）与DeepSeek深度绑定，可能绕过第三方调度平台，压缩PPIO在国产算力链条中的价值空间。",
+        "beneficiaries": "国产AI芯片厂商（华为昇腾、海光、寒武纪）、国产推理框架与算子优化企业、承接国产卡推理的IDC与边缘算力运营商",
+        "pressure_parties": "依赖英伟达GPU的算力集成商与租赁商、缺乏异构调度能力的传统云厂商、纯转售型算力中介平台"
+      }
+    },
+    {
+      "id": "raw-006",
+      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "url": "https://www.ithome.com/1/043/801.htm",
+      "source": "IT之家",
+      "published": "2026-12-17",
+      "body_snippet": "",
+      "category": "技术",
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力 ",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-007",
+      "title": "武汉算力券首次为大模型买单 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkx5UWlHRWlrVjlHbll2dE9QZ056YnNHbVg4N0NLemxqZjFqTklkNHVYMDRGTFo4WTNRSmlNMnNMeVJreUt2SlFNRUNpbVhYMzhjeGoyN29mc1UzVnIwOXpOQUt0emNEQnRuLTVGaWp6dzZpWDhRM0ZIMVdjZW5CaEJaMFdYano3?oc=5",
+      "source": "Sohu",
+      "category": "政策",
+      "published": "2026-12-17",
+      "body_snippet": "武汉算力券首次为大模型买单 Sohu",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "武汉算力券首次为大模型买单 - Sohu 武汉算力券首次为大模型买单 Sohu",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-008",
+      "title": "Web端大模型推理工具新突破：开源方案实现全平台高效部署 - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpbGQ5aHZCRktPZGlUaWpINlk4TGV0YzZEX1pBQzMwbndhcWRfSmI3SXp6bmtHUlFxSWlxdkdzZVBLb3Zlc1lEdFpDZHBSTVJJREJUekNkQlVUYWc?oc=5",
+      "source": "Baidu AI Cloud",
+      "category": "技术",
+      "published": "2026-12-16",
+      "body_snippet": "Web端大模型推理工具新突破：开源方案实现全平台高效部署 Baidu AI Cloud",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "开源方案实现全平台高效部署 - Baidu AI Cloud Web端大模型推理工具新突破：开源方案实现全平台高效部署 Baidu AI Cloud",
+      "ppio_signal": {
+        "positive": "（待 AI 填写）",
+        "risk": "（待 AI 填写）",
+        "beneficiaries": "（待 AI 填写）",
+        "pressure_parties": "（待 AI 填写）"
+      },
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-010",
+      "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
+      "url": "https://www.ithome.com/1/043/771.htm",
+      "source": "IT之家",
+      "published": "2026-12-17",
+      "body_snippet": "",
+      "category": "技术",
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "summary_cn": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝 ",
+      "ppio_signal": null,
+      "_classified_by": "rule"
+    },
+    {
+      "id": "raw-002",
+      "title": "放任英伟达Nvidia芯片流向中国？ 美商务部长今面临国会5大拷问 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxQWGhZSkd2UXFYMTVQMmt5eEhoX1lGWUx3X3R3LWpualhyMU44eHl4TUQ4amxYYndyZmNFbnluVHN5UTRkdUZOcUl1WnlwNUNtdWg1TFlSQVBCVHJqSUhYVkxFWTBxVmtlMjBxc1V5M2VWcklDdnJfQUJEdzNTZ3JKUjN6dmZicmk2Zks5akNUSWZmNGNoQ09HTmdZa3NTT3B3SGUyS2JTb3BZaTVGTXNfWHNpTHNJRG9fRUtBQTZwdzAyTUgtTGcyWkp3UnlNdjNsWEdZRjhvMFgyTWcwM0poM1lLX0NBcE1TbVVPQTl0RjZEamo5UFlJYno5amI2SF9teVRNQU1nRDZ4ZlN1ZTNxWkpRTWtrNW9NQkhqYl9IRGZoRkxKZGFlZGdUY19JbnlCX2hLV3RKX2pISUtXdkNaMVRYMzVjem0wcHBQUHkyMVBITmtqQk1PaXBKV2tIS0pKYXM4X2s2b3RMMWpvR2FmQ2sxVU4wS1RfZHF6UDR4Rm1zYnpNZEpRMk5oeWpIMHpsVkk5OVVRa0xVbllJc1ZDeU9JWTM?oc=5",
+      "source": "香港01",
+      "category": "海外",
+      "published": "2026-12-17",
+      "body_snippet": "放任英伟达Nvidia芯片流向中国？ 美商务部长今面临国会5大拷问 香港01",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "🌏",
+        "📜"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c3",
+        "c1"
+      ],
+      "summary_cn": "① 据香港01报道，美国商务部长于12月17日出席国会听证，面临议员围绕“放任英伟达（Nvidia）芯片流向中国”等5大问题的质询。这是继H20等特供型号对华销售争议、以及商务部出口许可审批尺度反复之后，美国国会再度就芯片出口管制执法力度向行政部门施压。议题集中在许可审批链条、对华销售合规审查与执法漏洞，属于典型的国会安全审查施压，而非行政规则落地。\n\n② 对PPIO而言，这一信号强化了两点判断：一是中国境内高端GPU增量供给的政策不确定性仍在上升，算力价格与可获得性将持续受地缘扰动；二是边缘云分布式算力平台的相对价值提升。PPIO以异构GPU池化、跨区域与边缘节点调度为核心，对单一高端芯片型号的依赖低于训练型智算中心，在芯片供给收紧时更易承接推理侧、成本敏感型客户的外溢需求。风险在于，若国会推动管制从“芯片硬件”延伸到“云端算力租赁/算力出口”，则涉及算力来源合规与香港IPO招股书中的监管风险披露，需提前梳理节点与芯片来源的可追溯性。",
+      "ppio_signal": {
+        "positive": "国产算力替代与存量算力复用逻辑强化，边缘云、分布式调度平台（PPIO、无问芯穹、优刻得等）在推理侧的成本优势被放大；国产GPU（海光、寒武纪、华为昇腾）获得更多试点与采购窗口",
+        "risk": "高端GPU对华供给进一步收紧将推高算力租赁价格并压制客户预算；若管制延伸至算力服务出口，PPIO海外算力与Modelhub跨境调用叙事面临合规审查与牌照不确定性",
+        "beneficiaries": "国产GPU厂商（海光信息、寒武纪、华为昇腾产业链）、算力调度与池化平台（PPIO、无问芯穹）、推理成本敏感的AI应用企业（中小模型创业公司、AI视频/Agent类公司）",
+        "pressure_parties": "依赖英伟达高端卡的智算中心与大模型训练企业、以H20/H200特供渠道为主的算力集成商与代理商、跨境云服务转售商"
+      }
+    },
+    {
+      "id": "raw-004",
+      "title": "新一代大模型推理框架升级：高速推理技术生态的演进与落地 - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FcmF6endRcjEwSThJNjRuakhkanE4WG5RekItTTN2SUZ0SzhsclNfUGtZUkpPdXNpS09QbDlwOFc0NkZxTGwxcVpiR2JVUnhyazdIdGZ0VFJzZG8?oc=5",
+      "source": "Baidu AI Cloud",
+      "category": "技术",
+      "published": "2026-12-17",
+      "body_snippet": "新一代大模型推理框架升级：高速推理技术生态的演进与落地 Baidu AI Cloud",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": true,
+      "compass_triggered": [
+        "c2"
+      ],
+      "summary_cn": "① 百度智能云发布新一代大模型推理框架升级，主题为高速推理技术生态的演进与工程化落地。当前行业普遍估计推理已占大模型总算力消耗的60%以上，推理框架的吞吐、KV Cache 复用、P/D 分离与投机采样等优化，直接决定单位 token 成本。百度作为国内公有云第一梯队厂商，将推理框架与自有算力资源打包输出，意味着竞争焦点正从“有没有卡”转向“每卡每秒能产出多少 token”，推理优化成为云厂商争夺大模型客户的主要竞争方向。\n\n② 对PPIO的影响是双向的。一方面，推理效率提升会摊薄单位算力消耗，短期可能压缩“卖卡”型算力生意的议价空间；另一方面，推理成本下降将显著刺激调用量增长（杰文斯效应），扩大边缘节点、低时延就近推理的需求池，而PPIO的分布式边缘节点在时延密集型场景（Agent工具调用、实时语音、端侧协同）具备成本与位置优势。真正的压力在于：若百度、阿里等云厂商把高性能推理框架与自有IaaS深度绑定、以“框架+算力”的打包方式锁定客户，PPIO这类中立算力平台需要在推理引擎适配、调度层兼容（兼容vLLM/SGLang等主流生态）上主动作为，避免沦为纯裸金属供给方。",
+      "ppio_signal": {
+        "positive": "推理成本曲线下移将放大调用量，边缘就近推理与低成本分布式算力需求扩张；中立平台可借助主流推理框架生态兼容获得客户",
+        "risk": "云厂商以“推理框架+自有算力”捆绑锁定客户，挤压中立算力平台议价权；单位token算力消耗下降可能导致短期算力利用率与单价承压",
+        "beneficiaries": "推理优化与框架厂商（百度智能云、硅基流动、无问芯穹）、边缘推理节点运营商（PPIO）、Token消耗量大且时延敏感的AI应用企业（实时语音、Agent、AI搜索类公司）",
+        "pressure_parties": "仅提供裸金属GPU租赁、缺乏推理引擎与调度能力的算力二房东、传统IDC托管商、未做推理优化的通用云转售商"
+      }
+    },
+    {
+      "id": "raw-005",
+      "title": "字节跳动大模型业务年化收入突破500亿人民币 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wdGpfTjkxMmJYMkZWTVZIOVl3bXl6amNzbjlsR19iVWptNUMzZkhkTjB4R2h4bTJpaDVRdFh5T2N0RXR2enhYUjN4QkVUNmk2UzZLeFFtSTdaLWdmQ3hLNVJQOGVaczRkQzdz?oc=5",
+      "source": "联合早报",
+      "category": "竞品",
+      "published": "2026-12-17",
+      "body_snippet": "字节跳动大模型业务年化收入突破500亿人民币 联合早报",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "⚔️",
+        "💰"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c2"
+      ],
+      "summary_cn": "① 联合早报报道，字节跳动大模型业务年化收入突破500亿元人民币。这一规模使字节成为中国大模型商业化最快的玩家之一，其收入结构大概率由豆包C端订阅、火山引擎模型API（Token调用）、以及企业级解决方案三块构成。500亿年化体量意味着字节已把大模型从“投入项”转为“现金流项”，并具备以价格战方式抢占推理调用市场份额的财务空间。\n\n② 对PPIO而言，这是最直接的竞品压力信号：火山引擎以“模型+算力+价格”一体化打法扩张，会持续压低模型API与推理算力的市场单价，压缩中立算力平台的毛利。但同时，字节自身也是算力采购与弹性调度的大买方，其推理峰谷波动明显，边缘与分布式算力在溢出承接、区域就近推理上存在合作可能。PPIO需要明确差异化定位——不与字节在模型层竞争，而是在多模型托管、异构算力调度、海外节点与跨境调用（Modelhub叙事）上建立不可替代性，避免被火山引擎的垂直整合挤出推理供应链。此前PPIO的香港IPO叙事也应强调“中立第三方算力层”而非“模型供应方”。",
+      "ppio_signal": {
+        "positive": "大模型商业化验证加速，推理算力总需求抬升；字节带来的价格竞争会加速行业对低成本、弹性分布式算力的寻找，为中立调度平台创造溢出承接机会",
+        "risk": "火山引擎垂直整合（模型+云+价格战）挤压中立算力平台毛利与客户获取空间；头部集中化使中小算力供应商议价能力下降，影响PPIO估值叙事",
+        "beneficiaries": "模型应用层与Agent创业公司（受益于API降价）、国产GPU与低成本算力供应商、弹性推理调度服务商（PPIO、无问芯穹）",
+        "pressure_parties": "以模型API为主营的第三方平台（部分中小MaaS厂商）、纯GPU租赁商、缺乏差异化定位的通用算力转售商"
+      }
     }
   ]
 }

@@ -31,7 +31,7 @@
 </header>
 <main style="max-width:960px;margin:0 auto;padding:1.4rem 1.4rem 4rem">
   <h1 style="font-family:var(--mono);font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink);margin:0 0 0.2rem">日报存档</h1>
-  <p style="font-family:var(--sans);font-size:0.82rem;color:var(--ink-mute);margin:0 0 1.4rem">共 90 天 · 最近更新 2026-12-17</p>
+  <p style="font-family:var(--sans);font-size:0.82rem;color:var(--ink-mute);margin:0 0 1.4rem">共 90 天 · 最近更新 2026-12-18</p>
 
   <!-- 30天趋势图 -->
   
@@ -63,6 +63,14 @@
       <th>日期</th><th>当日主线</th><th>信号</th><th>深度/总计</th><th>指数</th><th>风向</th>
     </tr></thead>
     <tbody><tr>
+      <td><a href="reports/2026-12-18.html">2026-12-18</a></td>
+      <td class="archive-mainline">今日主线：字节大模型年入破500亿且行业推理算力消耗超60%，商业化需求井喷；但美商务部遭国会严拷芯片流向，硬件断供阴霾重现。</td>
+      <td>📜×1 ⚔️×3 💰×1 🌏×1 🔬×3</td>
+      <td>6 / 11</td>
+      <td>59<span style="color:#0a0a0a">+1</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600">活跃</span></td>
+    </tr>
+<tr>
       <td><a href="reports/2026-12-17.html">2026-12-17</a></td>
       <td class="archive-mainline">算力政策口径从「扩机架」转向「有效供给」，边缘分布式算力叙事获政策背书；但Cloudflare 86亿美元押注CPU+边缘推理算力，直接对标PPIO主赛道，竞争强度抬升。</td>
       <td>🏛️×3 ⚔️×4 💰×2 🌏×1 🔬×3</td>
@@ -773,14 +781,6 @@
       <td>3 / 10</td>
       <td>55</td>
       <td><span style="color:#737373;font-weight:600">平稳</span></td>
-    </tr>
-<tr>
-      <td><a href="reports/2026-09-15.html">2026-09-15</a></td>
-      <td class="archive-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
-      <td>🏛️×1 🔬×13</td>
-      <td>2 / 14</td>
-      <td>55</td>
-      <td><span style="color:#737373;font-weight:600">平稳</span></td>
     </tr></tbody>
   </table>
 </main>
@@ -788,11 +788,11 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script>
 (function() {
-  const dates = ["11-15","11-16","11-17","11-18","11-19","11-20","11-21","11-22","11-23","11-24","11-25","11-26","11-27","11-28","11-29","11-30","12-02","12-03","12-04","12-05","12-06","12-07","12-08","12-09","12-11","12-12","12-13","12-14","12-16","12-17"];
-  const attend = [1,0,0,0,0,0,0,1,0,4,3,3,3,3,3,6,3,5,4,5,4,5,3,3,3,4,3,3,3,7];
-  const index = [55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,58];
-  const policy = [2,2,2,2,2,2,2,2,2,3,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,4];
-  const compete = [2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,4,2,3,2,3,3,2,2,2,2,3,3,3,2,4];
+  const dates = ["11-16","11-17","11-18","11-19","11-20","11-21","11-22","11-23","11-24","11-25","11-26","11-27","11-28","11-29","11-30","12-02","12-03","12-04","12-05","12-06","12-07","12-08","12-09","12-11","12-12","12-13","12-14","12-16","12-17","12-18"];
+  const attend = [0,0,0,0,0,0,1,0,4,3,3,3,3,3,6,3,5,4,5,4,5,3,3,3,4,3,3,3,7,6];
+  const index = [55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,58,59];
+  const policy = [2,2,2,2,2,2,2,2,3,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,4,2];
+  const compete = [2,2,2,2,2,2,2,2,2,2,2,2,2,3,4,2,3,2,3,3,2,2,2,2,3,3,3,2,4,4];
 
   const baseOpts = (label, color) => ({
     responsive: true, maintainAspectRatio: false,
