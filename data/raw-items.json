@@ -1,158 +1,154 @@
 {
-  "generated_at": "2026-12-18T01:10:44.650Z",
-  "week": "2026-W51",
+  "generated_at": "2026-12-21T01:39:06.713Z",
+  "week": "2026-W52",
   "date_range": {
-    "from": "2026-12-11",
-    "to": "2026-12-18"
+    "from": "2026-12-14",
+    "to": "2026-12-21"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
-      "title": "中信银行北京分行服务“六张网”建设纪实：以金融活水助力织密首都“城市经纬” - 新华网客户端",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjBrWjA0VmFEUUlfNXBGVlkxU1J2c01WNGFHSWhlVWtYdlFZMkFzak9GT1huSzhUd19QN0NWb2k3Z3V6NnRFZVR5Q1M5ZmNhVi1XdTl2dllZTkQ2VHk5Z2wwTkZRUXFCV2swLVhoNFBZN1pOaENpM29jWm5FQWlTMHRscE5VLUJlUjg1XzVLWG84c2pkSW5lVUF3?oc=5",
-      "source": "新华网客户端",
-      "category": "政策",
-      "published": "2026-12-17",
-      "body_snippet": "中信银行北京分行服务“六张网”建设纪实：以金融活水助力织密首都“城市经纬” 新华网客户端",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-002",
-      "title": "一张“网”，如何让算力随需可达 - 人民网－江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PWF9PMmQ0Nk9SM0RDOElCaDlMaWZNSkhtR3phLXE5b1psbW1INjJGUzJlajhUU0RHSFlqVEgzY2xqSUlVOFc3UkFtVnByUDFHYUdnYlRwSDFzZExGdjRMTTVSWUd3Wms5VkE?oc=5",
-      "source": "人民网－江苏频道",
-      "category": "政策",
-      "published": "2026-12-13",
-      "body_snippet": "一张“网”，如何让算力随需可达 人民网－江苏频道",
-      "_query_boost": 25
-    },
-    {
-      "id": "raw-003",
-      "title": "每周一家跳槽公司——无问芯穹 - 电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ha3lTYU9vTHVNaVlWei1FMC1NZ0VHMlZEUXMwNjAxT0pCUUVEcVZPa2E3MTZ5YkUtYWh3M29sRzhWQXN5Ulc0LUZoUjdZNTMzMHJF?oc=5",
-      "source": "电子工程专辑EE Times China",
-      "category": "竞品",
-      "published": "2026-12-12",
-      "body_snippet": "每周一家跳槽公司——无问芯穹 电子工程专辑EE Times China",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-004",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "source": "量子位",
-      "published": "2026-12-17",
+      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
+      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
+      "source": "工信部-新闻",
+      "published": "2026-12-21",
       "body_snippet": "",
       "category": "技术"
     },
     {
-      "id": "raw-005",
-      "title": "国产AI算力从单卡竞争转向系统突围，昇腾百万发货与DeepSeek联合训练进入验证期 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVTE1bk5kc3M5WndJWlo4dGdKNDFkbEYzREsyVHZuSW5wZVlMdF9kN0ZQZzFuZEhNOFV3ZXFUR1pmWFBQMHZrUFE0aUw2dDhlamx1Rw?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
+      "id": "raw-002",
+      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+      "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_127202a760f240168617fb274670bb04.html",
+      "source": "工信部-新闻",
+      "published": "2026-12-21",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-003",
+      "title": "加快建设全国算力网枢纽节点",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261219/b056ae0b3a8a40ccabc7a365454a05a7.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-19",
+      "body_snippet": "",
+      "category": "政策"
+    },
+    {
+      "id": "raw-004",
+      "title": "腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xMmJqZXhFR0l4TWYwbWZyV0lrTDRVeW9uNEdaLW82QjcxSWdLUFVOTkdwMW9ZVGZlYVFCeTRZa29hODhEZ1JHSWZZajh4dWFiZjRkSHFyNjVaV3JHZThFaGMydGt5bWpLUmhjRDM2aw?oc=5",
+      "source": "联合早报",
+      "category": "海外",
       "published": "2026-12-17",
-      "body_snippet": "国产AI算力从单卡竞争转向系统突围，昇腾百万发货与DeepSeek联合训练进入验证期 虎嗅网",
+      "body_snippet": "腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制 联合早报",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-005",
+      "title": "“金融活水”源源不断注入 多地“六张网”建设“进度条”持续刷新 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SVFcwc1JqcHA1NE1hLVM3TFRxbk15ZVdJQXJBcEFQeFpsYURPNkVIS0pPaC1aeW9jMzRlRmh5ZVBJTUlLYWZoV0ZSVEpnTzg5WjVHT0pocEFJbnhPV1kwdjNUREhWLXpqaWk4MmlBendmc1VjcE9rag?oc=5",
+      "source": "央视网",
+      "category": "政策",
+      "published": "2026-12-20",
+      "body_snippet": "“金融活水”源源不断注入 多地“六张网”建设“进度条”持续刷新 央视网",
       "_query_boost": 0
     },
     {
       "id": "raw-006",
-      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
-      "url": "https://www.ithome.com/1/043/801.htm",
-      "source": "IT之家",
-      "published": "2026-12-17",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "7块ESP32拼接跑0.4B大模型：分布式推理实验拆解 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vanVCOGVnMWI5clk3V3R2VkxoRm9NU1FRVVluc2lBYzl6VzZnOXEtTmxoaFFoLUEtVTFRb084UnQ0eVp1WURhcmtrMHl1N2pJWFM2QVh3MWhhRGgzRXBN?oc=5",
+      "source": "CSDN",
+      "category": "技术",
+      "published": "2026-12-18",
+      "body_snippet": "7块ESP32拼接跑0.4B大模型：分布式推理实验拆解 CSDN",
+      "_query_boost": 0
     },
     {
       "id": "raw-007",
-      "title": "武汉算力券首次为大模型买单 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkx5UWlHRWlrVjlHbll2dE9QZ056YnNHbVg4N0NLemxqZjFqTklkNHVYMDRGTFo4WTNRSmlNMnNMeVJreUt2SlFNRUNpbVhYMzhjeGoyN29mc1UzVnIwOXpOQUt0emNEQnRuLTVGaWp6dzZpWDhRM0ZIMVdjZW5CaEJaMFdYano3?oc=5",
-      "source": "Sohu",
-      "category": "政策",
-      "published": "2026-12-17",
-      "body_snippet": "武汉算力券首次为大模型买单 Sohu",
+      "title": "受美国管制的英伟达先进晶片究竟如何走私到中国？ - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41X2U3clJ2MTRjQU91QmxRckJOOUZiOVBXRmhTaFBhaGYxbkNWb0FVWUp5TkZQYjBnbGN1YmVjQU1VeGt5dW5vM283bGgtS19tWUR1c1NIMGx2Y0J5NjhFaU4td2kwRFprdnpj?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-19",
+      "body_snippet": "受美国管制的英伟达先进晶片究竟如何走私到中国？ 联合早报",
       "_query_boost": 0
     },
     {
       "id": "raw-008",
-      "title": "Web端大模型推理工具新突破：开源方案实现全平台高效部署 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpbGQ5aHZCRktPZGlUaWpINlk4TGV0YzZEX1pBQzMwbndhcWRfSmI3SXp6bmtHUlFxSWlxdkdzZVBLb3Zlc1lEdFpDZHBSTVJJREJUekNkQlVUYWc?oc=5",
-      "source": "Baidu AI Cloud",
+      "title": "美联储报告警示AI投资金融风险：算力重资产化与循环融资推高信用敞口 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OeU53aWZuTThWcTNmeC1VUnNwcTN0dUhRcUpqUDR3MG04ZTkzMDU3VjRRdEFobm1BVHVmUFZ0cTZDd3A1UjRjNzJ0dGhxWk80amFwNg?oc=5",
+      "source": "虎嗅网",
       "category": "技术",
-      "published": "2026-12-16",
-      "body_snippet": "Web端大模型推理工具新突破：开源方案实现全平台高效部署 Baidu AI Cloud",
+      "published": "2026-12-20",
+      "body_snippet": "美联储报告警示AI投资金融风险：算力重资产化与循环融资推高信用敞口 虎嗅网",
       "_query_boost": 0
     },
     {
       "id": "raw-009",
-      "title": "特朗普支持松绑后！美财长松口：比英伟达H200更先进芯片未来或可出口中国 - 驱动之家",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56dk03Q1o4bFN6eHZBU3A3cE1iQ0ZkaTZWLVVLQ0l2dmxBc3ZucWJ0QjdXT3Mzczk3XzN1Y2VuYXlqbTZDTV9NZVFJa2s3dWFFWERXY0Q1MHY?oc=5",
-      "source": "驱动之家",
-      "category": "海外",
-      "published": "2026-12-18",
-      "body_snippet": "特朗普支持松绑后！美财长松口：比英伟达H200更先进芯片未来或可出口中国 驱动之家",
+      "title": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fMmhWZlJGMVJtZEZtdDVFRkd6ME9qbVZUaHYxejA2U1ZLa1YyMERzWG8tS0IzYXd6WnY4NE9hblFLZTdna0lmTENpdlMwWk9CZFE?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-19",
+      "body_snippet": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破 虎嗅网",
       "_query_boost": 0
     },
     {
       "id": "raw-010",
-      "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
-      "url": "https://www.ithome.com/1/043/771.htm",
-      "source": "IT之家",
-      "published": "2026-12-17",
+      "title": "国产大模型告别蒸馏套利：数据接口收紧后转向数据、RL与算力硬竞争 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kQkNWRVdPN2hJa1NBdktINGRJMl9OakNQa1BSRzVKcGFyZGU5ZjdxeUFlRWFRTHB4Q0RuT0k1VE1QTzFBSnJZRWpNR24yRU5ud3R6Qk1XaHRPTUwzNWdz?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-19",
+      "body_snippet": "国产大模型告别蒸馏套利：数据接口收紧后转向数据、RL与算力硬竞争 虎嗅网",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-011",
+      "title": "世界人工智能合作组织投入实体化运行 王毅在沪出席理事会全体会议并致辞",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261220/ca0eac73cc6441e3ab05b933f79edbe3.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-20",
       "body_snippet": "",
       "category": "技术"
     },
     {
-      "id": "raw-011",
-      "title": "电力装备出海支撑全球算力基建 - 见道网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QaXd5WWRTenc3blBhc1FRVTJxaXlXV2ktRGZSMmpERXBma1BDY2FHWjB2eXpvb3NNakNTNW5YNTdVM3FLNjMwQ0tNQmtqV1F4aWdoVQ?oc=5",
-      "source": "见道网",
-      "category": "政策",
-      "published": "2026-12-17",
-      "body_snippet": "电力装备出海支撑全球算力基建 见道网",
-      "_query_boost": 0
-    },
-    {
       "id": "raw-012",
-      "title": "放任英伟达Nvidia芯片流向中国？ 美商务部长今面临国会5大拷问 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxQWGhZSkd2UXFYMTVQMmt5eEhoX1lGWUx3X3R3LWpualhyMU44eHl4TUQ4amxYYndyZmNFbnluVHN5UTRkdUZOcUl1WnlwNUNtdWg1TFlSQVBCVHJqSUhYVkxFWTBxVmtlMjBxc1V5M2VWcklDdnJfQUJEdzNTZ3JKUjN6dmZicmk2Zks5akNUSWZmNGNoQ09HTmdZa3NTT3B3SGUyS2JTb3BZaTVGTXNfWHNpTHNJRG9fRUtBQTZwdzAyTUgtTGcyWkp3UnlNdjNsWEdZRjhvMFgyTWcwM0poM1lLX0NBcE1TbVVPQTl0RjZEamo5UFlJYno5amI2SF9teVRNQU1nRDZ4ZlN1ZTNxWkpRTWtrNW9NQkhqYl9IRGZoRkxKZGFlZGdUY19JbnlCX2hLV3RKX2pISUtXdkNaMVRYMzVjem0wcHBQUHkyMVBITmtqQk1PaXBKV2tIS0pKYXM4X2s2b3RMMWpvR2FmQ2sxVU4wS1RfZHF6UDR4Rm1zYnpNZEpRMk5oeWpIMHpsVkk5OVVRa0xVbllJc1ZDeU9JWTM?oc=5",
-      "source": "香港01",
-      "category": "海外",
-      "published": "2026-12-17",
-      "body_snippet": "放任英伟达Nvidia芯片流向中国？ 美商务部长今面临国会5大拷问 香港01",
-      "_query_boost": 0
+      "title": "临港集中上新重点产业岗位",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261219/b65eb899d98d4522bc8e129b8f8aaa82.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-19",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-013",
+      "title": "“黑灯实验室”不眠不休测水质 “移动超级站”如CT扫描大气 生态环境监测“黑科技”亮相",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261219/741029d8e4164f2e8f6d7aba1e6c3045.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-19",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-014",
+      "title": "2026上海百大企业公布：新兴产业首次占1/3 33家企业合计营收2万亿元 其中细分行业龙头达10家",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261219/3175ba91307a4535b0d58433d50129e2.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-19",
+      "body_snippet": "",
+      "category": "资本"
+    },
+    {
+      "id": "raw-015",
       "title": "US-China trade deal extension coming; US ban on PRC cars; Nvidia-gate; Diseased pork in pet food for export?; Solar export controls - Sinocism | Bill Bishop",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZenQ0SzZkZWRzVE9mRzltal9IOWc3dWh0WDBXa29teUdkZXRsZG53MDFkS240VTVEWWNxVFlRWExNelNfYmRBYmV6dkUxUU9WeHV1Qm10RnZVZS05d0loaGQwYU0yOEFYckxV?oc=5",
       "source": "Sinocism | Bill Bishop",
       "category": "海外",
       "published": "2026-12-17",
       "body_snippet": "US-China trade deal extension coming; US ban on PRC cars; Nvidia-gate; Diseased pork in pet food for export?; Solar export controls Sinocism | Bill Bishop",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-014",
-      "title": "新一代大模型推理框架升级：高速推理技术生态的演进与落地 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FcmF6endRcjEwSThJNjRuakhkanE4WG5RekItTTN2SUZ0SzhsclNfUGtZUkpPdXNpS09QbDlwOFc0NkZxTGwxcVpiR2JVUnhyazdIdGZ0VFJzZG8?oc=5",
-      "source": "Baidu AI Cloud",
-      "category": "技术",
-      "published": "2026-12-17",
-      "body_snippet": "新一代大模型推理框架升级：高速推理技术生态的演进与落地 Baidu AI Cloud",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-015",
-      "title": "字节跳动大模型业务年化收入突破500亿人民币 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wdGpfTjkxMmJYMkZWTVZIOVl3bXl6amNzbjlsR19iVWptNUMzZkhkTjB4R2h4bTJpaDVRdFh5T2N0RXR2enhYUjN4QkVUNmk2UzZLeFFtSTdaLWdmQ3hLNVJQOGVaczRkQzdz?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-17",
-      "body_snippet": "字节跳动大模型业务年化收入突破500亿人民币 联合早报",
       "_query_boost": 0
     }
   ]

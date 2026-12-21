@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-18T02:42:58.726Z",
+  "updated_at": "2026-12-21T01:40:52.148Z",
   "days": [
+    {
+      "date": "2026-12-21",
+      "mainline": "今日主线：高层定调AI发展与安全并重，上海推进全国算力网枢纽建设，利好PPIO分布式算力叙事；跨境算力监管风险同步升温。",
+      "signal_summary": {
+        "🏛️": 3,
+        "📜": 1,
+        "⚔️": 1,
+        "💰": 0,
+        "🌏": 3,
+        "🔬": 0
+      },
+      "wind_indicators": {
+        "policy_heat": 5,
+        "competitor_heat": 3,
+        "capital_heat": 2,
+        "overseas_heat": 4,
+        "overall_sentiment": "升温",
+        "summary": "国内高层定调与地方算力网建设形成政策共振，基建利好占优，但跨境算力合规及头部云厂商资源竞争值得警惕。"
+      },
+      "ppio_index": {
+        "score": 62,
+        "delta": 3,
+        "components": {
+          "policy_tailwind": 50,
+          "competitive_pressure": -13,
+          "capital_sentiment": 6,
+          "regulatory_risk": -14,
+          "overseas_headwind": -17
+        },
+        "interpretation": "指数较昨日上升3点，算力网建设与高层政策定调强化IPO产业叙事，部分利好被海外算力管制及头部云厂商竞争压力抵消。"
+      },
+      "item_count": {
+        "total": 11,
+        "attend": 4,
+        "silent": 7
+      },
+      "competitor_updates": [
+        "腾讯云｜算力供给策略：据报考虑租用美国数据中心获取先进AI算力，尚未确认落地；跟踪海外GPU资源获取能力及国内客户服务模式。",
+        "阿里云｜全球算力布局：据报考虑通过美国数据中心租赁拓展先进算力供给，尚未确认落地；关注其对国内独立GPU云平台的供给与价格压力。"
+      ]
+    },
     {
       "date": "2026-12-18",
       "mainline": "今日主线：字节大模型年入破500亿且行业推理算力消耗超60%，商业化需求井喷；但美商务部遭国会严拷芯片流向，硬件断供阴霾重现。",
@@ -3389,44 +3430,6 @@
         "total": 9,
         "attend": 3,
         "silent": 6
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-16",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 1,
-        "📜": 0,
-        "⚔️": 1,
-        "💰": 1,
-        "🌏": 0,
-        "🔬": 9
-      },
-      "wind_indicators": {
-        "policy_heat": 3,
-        "competitor_heat": 3,
-        "capital_heat": 3,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 8,
-          "competitive_pressure": -6,
-          "capital_sentiment": 5,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 10,
-        "attend": 3,
-        "silent": 7
       },
       "competitor_updates": []
     }
