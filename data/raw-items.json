@@ -1,145 +1,147 @@
 {
-  "generated_at": "2026-12-21T01:39:06.713Z",
+  "generated_at": "2026-12-22T01:50:26.196Z",
   "week": "2026-W52",
   "date_range": {
-    "from": "2026-12-14",
-    "to": "2026-12-21"
+    "from": "2026-12-15",
+    "to": "2026-12-22"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
-      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
-      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
-      "source": "工信部-新闻",
+      "title": "织密基建“六张网”赋能发展新格局丨算力网织算力经纬 筑数智根基 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mMFlDcDQ5QW5tek0yal9HTm9oZDF2N0tGaGdUYURDR190aXFIRTM4UElRM1piU092N3BiSDdiN0VpS2hXZjhTdUJJVFBLVlNoanZIN1R3dHNmTFZTS2Ytb1ljNnBZV0doenBmcXJ6X2J3UQ?oc=5",
+      "source": "京报网",
+      "category": "政策",
       "published": "2026-12-21",
-      "body_snippet": "",
-      "category": "技术"
+      "body_snippet": "织密基建“六张网”赋能发展新格局丨算力网织算力经纬 筑数智根基 京报网",
+      "_query_boost": 25
     },
     {
       "id": "raw-002",
-      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
-      "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_127202a760f240168617fb274670bb04.html",
-      "source": "工信部-新闻",
+      "title": "人工智能法草案即将提请审议 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wQnhzUzFEM1BPaGdBaUo0VFkyMUZJSzFGdTRmYzVvd0VMeTJLVlhDa1RtQXZXQmdBWG9VU2o5amlZeDBuemowaTNyWVllbjhkZ2RPM2NRWEJxa3JyaGow?oc=5",
+      "source": "财新",
+      "category": "监管",
+      "published": "2026-12-21",
+      "body_snippet": "人工智能法草案即将提请审议 财新",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-003",
+      "title": "美媒：英伟达疑借合规变通 向涉华算力客户供货 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RMWUzSWFJTDJLZVJNU2dVMDNReVlJVk41Q2hBU3F2bDM3TW0xOGpQZC0xd1U1N0I4NnFobmRrRjQ5LUEwaG5jR2NjM2VUT1JlR2wxamdxNmpSOW0tbDl4ZXBZLXRZOGxoLWlB?oc=5",
+      "source": "联合早报",
+      "category": "海外",
+      "published": "2026-12-21",
+      "body_snippet": "美媒：英伟达疑借合规变通 向涉华算力客户供货 联合早报",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-004",
+      "title": "世界人工智能合作组织成员国参访代表来到徐汇滨江 近距离体验多款产品 外国代表想把中国AI带回家",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261221/dd8c37f5a099446998908c38417a152f.html",
+      "source": "上海市政府-动态",
       "published": "2026-12-21",
       "body_snippet": "",
       "category": "技术"
     },
     {
-      "id": "raw-003",
-      "title": "加快建设全国算力网枢纽节点",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261219/b056ae0b3a8a40ccabc7a365454a05a7.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-19",
-      "body_snippet": "",
-      "category": "政策"
-    },
-    {
-      "id": "raw-004",
-      "title": "腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xMmJqZXhFR0l4TWYwbWZyV0lrTDRVeW9uNEdaLW82QjcxSWdLUFVOTkdwMW9ZVGZlYVFCeTRZa29hODhEZ1JHSWZZajh4dWFiZjRkSHFyNjVaV3JHZThFaGMydGt5bWpLUmhjRDM2aw?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-17",
-      "body_snippet": "腾讯阿里据报考虑租用美国数据中心 绕过AI算力管制 联合早报",
-      "_query_boost": 0
-    },
-    {
       "id": "raw-005",
-      "title": "“金融活水”源源不断注入 多地“六张网”建设“进度条”持续刷新 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SVFcwc1JqcHA1NE1hLVM3TFRxbk15ZVdJQXJBcEFQeFpsYURPNkVIS0pPaC1aeW9jMzRlRmh5ZVBJTUlLYWZoV0ZSVEpnTzg5WjVHT0pocEFJbnhPV1kwdjNUREhWLXpqaWk4MmlBendmc1VjcE9rag?oc=5",
-      "source": "央视网",
-      "category": "政策",
-      "published": "2026-12-20",
-      "body_snippet": "“金融活水”源源不断注入 多地“六张网”建设“进度条”持续刷新 央视网",
+      "title": "美出口管制下英伟达芯片在中国黑市价格翻倍 - 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWtud3BHeVNJWDkzbVZyOTdhUlFDZm1ZbzRCbUFfOUxFM0xiOVdoWVNLNGs2a2NNSTN2YlFXSlo1My1NMHo1R1RjcU9zSWxrUkhRNnJsaWlsMHE3T1g5cWRLcDRFcTU0bW40ZFJvM0RLRi1CWWc?oc=5",
+      "source": "朝鮮日報中文版",
+      "category": "海外",
+      "published": "2026-12-16",
+      "body_snippet": "美出口管制下英伟达芯片在中国黑市价格翻倍 朝鮮日報中文版",
       "_query_boost": 0
     },
     {
       "id": "raw-006",
-      "title": "7块ESP32拼接跑0.4B大模型：分布式推理实验拆解 - CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vanVCOGVnMWI5clk3V3R2VkxoRm9NU1FRVVluc2lBYzl6VzZnOXEtTmxoaFFoLUEtVTFRb084UnQ0eVp1WURhcmtrMHl1N2pJWFM2QVh3MWhhRGgzRXBN?oc=5",
-      "source": "CSDN",
+      "title": "2026年国产大模型竞争转向资本市场定价与国产算力重构 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRQm1IWkJ6Q2JseUdSYzFNa1RNRTFQOXpQSVBkdTJwZEZubklMaTBISW1zeU9qeFFRTV9LX2dEeXlXcVF2QW1LekwtNlRvYlVXVnc?oc=5",
+      "source": "虎嗅网",
       "category": "技术",
       "published": "2026-12-18",
-      "body_snippet": "7块ESP32拼接跑0.4B大模型：分布式推理实验拆解 CSDN",
+      "body_snippet": "2026年国产大模型竞争转向资本市场定价与国产算力重构 虎嗅网",
       "_query_boost": 0
     },
     {
       "id": "raw-007",
-      "title": "受美国管制的英伟达先进晶片究竟如何走私到中国？ - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41X2U3clJ2MTRjQU91QmxRckJOOUZiOVBXRmhTaFBhaGYxbkNWb0FVWUp5TkZQYjBnbGN1YmVjQU1VeGt5dW5vM283bGgtS19tWUR1c1NIMGx2Y0J5NjhFaU4td2kwRFprdnpj?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-19",
-      "body_snippet": "受美国管制的英伟达先进晶片究竟如何走私到中国？ 联合早报",
-      "_query_boost": 0
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "source": "量子位",
+      "published": "2026-12-21",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-008",
-      "title": "美联储报告警示AI投资金融风险：算力重资产化与循环融资推高信用敞口 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OeU53aWZuTThWcTNmeC1VUnNwcTN0dUhRcUpqUDR3MG04ZTkzMDU3VjRRdEFobm1BVHVmUFZ0cTZDd3A1UjRjNzJ0dGhxWk80amFwNg?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-20",
-      "body_snippet": "美联储报告警示AI投资金融风险：算力重资产化与循环融资推高信用敞口 虎嗅网",
-      "_query_boost": 0
+      "title": "关于组织申报国家重点研发计划“科技强体”重点专项2026年度项目的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20261218/f32322db7722440681b47eb3e63e5ef6.html",
+      "source": "上海市科委",
+      "published": "2026-12-18",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-009",
-      "title": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fMmhWZlJGMVJtZEZtdDVFRkd6ME9qbVZUaHYxejA2U1ZLa1YyMERzWG8tS0IzYXd6WnY4NE9hblFLZTdna0lmTENpdlMwWk9CZFE?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-19",
-      "body_snippet": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破 虎嗅网",
-      "_query_boost": 0
+      "title": "关于组织申报国家重点研发计划“高端医学影像设备创新”重点专项2026年度项目的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20261218/3d9e01a1ac8b407e9346c1d6110c36fa.html",
+      "source": "上海市科委",
+      "published": "2026-12-18",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-010",
-      "title": "国产大模型告别蒸馏套利：数据接口收紧后转向数据、RL与算力硬竞争 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kQkNWRVdPN2hJa1NBdktINGRJMl9OakNQa1BSRzVKcGFyZGU5ZjdxeUFlRWFRTHB4Q0RuT0k1VE1QTzFBSnJZRWpNR24yRU5ud3R6Qk1XaHRPTUwzNWdz?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-19",
-      "body_snippet": "国产大模型告别蒸馏套利：数据接口收紧后转向数据、RL与算力硬竞争 虎嗅网",
-      "_query_boost": 0
+      "title": "关于印发《上海市生物医药产业“十五五”急需紧缺人才目录》的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/zhtz/20261216/846e61230af6467ab523b40df34b39e9.html",
+      "source": "上海市科委",
+      "published": "2026-12-16",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-011",
-      "title": "世界人工智能合作组织投入实体化运行 王毅在沪出席理事会全体会议并致辞",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261220/ca0eac73cc6441e3ab05b933f79edbe3.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-20",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "上海算力转向集约高效，算电协同上升为国家战略 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DczdOZS1BYWFlZUlDUVg2SjRyM3pIWkpJNGhPYWxPRE12V3ZESE8xWmpsUDA2TzJQdEEwWk1ncjRtMENVOGFIUjdtdDBnb3R5OEx3Rw?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-18",
+      "body_snippet": "上海算力转向集约高效，算电协同上升为国家战略 虎嗅网",
+      "_query_boost": 0
     },
     {
       "id": "raw-012",
-      "title": "临港集中上新重点产业岗位",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261219/b65eb899d98d4522bc8e129b8f8aaa82.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-19",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "武汉算力券首次为大模型买单 - 凤凰网财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52MHhTYTh2NkRDSkNSd2ZqeVhZdi1Dbmt3TURsRVBQUk1LSm5USE9pbWV0UmlFRFM4UFA0NWlBRG5heUtMRXhpdkkyVFRSc1k5?oc=5",
+      "source": "凤凰网财经",
+      "category": "政策",
+      "published": "2026-12-17",
+      "body_snippet": "武汉算力券首次为大模型买单 凤凰网财经",
+      "_query_boost": 0
     },
     {
       "id": "raw-013",
-      "title": "“黑灯实验室”不眠不休测水质 “移动超级站”如CT扫描大气 生态环境监测“黑科技”亮相",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261219/741029d8e4164f2e8f6d7aba1e6c3045.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-19",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "智能体加速落地，算力产业如何破局？|直击AICC2026 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yRG93MnFrcGVPeWFwZXZPdDZncTRQZFB5RTlUamdmTFJQLURMOFphN240RVVkWUR2S0p6T01mVHNDUUh5X0JaQQ?oc=5",
+      "source": "财联社",
+      "category": "技术",
+      "published": "2026-12-21",
+      "body_snippet": "智能体加速落地，算力产业如何破局？|直击AICC2026 财联社",
+      "_query_boost": 0
     },
     {
       "id": "raw-014",
-      "title": "2026上海百大企业公布：新兴产业首次占1/3 33家企业合计营收2万亿元 其中细分行业龙头达10家",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261219/3175ba91307a4535b0d58433d50129e2.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-19",
-      "body_snippet": "",
-      "category": "资本"
+      "title": "US export controls; WAICO meets; Central Rural Work Conference; MERS; China in the center of the world stage - Sinocism | Bill Bishop",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBydXF3UzRSdjVHV2JOUTJLZGV4a0xZaUVfOU82RU1lSzFpX1RCUEtQcnBLRHYxblBlQ3Vid3pBUkdTT0RGSlZvVU9UeERLcERuZVUxQ2tFYjBxLUM0WTFrTW1XT05aUQ?oc=5",
+      "source": "Sinocism | Bill Bishop",
+      "category": "海外",
+      "published": "2026-12-21",
+      "body_snippet": "US export controls; WAICO meets; Central Rural Work Conference; MERS; China in the center of the world stage Sinocism | Bill Bishop",
+      "_query_boost": 0
     },
     {
       "id": "raw-015",

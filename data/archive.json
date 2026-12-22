@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-21T01:40:52.148Z",
+  "updated_at": "2026-12-22T01:53:40.127Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "mainline": "算力网建设与算力券扩围利好PPIO基建及服务叙事，但人工智能法审议临近，叠加美国芯片出口合规风险，港股IPO需前置监管评估。",
+      "signal_summary": {
+        "🏛️": 4,
+        "📜": 2,
+        "⚔️": 0,
+        "💰": 0,
+        "🌏": 1,
+        "🔬": 1
+      },
+      "wind_indicators": {
+        "policy_heat": 5,
+        "competitor_heat": 2,
+        "capital_heat": 1,
+        "overseas_heat": 4,
+        "overall_sentiment": "升温",
+        "summary": "国内算力基建支持与AI立法进程同步升温，海外芯片合规压力上升，政策红利与监管不确定性并存。"
+      },
+      "ppio_index": {
+        "score": 58,
+        "delta": -4,
+        "components": {
+          "policy_tailwind": 52,
+          "competitive_pressure": -4,
+          "capital_sentiment": 2,
+          "regulatory_risk": -24,
+          "overseas_headwind": -18
+        },
+        "interpretation": "指数较昨日下降4点，算力基建及补贴扩围维持正向支撑，但AI立法临近审议与海外芯片合规风险对IPO准备的潜在影响更为突出。"
+      },
+      "item_count": {
+        "total": 8,
+        "attend": 5,
+        "silent": 3
+      },
+      "competitor_updates": []
+    },
     {
       "date": "2026-12-21",
       "mainline": "今日主线：高层定调AI发展与安全并重，上海推进全国算力网枢纽建设，利好PPIO分布式算力叙事；跨境算力监管风险同步升温。",
@@ -3391,44 +3429,6 @@
       "item_count": {
         "total": 10,
         "attend": 4,
-        "silent": 6
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-17",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 1,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 0,
-        "🌏": 0,
-        "🔬": 7
-      },
-      "wind_indicators": {
-        "policy_heat": 3,
-        "competitor_heat": 2,
-        "capital_heat": 2,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 8,
-          "competitive_pressure": 0,
-          "capital_sentiment": 0,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 9,
-        "attend": 3,
         "silent": 6
       },
       "competitor_updates": []
