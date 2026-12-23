@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-22T01:53:40.127Z",
+  "updated_at": "2026-12-23T01:43:44.516Z",
   "days": [
+    {
+      "date": "2026-12-23",
+      "mainline": "算力网建设与地方补贴扩围强化PPIO基建叙事，但人工智能立法提速、美国芯片管制升级及竞品合规能力进阶形成三重压力。",
+      "signal_summary": {
+        "🏛️": 4,
+        "📜": 4,
+        "⚔️": 3,
+        "💰": 0,
+        "🌏": 3,
+        "🔬": 2
+      },
+      "wind_indicators": {
+        "policy_heat": 5,
+        "competitor_heat": 4,
+        "capital_heat": 1,
+        "overseas_heat": 5,
+        "overall_sentiment": "升温",
+        "summary": "国内算力基础设施建设与补贴政策持续升温，但中美监管风险同步上升，竞品加速构建合规壁垒，政策红利向实际商业收益转化的门槛提高。"
+      },
+      "ppio_index": {
+        "score": 52,
+        "delta": -6,
+        "components": {
+          "policy_tailwind": 51,
+          "competitive_pressure": -19,
+          "capital_sentiment": 0,
+          "regulatory_risk": -12,
+          "overseas_headwind": -18
+        },
+        "interpretation": "指数较昨日下降6点至52，国内算力建设及补贴红利仍支撑基本面，但海外管制、AI立法不确定性及竞品合规升级明显压缩利好空间。"
+      },
+      "item_count": {
+        "total": 11,
+        "attend": 9,
+        "silent": 2
+      },
+      "competitor_updates": [
+        "无问芯穹｜合规能力升级：宣布通过中国信通院Token服务安全可信专项评测，覆盖算力来源、模型调用、数据不出域及用量审计，与PPIO推理服务及Sandbox企业客户需求高度重叠，建议对标评测指标。",
+        "华为昇腾生态｜国产算力供给升级：无锡昇腾950DT集群上线并完成DeepSeek、Kimi适配验证，地方集群直接交付能力增强，对第三方算力平台形成替代压力，同时存在资源接入合作机会。",
+        "Fireworks AI｜产品合规能力下沉：全部账户开放数据留存策略及仅美国境内处理控制，推动数据驻留由企业增值功能转向基础配置，建议对标PPIO海外推理服务及Sandbox的数据隔离能力。"
+      ]
+    },
     {
       "date": "2026-12-22",
       "mainline": "算力网建设与算力券扩围利好PPIO基建及服务叙事，但人工智能法审议临近，叠加美国芯片出口合规风险，港股IPO需前置监管评估。",
@@ -3392,44 +3434,6 @@
         "total": 9,
         "attend": 4,
         "silent": 5
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-18",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 2,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 0,
-        "🌏": 0,
-        "🔬": 8
-      },
-      "wind_indicators": {
-        "policy_heat": 4,
-        "competitor_heat": 2,
-        "capital_heat": 2,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 16,
-          "competitive_pressure": 0,
-          "capital_sentiment": 0,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 10,
-        "attend": 4,
-        "silent": 6
       },
       "competitor_updates": []
     }

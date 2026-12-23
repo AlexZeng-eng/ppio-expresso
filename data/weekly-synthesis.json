@@ -1,118 +1,162 @@
 {
-  "generated_at": "2026-12-22T01:53:40.039Z",
-  "date": "2026-12-22",
-  "date_label": "2026-12-22",
-  "mainline": "算力网建设与算力券扩围利好PPIO基建及服务叙事，但人工智能法审议临近，叠加美国芯片出口合规风险，港股IPO需前置监管评估。",
+  "generated_at": "2026-12-23T01:43:44.404Z",
+  "date": "2026-12-23",
+  "date_label": "2026-12-23",
+  "mainline": "算力网建设与地方补贴扩围强化PPIO基建叙事，但人工智能立法提速、美国芯片管制升级及竞品合规能力进阶形成三重压力。",
   "signal_summary": {
     "🏛️": 4,
-    "📜": 2,
-    "⚔️": 0,
+    "📜": 4,
+    "⚔️": 3,
     "💰": 0,
-    "🌏": 1,
-    "🔬": 1
+    "🌏": 3,
+    "🔬": 2
   },
   "speed_read": {
     "positive": [
-      "算力网纳入基建“六张网”专题报道，强化算力基础设施网络化发展导向，利好PPIO分布式算力调度及港股IPO基建叙事，但尚未确认新增政策支持。",
-      "上海算力发展转向集约高效，算电协同战略地位提升，PPIO可强化异构资源调度、存量算力利用率及成本优化优势。",
-      "武汉算力券首次支持大模型相关支出，补贴有望从算力租赁向AI服务延伸，建议评估PPIO推理服务及Sandbox的申报适用性。"
+      "“六张网”建设持续聚焦算力网与通信网，强化PPIO分布式算力调度及数字基础设施的港股IPO叙事。",
+      "武汉算力券首次覆盖大模型，财政补贴有望向训练及推理负载延伸，PPIO可跟进服务商准入及补贴申报条件。",
+      "国产昇腾950DT集群完成DeepSeek、Kimi适配验证，为PPIO推进异构算力调度、降低海外芯片依赖提供新路径。"
     ],
     "risk": [
-      "财新报道《人工智能法》草案即将提请审议，综合性立法进程可能加速。需前置评估算力平台责任边界及其与VIE备案、港股IPO合规披露的潜在叠加影响，目前尚无具体条款。",
-      "英伟达被指疑似通过合规安排向涉华算力客户供货，美国出口管制与跨境算力商业模式的摩擦值得警惕，需关注GPU来源、最终用户及跨境调度合规风险。"
+      "《人工智能法》据报道走向审议，综合性监管框架加速形成，需前置评估对港股IPO披露及VIE架构的潜在影响，正式审议时间及条款尚待确认。",
+      "美国AI芯片出口管制出现升级信号，潜在限制可能延伸至设备维护及云算力访问，需核实法案最终文本与生效范围。",
+      "无问芯穹通过Token服务安全可信专项评测，Fireworks AI将数据驻留控制开放至全部账户，推理服务竞争正从价格延伸至合规能力。"
     ]
   },
   "wind_indicators": {
     "policy_heat": 5,
-    "competitor_heat": 2,
+    "competitor_heat": 4,
     "capital_heat": 1,
-    "overseas_heat": 4,
+    "overseas_heat": 5,
     "overall_sentiment": "升温",
-    "summary": "国内算力基建支持与AI立法进程同步升温，海外芯片合规压力上升，政策红利与监管不确定性并存。"
+    "summary": "国内算力基础设施建设与补贴政策持续升温，但中美监管风险同步上升，竞品加速构建合规壁垒，政策红利向实际商业收益转化的门槛提高。"
   },
-  "competitor_updates": [],
+  "competitor_updates": [
+    "无问芯穹｜合规能力升级：宣布通过中国信通院Token服务安全可信专项评测，覆盖算力来源、模型调用、数据不出域及用量审计，与PPIO推理服务及Sandbox企业客户需求高度重叠，建议对标评测指标。",
+    "华为昇腾生态｜国产算力供给升级：无锡昇腾950DT集群上线并完成DeepSeek、Kimi适配验证，地方集群直接交付能力增强，对第三方算力平台形成替代压力，同时存在资源接入合作机会。",
+    "Fireworks AI｜产品合规能力下沉：全部账户开放数据留存策略及仅美国境内处理控制，推动数据驻留由企业增值功能转向基础配置，建议对标PPIO海外推理服务及Sandbox的数据隔离能力。"
+  ],
   "item_axes": [
     {
       "id": "1",
-      "title": "织密基建“六张网”赋能发展新格局丨算力网",
-      "policy_axis": 0.7,
+      "title": "“六张网”建设：向新而行，为发展蓄势",
+      "policy_axis": 0.8,
       "competition_axis": 0.1,
       "impact_score": 4,
-      "axis_reason": "算力网络化发展方向契合PPIO分布式算力平台定位，但专题报道尚不等同于新增政策或资金落地。"
+      "axis_reason": "算力网与通信网建设强化分布式算力基础设施的政策定位，但专题报道尚不等同于新增政策或资金落地。"
     },
     {
       "id": "2",
-      "title": "人工智能法草案即将提请审议",
+      "title": "酝酿三年，中国《人工智能法》走向审议",
       "policy_axis": -0.7,
       "competition_axis": 0.1,
       "impact_score": 5,
-      "axis_reason": "综合性AI立法可能重塑平台责任及合规成本，对IPO准备具有较高潜在影响，但实际监管边界仍待草案明确。"
+      "axis_reason": "综合性AI立法可能增加算力平台合规及IPO披露要求，但尚无正式草案证明其直接影响VIE备案。"
     },
     {
       "id": "3",
-      "title": "美媒：英伟达疑借合规变通 向涉华算力客户",
-      "policy_axis": -0.8,
-      "competition_axis": 0.3,
-      "impact_score": 4,
-      "axis_reason": "涉华芯片供应合规争议可能增加跨境算力采购不确定性，并放大不同平台之间的合规资源获取能力差异。"
+      "title": "美参院通过新一轮出口管制法案：英伟达",
+      "policy_axis": -0.9,
+      "competition_axis": 0.4,
+      "impact_score": 5,
+      "axis_reason": "先进芯片及设备维护限制可能增加算力采购成本和供应不确定性，并强化拥有稳定芯片来源的平台优势。"
     },
     {
       "id": "4",
-      "title": "上海算力转向集约高效，算电协同上升为国家",
-      "policy_axis": 0.6,
-      "competition_axis": 0.3,
+      "title": "中国智能算力规模达259.2万P，地方算",
+      "policy_axis": 0.7,
+      "competition_axis": 0.6,
       "impact_score": 4,
-      "axis_reason": "算力利用效率与能源成本受到重视，有利于分布式调度价值凸显，同时可能增强大型算电一体化平台的竞争优势。"
+      "axis_reason": "算力供给扩张利好跨区域资源调度，但投资向超大集群集中也可能削弱分布式平台的资源差异化优势。"
     },
     {
       "id": "5",
+      "title": "获中国信通院权威认可！无问芯穹通过To",
+      "policy_axis": 0.1,
+      "competition_axis": 0.95,
+      "impact_score": 5,
+      "axis_reason": "直接竞品获得Token服务安全可信评测背书，可能在企业采购及合规审查中形成差异化优势。"
+    },
+    {
+      "id": "6",
       "title": "武汉算力券首次为大模型买单",
-      "policy_axis": 0.8,
-      "competition_axis": 0.4,
+      "policy_axis": 0.9,
+      "competition_axis": 0.3,
       "impact_score": 4,
-      "axis_reason": "补贴向大模型服务延伸有望扩大AI服务需求，但也可能加剧模型厂商与算力平台对补贴客户的争夺。"
+      "axis_reason": "地方财政补贴向大模型负载扩围有望直接刺激推理需求，但PPIO能否受益取决于服务商准入细则。"
+    },
+    {
+      "id": "7",
+      "title": "无锡首个华为昇腾950DT算力集群上线",
+      "policy_axis": 0.4,
+      "competition_axis": 0.7,
+      "impact_score": 4,
+      "axis_reason": "国产集群商用适配推进有利于供应链多元化，但地方与硬件厂商联合交付可能挤压第三方平台空间。"
+    },
+    {
+      "id": "8",
+      "title": "Fireworks AI says al",
+      "policy_axis": 0,
+      "competition_axis": 0.85,
+      "impact_score": 4,
+      "axis_reason": "海外推理云将数据留存及地域处理控制普及至全部账户，直接抬高PPIO海外产品合规功能基线。"
+    },
+    {
+      "id": "9",
+      "title": "China criticises bil",
+      "policy_axis": -0.85,
+      "competition_axis": 0.3,
+      "impact_score": 5,
+      "axis_reason": "中方公开回应表明芯片管制争议升温，潜在云算力访问限制值得关注，与第3条按同一政策事件评估以避免重复计权。"
     }
   ],
   "ppio_index": {
-    "score": 58,
-    "delta": -4,
+    "score": 52,
+    "delta": -6,
     "components": {
-      "policy_tailwind": 52,
-      "competitive_pressure": -4,
-      "capital_sentiment": 2,
-      "regulatory_risk": -24,
+      "policy_tailwind": 51,
+      "competitive_pressure": -19,
+      "capital_sentiment": 0,
+      "regulatory_risk": -12,
       "overseas_headwind": -18
     },
-    "interpretation": "指数较昨日下降4点，算力基建及补贴扩围维持正向支撑，但AI立法临近审议与海外芯片合规风险对IPO准备的潜在影响更为突出。"
+    "interpretation": "指数较昨日下降6点至52，国内算力建设及补贴红利仍支撑基本面，但海外管制、AI立法不确定性及竞品合规升级明显压缩利好空间。"
   },
   "policy_momentum": [
     {
-      "thread": "人工智能综合立法",
-      "last_signal": "草案起草阶段（据报道推断）",
-      "this_signal": "媒体报道草案即将提请审议",
-      "level_delta": "升级",
-      "interpretation": "前置评估平台责任及IPO合规披露影响"
-    },
-    {
-      "thread": "算力基础设施网络化",
-      "last_signal": "算力网纳入基建“六张网”布局",
-      "this_signal": "媒体专题强化算力网基础设施定位",
+      "thread": "算力网建设",
+      "last_signal": "算力网纳入“六张网”基础设施建设方向",
+      "this_signal": "媒体专题聚焦算力网与通信网协同建设",
       "level_delta": "持平",
-      "interpretation": "强化分布式算力基建叙事，待政策落地"
+      "interpretation": "持续支撑分布式算力基础设施IPO叙事"
     },
     {
-      "thread": "算电协同",
-      "last_signal": "地方算力规模扩张与资源布局",
-      "this_signal": "媒体报道算电协同上升为国家战略",
+      "thread": "人工智能综合立法",
+      "last_signal": "立法酝酿及分散式规则治理",
+      "this_signal": "媒体报道立法走向审议，正式程序待确认",
       "level_delta": "升级",
-      "interpretation": "突出资源利用率与跨区域调度价值"
+      "interpretation": "前置评估IPO披露及VIE架构合规风险"
+    },
+    {
+      "thread": "算力基础设施投资",
+      "last_signal": "地方千卡级智算集群建设",
+      "this_signal": "万卡级集群向绿电富集地区集中扩建",
+      "level_delta": "升级",
+      "interpretation": "跨区域调度价值提升，集群直供压力加大"
     },
     {
       "thread": "算力补贴",
-      "last_signal": "算力券支持基础算力资源租赁",
-      "this_signal": "武汉首次将大模型相关支出纳入支持",
+      "last_signal": "地方算力券主要补贴通用算力租用",
+      "this_signal": "武汉算力券首次将大模型纳入补贴范围",
       "level_delta": "升级",
-      "interpretation": "关注推理及Sandbox服务补贴准入机会"
+      "interpretation": "跟进推理负载补贴及服务商准入资格"
+    },
+    {
+      "thread": "美国AI芯片出口管制",
+      "last_signal": "先进AI芯片对华出口限制",
+      "this_signal": "媒体报道国会推进新一轮管制法案，中方公开回应",
+      "level_delta": "升级",
+      "interpretation": "核查芯片供应及跨境云算力业务敞口"
     }
   ],
   "expected_but_absent": [],
