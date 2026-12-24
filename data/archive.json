@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-23T01:43:44.516Z",
+  "updated_at": "2026-12-24T01:40:27.460Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "mainline": "今日主线：高层明确AI发展方向，上海出台创新创业扶持政策；华为加码江苏算力生态，GLM-5.4开源抬高推理基础设施门槛。",
+      "signal_summary": {
+        "🏛️": 2,
+        "📜": 0,
+        "⚔️": 2,
+        "💰": 0,
+        "🌏": 0,
+        "🔬": 1
+      },
+      "wind_indicators": {
+        "policy_heat": 4,
+        "competitor_heat": 3,
+        "capital_heat": 2,
+        "overseas_heat": 2,
+        "overall_sentiment": "活跃",
+        "summary": "高层政策定调与地方AI生态建设形成呼应，产业需求预期向好，但区域算力生态竞争和海外资本风险审视抵消部分利好。"
+      },
+      "ppio_index": {
+        "score": 54,
+        "delta": 2,
+        "components": {
+          "policy_tailwind": 52,
+          "competitive_pressure": -35,
+          "capital_sentiment": -4,
+          "regulatory_risk": 0,
+          "overseas_headwind": -9
+        },
+        "interpretation": "指数较昨日上涨2点，高层定调与上海地方政策带来温和利好，华为生态竞争及海外融资风险压制上行空间，今日未见新增VIE备案或AI立法收紧信号。"
+      },
+      "item_count": {
+        "total": 10,
+        "attend": 4,
+        "silent": 6
+      },
+      "competitor_updates": [
+        "华为昇腾｜区域生态：更新江苏算力产业及应用生态会议动态，重点跟踪华东算力资源整合、政企客户覆盖及合作伙伴招募，与PPIO算力平台业务存在较高重叠。",
+        "智谱｜模型与推理服务：新增GLM-5.4开源及754B参数规模，延续开源模型与商用API双轨策略；既是潜在模型托管合作方，也是推理API业务的直接竞争者。"
+      ]
+    },
     {
       "date": "2026-12-23",
       "mainline": "算力网建设与地方补贴扩围强化PPIO基建叙事，但人工智能立法提速、美国芯片管制升级及竞品合规能力进阶形成三重压力。",
@@ -3395,44 +3436,6 @@
       "item_count": {
         "total": 8,
         "attend": 3,
-        "silent": 5
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-19",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 1,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 1,
-        "🌏": 0,
-        "🔬": 6
-      },
-      "wind_indicators": {
-        "policy_heat": 3,
-        "competitor_heat": 2,
-        "capital_heat": 3,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 8,
-          "competitive_pressure": 0,
-          "capital_sentiment": 5,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 9,
-        "attend": 4,
         "silent": 5
       },
       "competitor_updates": []

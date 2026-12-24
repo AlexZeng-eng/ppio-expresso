@@ -31,7 +31,7 @@
 </header>
 <main style="max-width:960px;margin:0 auto;padding:1.4rem 1.4rem 4rem">
   <h1 style="font-family:var(--mono);font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink);margin:0 0 0.2rem">日报存档</h1>
-  <p style="font-family:var(--sans);font-size:0.82rem;color:var(--ink-mute);margin:0 0 1.4rem">共 90 天 · 最近更新 2026-12-23</p>
+  <p style="font-family:var(--sans);font-size:0.82rem;color:var(--ink-mute);margin:0 0 1.4rem">共 90 天 · 最近更新 2026-12-24</p>
 
   <!-- 30天趋势图 -->
   
@@ -63,6 +63,14 @@
       <th>日期</th><th>当日主线</th><th>信号</th><th>深度/总计</th><th>指数</th><th>风向</th>
     </tr></thead>
     <tbody><tr>
+      <td><a href="reports/2026-12-24.html">2026-12-24</a></td>
+      <td class="archive-mainline">今日主线：高层明确AI发展方向，上海出台创新创业扶持政策；华为加码江苏算力生态，GLM-5.4开源抬高推理基础设施门槛。</td>
+      <td>🏛️×2 ⚔️×2 🔬×1</td>
+      <td>4 / 10</td>
+      <td>54<span style="color:#0a0a0a">+2</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600">活跃</span></td>
+    </tr>
+<tr>
       <td><a href="reports/2026-12-23.html">2026-12-23</a></td>
       <td class="archive-mainline">算力网建设与地方补贴扩围强化PPIO基建叙事，但人工智能立法提速、美国芯片管制升级及竞品合规能力进阶形成三重压力。</td>
       <td>🏛️×4 📜×4 ⚔️×3 🌏×3 🔬×2</td>
@@ -773,14 +781,6 @@
       <td>3 / 8</td>
       <td>55</td>
       <td><span style="color:#737373;font-weight:600">平稳</span></td>
-    </tr>
-<tr>
-      <td><a href="reports/2026-09-19.html">2026-09-19</a></td>
-      <td class="archive-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
-      <td>🏛️×1 💰×1 🔬×6</td>
-      <td>4 / 9</td>
-      <td>55</td>
-      <td><span style="color:#737373;font-weight:600">平稳</span></td>
     </tr></tbody>
   </table>
 </main>
@@ -788,11 +788,11 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script>
 (function() {
-  const dates = ["11-19","11-20","11-21","11-22","11-23","11-24","11-25","11-26","11-27","11-28","11-29","11-30","12-02","12-03","12-04","12-05","12-06","12-07","12-08","12-09","12-11","12-12","12-13","12-14","12-16","12-17","12-18","12-21","12-22","12-23"];
-  const attend = [0,0,0,1,0,4,3,3,3,3,3,6,3,5,4,5,4,5,3,3,3,4,3,3,3,7,6,4,5,9];
-  const index = [55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,58,59,62,58,52];
-  const policy = [2,2,2,2,2,3,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,4,2,5,5,5];
-  const compete = [2,2,2,2,2,2,2,2,2,2,3,4,2,3,2,3,3,2,2,2,2,3,3,3,2,4,4,3,2,4];
+  const dates = ["11-20","11-21","11-22","11-23","11-24","11-25","11-26","11-27","11-28","11-29","11-30","12-02","12-03","12-04","12-05","12-06","12-07","12-08","12-09","12-11","12-12","12-13","12-14","12-16","12-17","12-18","12-21","12-22","12-23","12-24"];
+  const attend = [0,0,1,0,4,3,3,3,3,3,6,3,5,4,5,4,5,3,3,3,4,3,3,3,7,6,4,5,9,4];
+  const index = [55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,58,59,62,58,52,54];
+  const policy = [2,2,2,2,3,2,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,4,2,5,5,5,4];
+  const compete = [2,2,2,2,2,2,2,2,2,3,4,2,3,2,3,3,2,2,2,2,3,3,3,2,4,4,3,2,4,3];
 
   const baseOpts = (label, color) => ({
     responsive: true, maintainAspectRatio: false,
