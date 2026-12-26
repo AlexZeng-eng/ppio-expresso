@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-25T01:32:29.127Z",
+  "updated_at": "2026-12-26T02:28:53.390Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
+      "signal_summary": {
+        "🏛️": 0,
+        "📜": 1,
+        "⚔️": 0,
+        "💰": 0,
+        "🌏": 1,
+        "🔬": 2
+      },
+      "wind_indicators": {
+        "policy_heat": 2,
+        "competitor_heat": 2,
+        "capital_heat": 2,
+        "overseas_heat": 3,
+        "overall_sentiment": "平稳",
+        "summary": "规则估算，AI合成不可用时的占位数据。"
+      },
+      "ppio_index": {
+        "score": 55,
+        "delta": 0,
+        "components": {
+          "policy_tailwind": 0,
+          "competitive_pressure": 0,
+          "capital_sentiment": 0,
+          "regulatory_risk": -5,
+          "overseas_headwind": -4
+        },
+        "interpretation": "规则估算，仅供参考"
+      },
+      "item_count": {
+        "total": 6,
+        "attend": 5,
+        "silent": 1
+      },
+      "competitor_updates": []
+    },
     {
       "date": "2026-12-25",
       "mainline": "高层定调AI发展，上海OPC政策打开Sandbox获客新空间；英伟达供货争议叠加AI立法预期，港股IPO合规压力仍在。",
@@ -3402,44 +3440,6 @@
         "total": 11,
         "attend": 5,
         "silent": 6
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-21",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 0,
-        "📜": 0,
-        "⚔️": 1,
-        "💰": 1,
-        "🌏": 0,
-        "🔬": 6
-      },
-      "wind_indicators": {
-        "policy_heat": 2,
-        "competitor_heat": 3,
-        "capital_heat": 3,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 0,
-          "competitive_pressure": -6,
-          "capital_sentiment": 5,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 10,
-        "attend": 5,
-        "silent": 5
       },
       "competitor_updates": []
     }

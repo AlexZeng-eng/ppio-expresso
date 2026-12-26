@@ -1,132 +1,84 @@
 {
-  "generated_at": "2026-12-25T01:32:28.992Z",
-  "date": "2026-12-25",
-  "date_label": "2026-12-25",
-  "mainline": "高层定调AI发展，上海OPC政策打开Sandbox获客新空间；英伟达供货争议叠加AI立法预期，港股IPO合规压力仍在。",
+  "generated_at": "2026-12-26T02:28:53.317Z",
+  "date": "2026-12-26",
+  "date_label": "2026-12-26",
+  "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
   "signal_summary": {
-    "🏛️": 2,
-    "📜": 2,
-    "⚔️": 2,
-    "💰": 1,
-    "🌏": 2,
-    "🔬": 1
+    "🏛️": 0,
+    "📜": 1,
+    "⚔️": 0,
+    "💰": 0,
+    "🌏": 1,
+    "🔬": 2
   },
   "speed_read": {
-    "positive": [
-      "高层信号：习近平主席以三个“始终有利于”定调AI发展，延续发展与安全并重的政策方向，为PPIO港股IPO的算力基础设施叙事提供政策支撑。",
-      "上海出台OPC全链条扶持政策，覆盖算力、模型调用及工具链，PPIO可争取进入政策支持的服务商体系，以Sandbox切入AI创业者市场。",
-      "智谱开源754B参数GLM-5.4，大模型推理对显存、集群调度及部署优化提出更高要求，为PPIO分布式推理服务创造潜在增量需求。"
-    ],
-    "risk": [
-      "《人工智能法》连续三年列入国务院立法工作计划，需提前评估潜在新增义务对PPIO业务资质、VIE架构及境外上市备案的影响，但今日未见正式审议进展。",
-      "英伟达涉华供货合规争议再起，叠加非正规渠道芯片价格上涨，PPIO需加强GPU来源、供应商资质及出口管制合规核查。",
-      "字节据报道斥资约400亿元布局巴西算力基建，大厂海外自建算力趋势可能挤压第三方云服务商的海外订单及定价空间。"
-    ]
+    "positive": [],
+    "risk": []
   },
   "wind_indicators": {
-    "policy_heat": 5,
-    "competitor_heat": 4,
-    "capital_heat": 3,
-    "overseas_heat": 4,
-    "overall_sentiment": "升温",
-    "summary": "高层定调与地方应用扶持形成政策共振，算力需求预期走强，但海外供应链监管及重资产融资风险限制利好释放。"
+    "policy_heat": 2,
+    "competitor_heat": 2,
+    "capital_heat": 2,
+    "overseas_heat": 3,
+    "overall_sentiment": "平稳",
+    "summary": "规则估算，AI合成不可用时的占位数据。"
   },
-  "competitor_updates": [
-    "字节跳动｜海外算力基建：据36Kr报道，约400亿元投入巴西数据中心及算力基础设施；与PPIO海外算力供给业务中度重叠，关注其对外商业化及第三方算力采购策略。",
-    "智谱｜开源模型与推理生态：发布754B参数GLM-5.4；与PPIO模型推理服务存在潜在竞合关系，关注官方托管推理定价、部署方案及第三方算力合作机会。"
-  ],
+  "competitor_updates": [],
   "item_axes": [
     {
       "id": "1",
-      "title": "习近平主席以三个“始终有利于”标定人工智",
-      "policy_axis": 0.8,
-      "competition_axis": 0,
-      "impact_score": 5,
-      "axis_reason": "最高层明确AI发展方向，强化算力基础设施的长期政策确定性，但尚未形成直接扶持措施。"
+      "title": "习近平总书记关切事丨让未来产业拔节生长 ",
+      "policy_axis": 0.6,
+      "competition_axis": 0.1,
+      "impact_score": 4,
+      "axis_reason": "规则估算"
     },
     {
       "id": "2",
-      "title": "吞金的算力，停不下的牌局：字节400亿豪",
+      "title": "智谱AI开源GLM-5.4模型：采用循环",
       "policy_axis": 0,
-      "competition_axis": 0.8,
-      "impact_score": 4,
-      "axis_reason": "大厂海外自建算力规模扩大，可能提升海外市场进入门槛并削弱第三方供应商议价能力。"
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
     },
     {
       "id": "3",
-      "title": "只待新雷第一声 ——人工智能法草案审议前",
-      "policy_axis": -0.4,
+      "title": "实地探访美国数据中心：抗议者到底在反对什",
+      "policy_axis": 0,
       "competition_axis": 0.1,
-      "impact_score": 4,
-      "axis_reason": "AI立法预期增加业务合规及上市尽调的不确定性，但法律评论不代表正式立法程序提速。"
+      "impact_score": 2,
+      "axis_reason": "规则估算"
     },
     {
       "id": "4",
-      "title": "智谱开源GLM-5.4 AI模型，总参数",
+      "title": "沐曦股份孙国梁：国产算力已跨过“可用”关",
       "policy_axis": 0,
-      "competition_axis": 0.3,
-      "impact_score": 4,
-      "axis_reason": "超大规模开放权重模型有望拉动分布式推理需求，同时模型厂商向下游托管服务延伸存在潜在竞争。"
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
     },
     {
       "id": "5",
-      "title": "上海全链条为OPC搭台铺路 加快人工智能",
-      "policy_axis": 0.9,
-      "competition_axis": 0.3,
-      "impact_score": 5,
-      "axis_reason": "地方政策直接覆盖算力、模型及工具链供给，与PPIO Sandbox目标客群高度契合，但服务商准入仍需确认。"
-    },
-    {
-      "id": "6",
       "title": "美媒：英伟达疑借合规变通 向涉华算力客户",
-      "policy_axis": -0.7,
-      "competition_axis": 0.2,
-      "impact_score": 5,
-      "axis_reason": "供货合规争议可能引发更严格的出口管制执法，直接影响GPU供应稳定性及IPO供应链尽调。"
+      "policy_axis": -0.5,
+      "competition_axis": 0.1,
+      "impact_score": 2,
+      "axis_reason": "规则估算"
     }
   ],
   "ppio_index": {
-    "score": 58,
-    "delta": 4,
+    "score": 55,
+    "delta": 0,
     "components": {
-      "policy_tailwind": 42,
-      "competitive_pressure": -17,
-      "capital_sentiment": 12,
-      "regulatory_risk": -11,
-      "overseas_headwind": -18
+      "policy_tailwind": 0,
+      "competitive_pressure": 0,
+      "capital_sentiment": 0,
+      "regulatory_risk": -5,
+      "overseas_headwind": -4
     },
-    "interpretation": "指数较昨日上升4点至58，高层政策定调与上海OPC扶持带来的增量机会超过竞争及监管压力，但GPU供应链风险仍制约进一步上行。"
+    "interpretation": "规则估算，仅供参考"
   },
-  "policy_momentum": [
-    {
-      "thread": "人工智能发展与治理",
-      "last_signal": "2023年《全球人工智能治理倡议》",
-      "this_signal": "习近平主席以三个“始终有利于”重申发展方向",
-      "level_delta": "持平",
-      "interpretation": "延续发展与安全并重方向，支撑IPO产业叙事。"
-    },
-    {
-      "thread": "OPC算力与应用扶持",
-      "last_signal": "未知",
-      "this_signal": "上海发布实施意见及全链条配套措施",
-      "level_delta": "首现",
-      "interpretation": "为Sandbox拓展创业者客户提供政策切入口。"
-    },
-    {
-      "thread": "人工智能立法",
-      "last_signal": "2023至2025年连续列入国务院立法工作计划",
-      "this_signal": "法律界发布草案审议前回顾与展望",
-      "level_delta": "持平",
-      "interpretation": "未见正式程序升级，持续跟踪上市合规影响。"
-    },
-    {
-      "thread": "美国先进算力出口管制",
-      "last_signal": "H20等涉华芯片型号出口限制反复调整",
-      "this_signal": "媒体披露英伟达涉华供货合规争议",
-      "level_delta": "持平",
-      "interpretation": "执法风险受关注，尚未确认新增管制措施。"
-    }
-  ],
+  "policy_momentum": [],
   "expected_but_absent": [],
-  "_generated_by": "ai"
+  "_generated_by": "template"
 }
