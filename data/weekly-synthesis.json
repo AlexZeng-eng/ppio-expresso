@@ -1,68 +1,120 @@
 {
-  "generated_at": "2026-12-27T02:20:05.225Z",
-  "date": "2026-12-27",
-  "date_label": "2026-12-27",
-  "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
+  "generated_at": "2026-12-28T01:18:32.020Z",
+  "date": "2026-12-28",
+  "date_label": "2026-12-28",
+  "mainline": "最高层以三个“始终有利于”为AI定调、上海加码算力要素供给，政策端升温；但字节400亿出海与华为省级生态巡展抬高基建竞争门槛，PPIO须守住边缘云差异化。",
   "signal_summary": {
-    "🏛️": 0,
-    "📜": 0,
-    "⚔️": 0,
-    "💰": 0,
-    "🌏": 0,
-    "🔬": 4
+    "🏛️": 2,
+    "📜": 1,
+    "⚔️": 2,
+    "💰": 1,
+    "🌏": 4,
+    "🔬": 2
   },
   "speed_read": {
-    "positive": [],
-    "risk": []
+    "positive": [
+      "高层信号：习近平主席以三个“始终有利于”标定AI发展方向，把“技术进步与产业赋能”“普惠共享”并列为核心框架，算力基础设施的公共品属性获最高层叙事背书，对PPIO算力网与边缘节点下沉叙事构成顶层支撑",
+      "上海市印发《关于加快人工智能驱动创新创业生态建设的实施意见》，明确算力、语料等要素供给与创业孵化载体，属需求侧源头补贴型政策，利好PPIO在长三角承接中小AI企业算力订单",
+      "中国信通院研判明年算力网与新一代通信网建设、北京移动千卡“京芯”智算中心满载投运，算力网“随需可达”的政策—工程双线继续推进，边缘云作为算力网末端接入层的合理性被反复验证"
+    ],
+    "risk": [
+      "字节跳动约400亿元（50亿美元级）投入巴西数据中心与AI算力基建，头部资本开支外溢至海外，国内边缘算力议价权与人才、客户资源被虹吸，同时抬高PPIO潜在出海市场的进入门槛",
+      "华为2026中国行江苏算力生态会议持续以“国产算力供给+生态伙伴招募”方式圈地，国产算力厂商从卖芯片走向绑生态，PPIO在国产算力适配与伙伴身份上存在被管道化风险",
+      "Anthropic限制Opus预训练研究、OpenAI以GPT-Ada向头部企业定向分配顶级算力，叠加英伟达重启H200生产并接中国订单，高端算力与模型权限进一步向头部集中，中小平台获取成本与合规不确定性上升"
+    ]
   },
   "wind_indicators": {
-    "policy_heat": 2,
-    "competitor_heat": 2,
-    "capital_heat": 2,
-    "overseas_heat": 2,
-    "overall_sentiment": "平稳",
-    "summary": "规则估算，AI合成不可用时的占位数据。"
+    "policy_heat": 4,
+    "competitor_heat": 4,
+    "capital_heat": 3,
+    "overseas_heat": 4,
+    "overall_sentiment": "升温",
+    "summary": "政策端最高层定调叠加上海专项落地明显升温，竞争端字节出海与华为生态巡展同步加压，海外算力权限收紧构成外部逆风，整体偏暖但赛道拥挤度上升。"
   },
-  "competitor_updates": [],
+  "competitor_updates": [
+    "字节跳动：巴西约400亿元人民币数据中心与AI算力基建落地，继东南亚后开辟拉美第二战场，需补充其海外算力布局与资本开支台账",
+    "华为：2026中国行省级算力生态巡展推进至江苏，主题“数智引领 苏智跃升”，聚焦国产算力供给、行业应用场景与生态伙伴招募，需更新其生态伙伴准入与区域覆盖地图",
+    "Anthropic：限制Opus预训练研究权限，引发DeClaude社区抵制，需记录其模型研究访问政策变化",
+    "OpenAI：以GPT-Ada向头部企业定向分配顶级算力，头部客户算力配额机制成型，需跟踪其企业级算力分配名单与定价",
+    "英伟达：接到中国订单并重启H200生产，需更新其对华供给节奏与国产替代窗口判断",
+    "摩尔线程：MTT S5000支撑北京移动千卡级“京芯”智算中心首月满载投运，需补充国产GPU适配验证记录",
+    "百度昆仑芯：联合多家太空算力公司探索抗辐射改造，计划2027年下半年启动联合验证，属远期算力形态前瞻条目"
+  ],
   "item_axes": [
     {
       "id": "1",
-      "title": "习近平总书记关切事｜让未来产业拔节生长 ",
-      "policy_axis": 0.6,
-      "competition_axis": 0.1,
+      "title": "习近平主席以三个“始终有利于”标定人工智",
+      "policy_axis": 0.7,
+      "competition_axis": 0,
       "impact_score": 4,
-      "axis_reason": "规则估算"
+      "axis_reason": "最高层为AI与产业赋能、普惠共享定调，直接强化算力基建的政策合法性，但无直接竞争指向"
     },
     {
       "id": "2",
-      "title": "华为云携手信通院共建标准，推动故障处置智",
-      "policy_axis": 0,
-      "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
+      "title": "吞金的算力，停不下的牌局：字节400亿豪",
+      "policy_axis": -0.1,
+      "competition_axis": 0.4,
+      "impact_score": 3,
+      "axis_reason": "头部厂商巨额出海capex抬升全球算力门槛并虹吸资源，与PPIO国内边缘云重叠有限但挤压估值叙事"
     },
     {
       "id": "3",
-      "title": "中国信通院技术与标准研究所赵文玉：智能体",
-      "policy_axis": 0,
+      "title": "数智引领苏智跃升：华为江苏算力生态会",
+      "policy_axis": 0.2,
+      "competition_axis": 0.7,
+      "impact_score": 3,
+      "axis_reason": "国产算力厂商以省级巡展绑定生态伙伴与行业场景，对PPIO的政企与边缘节点渠道形成直接争夺"
+    },
+    {
+      "id": "4",
+      "title": "上海市印发人工智能驱动创新创业生态实施",
+      "policy_axis": 0.6,
       "competition_axis": 0.1,
-      "impact_score": 2,
-      "axis_reason": "规则估算"
+      "impact_score": 4,
+      "axis_reason": "地方专项明确算力与语料要素供给、创业孵化，直接创造中小AI企业算力需求，合规与市场双利好"
+    },
+    {
+      "id": "5",
+      "title": "海外头部AI企业收紧研究权限与算力分配",
+      "policy_axis": -0.2,
+      "competition_axis": 0.3,
+      "impact_score": 3,
+      "axis_reason": "研究权限与高端算力向头部集中，强化市场分层并带来跨境算力与数据合规不确定性，对PPIO中性偏空"
     }
   ],
   "ppio_index": {
-    "score": 55,
-    "delta": 0,
+    "score": 60,
+    "delta": 5,
     "components": {
-      "policy_tailwind": 0,
-      "competitive_pressure": 0,
-      "capital_sentiment": 0,
-      "regulatory_risk": 0,
-      "overseas_headwind": 0
+      "policy_tailwind": 38,
+      "competitive_pressure": -22,
+      "capital_sentiment": 14,
+      "regulatory_risk": -12,
+      "overseas_headwind": -14
     },
-    "interpretation": "规则估算，仅供参考"
+    "interpretation": "最高层定调与上海算力要素政策带来+5升幅，但巨头出海与华为生态圈地抵消部分红利，指数温和上行但仍受合规与出海逆风压制。"
   },
-  "policy_momentum": [],
-  "expected_but_absent": [],
-  "_generated_by": "template"
+  "policy_momentum": [
+    {
+      "thread": "AI顶层治理定调",
+      "last_signal": "部委层面AI安全与治理文件密集",
+      "this_signal": "最高层三个“始终有利于”定调",
+      "level_delta": "升级",
+      "interpretation": "AI发展获最高层背书，产业赋能优先于约束，对IPO叙事有利"
+    },
+    {
+      "thread": "地方AI创新创业与算力要素供给",
+      "last_signal": "市级AI行动方案零星发布",
+      "this_signal": "上海市政府办公厅印发实施意见",
+      "level_delta": "首现",
+      "interpretation": "地方进入补贴与要素供给落地期，长三角小微企业算力需求可期"
+    }
+  ],
+  "expected_but_absent": [
+    "人工智能法草案公开征求意见稿进展，或国常会层面的AI/算力立法讨论",
+    "境外上市与VIE备案相关的监管口径更新（对港股IPO路径的直接指引）",
+    "国家层面算力网/算力补贴新增专项资金或调度平台政策",
+    "无问芯穹等AI Infra竞品的新融资或企业级智能体平台产品更新"
+  ],
+  "_generated_by": "ai"
 }

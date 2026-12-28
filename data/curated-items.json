@@ -1,187 +1,284 @@
 {
-  "generated_at": "2026-12-27T02:20:04.909Z",
+  "generated_at": "2026-12-28T01:18:12.109Z",
   "week": "2026-W53",
   "classifier": "deepseek-v4-pro",
   "total_raw": 15,
-  "total_curated": 7,
-  "attend_count": 3,
-  "silent_count": 4,
+  "total_curated": 12,
+  "attend_count": 5,
+  "silent_count": 7,
   "items": [
     {
-      "id": "raw-001",
-      "title": "习近平总书记关切事｜让未来产业拔节生长 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZaVplQTR2UnJneVQ0S3B4bnREMjJWQjBITVVDTXNlemhEZ21RMEsyVkI1QVlRX3NOZG15OThWak1hb0EtZ3FnNHZNbE41YVd5S25mNXl6NDNhT1ZsVkllQkNRdEpBTUZ1ak5IaV95RDFNblFoeTJZaA?oc=5",
-      "source": "央视网",
-      "category": "政策",
-      "published": "2026-12-26",
-      "body_snippet": "习近平总书记关切事｜让未来产业拔节生长 央视网",
-      "_query_boost": 35,
+      "id": "raw-002",
+      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+      "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_127202a760f240168617fb274670bb04.html",
+      "source": "工信部-新闻",
+      "published": "2026-12-28",
+      "body_snippet": "",
+      "category": "治理",
       "lane": "attend",
       "signals": [
-        "—"
+        "🏛️",
+        "🌏"
       ],
-      "is_deep_read": false,
+      "is_deep_read": true,
       "compass_triggered": [
         "c1",
-        "c2",
         "c3"
       ],
-      "summary_cn": "习近平总书记关切事｜让未来产业拔节生长 - 央视网 习近平总书记关切事｜让未来产业拔节生长 央视网",
+      "summary_cn": "习近平主席以三个“始终有利于”标定人工智能发展前进方向，将中国AI发展的战略主张凝练为三层框架：有利于技术进步与产业赋能、有利于弥合智能鸿沟与普惠共享、有利于全球治理协同与安全可控。这是中国在全球AI治理议程中最高规格的战略意志表达，延续了2025世界人工智能大会以来中国在AI全球治理、开源开放与算力普惠上的既有立场（该届大会有800余家企业参展、逾70个国家和国际组织代表参与）。\n对PPIO而言，这一战略定调是明确的“梯子”型信号：把算力普惠、模型与算力开放共享写入国家级叙事，与PPIO的边缘云分布式算力、Modelhub海外算力调用高度同向。香港IPO窗口期，这一表述有利于把PPIO定位为“跨区域算力普惠基础设施”而非单纯的算力租赁商，强化海外节点合规叙事的政策背书。需注意“安全可控”与“治理协同”同时被强调，出海业务的数据主权与合规举证将成为估值加分项。",
       "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
+        "positive": "中国AI战略定调向“普惠共享+开源开放+跨区域协同”倾斜，为边缘云/分布式算力平台的海外节点布局与模型调用服务提供国家级叙事背书，港股IPO时可作为政策同向性证明。",
+        "risk": "“安全可控”与全球治理协同的双重要求，意味着跨境算力调用、模型出口将面临更高的合规举证门槛，若后续配套细则要求本地化许可，海外业务节奏可能被动放缓。",
+        "beneficiaries": "边缘云与分布式算力平台（PPIO）、国产AI芯片厂商（海光信息、寒武纪、摩尔线程）、开源模型与推理服务商（智谱、阶跃星辰）、面向新兴市场的AI应用出海企业",
+        "pressure_parties": "未做合规备案的跨境算力转售商、依赖境外单一模型接口的套壳应用团队、在数据主权地区无本地节点的中小云厂商"
+      }
     },
     {
       "id": "raw-003",
-      "title": "硅谷投资人Elad Gil提出AI正在让资本与劳动合并，并分析工资、算力与城市竞争影响 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Wc3ZMUW9XN21JVWh3Qks4ZkpqQmFUM2dINk1WWHdLWWFMeDFPME43Q2hMQXFlcENNV0VjbmNMS1NnUG5RNGdrV1VzVC1xVDNMdk90Uw?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-25",
-      "body_snippet": "硅谷投资人Elad Gil提出AI正在让资本与劳动合并，并分析工资、算力与城市竞争影响 虎嗅网",
-      "_query_boost": 0,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "硅谷投资人Elad Gil提出AI正在让资本与劳动合并，并分析工资、算力与城市竞争影响 - 虎嗅网 硅谷投资人Elad Gil提出AI正在让资本与劳动合并，并分",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-006",
-      "title": "华为云携手信通院共建标准，推动故障处置智能体规范发展 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KWTg5RWZ1MVMyUThnQkxDMEd3NFdqS1BwaU1tZ2RlZ054UmtXSmd3ckNBZkhFZjFwb2JMa29TaDQtekp4SlVtcUNrUHU?oc=5",
-      "source": "凤凰网",
-      "category": "监管",
-      "published": "2026-12-25",
-      "body_snippet": "华为云携手信通院共建标准，推动故障处置智能体规范发展 凤凰网",
-      "_query_boost": 15,
+      "title": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xbGlnejhnaDRwMkN6d2o4VVktMzk1U2lmcF90emdfckNadko5Uk1oc19HVTdjYzlvOTRFWlVlS3pQc29zYVhJVFlJbw?oc=5",
+      "source": "36Kr",
+      "category": "竞品",
+      "published": "2026-12-24",
+      "body_snippet": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 36Kr",
+      "_query_boost": 20,
       "lane": "attend",
       "signals": [
-        "—"
+        "⚔️",
+        "💰",
+        "🌏"
       ],
-      "is_deep_read": false,
+      "is_deep_read": true,
       "compass_triggered": [
-        "c1",
         "c2",
         "c3"
       ],
-      "summary_cn": "华为云携手信通院共建标准，推动故障处置智能体规范发展 - 凤凰网 华为云携手信通院共建标准，推动故障处置智能体规范发展 凤凰网",
+      "summary_cn": "字节跳动在巴西投入约400亿元人民币（量级约合50亿美元以上）建设数据中心与AI算力基础设施，被36Kr形容为“吞金的算力，停不下的牌局”。这是继东南亚之后，中国头部AI基建方在拉美的主力落地，核心逻辑是利用巴西水电资源、可再生能源与相对便宜的电力成本，支撑大模型训练与推理的全球化供给，同时为TikTok等既有业务构建本地化算力底座。\n对PPIO的直接影响在于竞品与客户边界同时被改写：字节以重资产自建方式抢占拉美节点，意味着边缘算力在巴西的“算力出海”入口被大厂抢占，PPIO若以分布式轻节点切入，需在本地合规、电力与带宽合作上寻找差异化缝隙，而非正面拼资本开支。另一面，大厂训练需求外溢与本地推理需求暴涨，会为第三方边缘节点与推理分发网络创造增量订单。港股IPO叙事上，PPIO可把“大厂重资产建中心、我们轻资产铺边缘”的效率差讲成资本故事。",
       "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
+        "positive": "中国云与AI基建大规模出海拉美，验证了跨区域算力供给的长期需求；大厂训练/推理外溢与本地推理爆发，为第三方边缘节点、推理分发和算力调度平台带来配套订单，也为PPIO讲述“轻资产边缘 vs 重资产IDC”的效率差异提供对照素材。",
+        "risk": "字节以400亿元级资本开支自建基础设施，将拉美算力价格与客户入口快速锁定，PPIO等第三方在巴西、墨西哥的节点议价权与获客成本承压；若其算力池对外开放价格战，边缘算力的性价比叙事会被稀释。",
+        "beneficiaries": "跨境云与数据中心运营商（万国数据海外业务、世纪互联）、服务器与光模块供应链（浪潮信息、中际旭创）、拉美本地电力与再生能源合作方、跟随大厂出海的AI应用服务商",
+        "pressure_parties": "拉美本地中小IDC与云服务商、依赖租用第三方节点做算力转售的轻资产集成商、在巴西无本地化落地能力的中国中型云厂商"
+      }
     },
     {
-      "id": "raw-008",
-      "title": "盘点2026年AI WAN中国行：五站接力，让算力高效安全流动起来 - C114通信网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44VUo2V0VwRWVQajVCOVJQeXN5NTJTYnNsVjNGdy1tRnpseUhDc0ZxeW9FOVNwQXN4RlBGdVY0UW5FTHdvMUJPRng0QlJXdE9YTnN0WUpXV0U?oc=5",
-      "source": "C114通信网",
-      "category": "监管",
-      "published": "2026-12-21",
-      "body_snippet": "盘点2026年AI WAN中国行：五站接力，让算力高效安全流动起来 C114通信网",
-      "_query_boost": 20,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "盘点2026年AI WAN中国行：五站接力，让算力高效安全流动起来 - C114通信网 盘点2026年AI WAN中国行：五站接力，让算力高效安全流动起来 C1",
-      "ppio_signal": null,
-      "_classified_by": "rule"
-    },
-    {
-      "id": "raw-009",
-      "title": "2026金融行业迎来“安全算力新标尺”：出身论退场，实证论登台 - QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WWnZXXzJvc3lOUU1zaGRlYXNuSEc0U2JHbFN5dkRLajRaOG5QY2JadUd0Skk4YlUxdmRwNXVkNnFTQ2lkWEZRMXJKOTF0bTVZUEJReW5B?oc=5",
-      "source": "QQ News",
+      "id": "raw-004",
+      "title": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
+      "url": "https://www.ithome.com/1/048/285.htm",
+      "source": "IT之家",
+      "published": "2026-12-28",
+      "body_snippet": "",
       "category": "技术",
-      "published": "2026-12-21",
-      "body_snippet": "2026金融行业迎来“安全算力新标尺”：出身论退场，实证论登台 QQ News",
-      "_query_boost": 20,
       "lane": "silent",
       "signals": [
         "🔬"
       ],
       "is_deep_read": false,
       "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
+        "c2"
       ],
-      "summary_cn": "2026金融行业迎来“安全算力新标尺”：出身论退场，实证论登台 - QQ News 2026金融行业迎来“安全算力新标尺”：出身论退场，实证论登台 QQ New",
-      "ppio_signal": null,
-      "_classified_by": "rule"
+      "summary_cn": "北京移动千卡级“京芯”智算中心首月即实现满载投运，算力底座采用摩尔线程MTT S5000。这是国产GPU在运营商级千卡集群从可用到满载的规模化验证，释放国产芯片商用例成熟信号；对PPIO而言，国产推理算力供给增加会压低边缘侧单位成本。",
+      "ppio_signal": null
     },
     {
-      "id": "raw-011",
-      "title": "中国智能算力规模达259.2万P，地方算力投资加速向超大规模集群与能源富集区集中 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Vb0syT1pCQi02Qy1udTF4NzNMdnhvc2UyOWY5ZFE4UW9XaXFIV3BpTk1MVnVIRThQSnh4QVV5NUV4V2Y1NUp1OHdnZkpYUFdFbzFZbQ?oc=5",
-      "source": "虎嗅网",
+      "id": "raw-005",
+      "title": "算力基建大变局，AI竞赛迎来新拐点？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xeHA0cnJoUVByY2U5VFctY1NnZWZXTWVEZkJKUDlCeWVUbkdWc0ZyaU5qX0VZQ3kwNy1NaGlpaEU5REVycWwxeHZOUHN3WVQt?oc=5",
+      "source": "36Kr",
+      "category": "海外",
+      "published": "2026-12-27",
+      "body_snippet": "算力基建大变局，AI竞赛迎来新拐点？ 36Kr",
+      "_query_boost": 25,
+      "lane": "silent",
+      "signals": [
+        "🌏",
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c3"
+      ],
+      "summary_cn": "36Kr分析文章讨论算力基建格局变化与AI竞赛拐点，指向全球算力投资周期与供给结构再平衡。属行业综述，未涉及具体政策条文或竞品动作；对PPIO的参考在于海外算力扩张节奏与边缘侧需求分布判断。",
+      "ppio_signal": null
+    },
+    {
+      "id": "raw-001",
+      "title": "一张“网”如何让算力随需可达 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbWt2eThmcFhnWmpJX1JxQWJDa1NxSlcwMnZIRGZITUFyY1lES0RRTlFHS0dkN0RzS19DLVhUdU5qZmZ1d1NZQ1o1a09PTzBURVZXUUMtV0ltZlkwY0F4WW1PMUVITGVsM0lJUkd4UDBnTmE3UEwzV1g0VE0?oc=5",
+      "source": "中国日报网",
       "category": "技术",
-      "published": "2026-12-21",
-      "body_snippet": "中国智能算力规模达259.2万P，地方算力投资加速向超大规模集群与能源富集区集中 虎嗅网",
-      "_query_boost": 0,
+      "published": "2026-12-24",
+      "body_snippet": "一张“网”如何让算力随需可达 中国日报网",
+      "_query_boost": 25,
       "lane": "silent",
       "signals": [
         "🔬"
       ],
       "is_deep_read": false,
       "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
+        "c1"
       ],
-      "summary_cn": "中国智能算力规模达259.2万P，地方算力投资加速向超大规模集群与能源富集区集中 - 虎嗅网 中国智能算力规模达259.2万P，地方算力投资加速向超大规模集群与",
-      "ppio_signal": null,
-      "_classified_by": "rule"
+      "summary_cn": "中国日报网报道“算力一张网”调度模式，强调算力像水电一样随需可达，指向全国一体化算力网与跨域调度方向，但非部委政策文件，亦无具体量化披露，暂作行业风向感知。",
+      "ppio_signal": null
     },
     {
-      "id": "raw-014",
-      "title": "中国信通院技术与标准研究所赵文玉：智能体有望成为支撑智能经济高质量发展的新形态 - 人工智能",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXaVFGa0dDME1DV0cwZ2tIa0J3b1ZRaUN0VXVPbWZCam81WTVxN3M0cjN5NHlJNmdoM3ptUW55ajVxVVJfcGF3WDJkMUhGaXJ0ZFE?oc=5",
-      "source": "人工智能",
-      "category": "监管",
+      "id": "raw-002",
+      "title": "数智引领 苏智跃升 华为中国行2026·江苏算力产业及应用生态会议 - Huawei Enterprise",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yUWl4ZllkUUh0UDljNHppbUoxYVA1UUoyUHJvbzhjWXBqYmhwTU9Oa09ObXpTemM2LXVHSXFXZ2Y2V21mR0l6OWN1Y1dabG5VODVUQXhvQ2FLQXlsbHFQUXU3Vi0wVkJvVTBkZnM2OEp6MW8?oc=5",
+      "source": "Huawei Enterprise",
+      "category": "竞品",
       "published": "2026-12-22",
-      "body_snippet": "中国信通院技术与标准研究所赵文玉：智能体有望成为支撑智能经济高质量发展的新形态 人工智能",
-      "_query_boost": 15,
+      "body_snippet": "数智引领 苏智跃升 华为中国行2026·江苏算力产业及应用生态会议 Huawei Enterprise",
+      "_query_boost": 20,
       "lane": "attend",
       "signals": [
-        "—"
+        "⚔️"
       ],
       "is_deep_read": false,
+      "compass_triggered": [
+        "c2"
+      ],
+      "summary_cn": "华为中国行2026·江苏算力产业及应用生态会议在江苏落地，为华为2026年度省级算力生态巡展的第若干站之一，主题为“数智引领 苏智跃升”，聚焦国产算力供给、行业应用场景与生态伙伴招募。公开信息仅披露会议标题，具体签约项目、算力规模与伙伴名单未公开，属日程与活动类快讯，非深度政策或产品发布材料。\n\n对PPIO而言，这是直接竞品在华东算力需求密集省份的生态卡位：华为以省级巡展方式绑定地方国资、行业客户与集成商，压缩第三方算力平台的增量入口，尤其在政府与制造业客户上形成“芯片+云+生态”一体捆绑。PPIO需以边缘侧低时延、异构复用与按需计费差异化突围，并警惕其在江苏等地的智算中心节点对边缘推理客户的截流；同时该省算力需求扩容亦为边缘算力伙伴关系留有合作缝隙。",
+      "ppio_signal": {
+        "positive": "国产算力生态成熟度提升，带动边缘侧推理需求外溢，边缘节点运营商与异构调度平台可承接华为体系外的长尾、低时延场景",
+        "risk": "华为以省级巡展+国资绑定方式垄断地方算力入口，第三方算力平台在政企市场被边缘化；生态伙伴排他性条款可能限制PPIO接入国产芯片供应渠道",
+        "beneficiaries": "国产AI芯片厂商(昇腾/海光/寒武纪)、地方国资智算中心运营方、华为生态集成商与服务商",
+        "pressure_parties": "独立第三方算力平台(如无问芯穹/硅基流动类算力调度商)、传统区域性IDC与中小云厂商、依赖单一芯片供应链的算力集成商"
+      }
+    },
+    {
+      "id": "raw-003",
+      "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
+      "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+      "source": "上海市政府-政策文件",
+      "published": "2026-12-23",
+      "body_snippet": "",
+      "category": "政策",
+      "lane": "attend",
+      "signals": [
+        "🏛️"
+      ],
+      "is_deep_read": true,
+      "compass_triggered": [
+        "c1",
+        "c3"
+      ],
+      "summary_cn": "上海市政府办公厅于2026年12月印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》，属市级政府层面发布的AI专项政策文件，围绕创新主体培育、算力与语料等要素供给、模型应用落地、创业孵化载体与要素市场配置等提出系统举措。该文件与上海此前推出的模速空间、浦东AI创新应用先导区及AI服务贸易出海政策构成连续政策序列，公开渠道仅见标题与印发主体，具体条款待原文核验。\n\n对PPIO构成明确的政策顺风：上海持续以“要素供给+生态载体”方式加码AI，意味着算力券、算力调度、中小企业模型服务等财政与场景资源将进一步放开，边缘云按需算力可直接承接本地创业企业的低成本推理需求，也能借上海AI出海政策通道延伸至Modelhub海外算力叙事。风险在于政策资源可能优先导向市属国资平台与本地大厂生态，PPIO需尽快争取进入算力供给目录与创新载体合作名单，同时关注配套合规要求（数据出境、模型备案）对跨境算力业务的约束。",
+      "ppio_signal": {
+        "positive": "上海AI创新创业生态政策带来算力券、孵化载体与中小企业模型服务需求，边缘云按需GPU与异构调度可低成本切入；叠加上海AI出海与算力境外调用政策，利好PPIO Modelhub海外算力叙事及港股IPO故事线",
+        "risk": "资源分配可能向市属国资算力平台与本地头部厂商倾斜；配套的数据出境、模型备案合规门槛提高，跨境算力业务需增配合规成本",
+        "beneficiaries": "边缘算力与算力调度平台(PPIO类)、AI应用创业企业、模型服务商、上海本地AI孵化载体与算力券承接方",
+        "pressure_parties": "传统IDC与高价整机租赁商、无合规跨境通道的中小算力中间商、未纳入目录的独立GPU经销商"
+      }
+    },
+    {
+      "id": "raw-005",
+      "title": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRmp6RW83MXEwYkhON09oTE1Ya1JZdWNVV1VhOWJGbzdDOUs2c043cUdWU3lrcjlvZ3p4MzVIcEdBTndlM1hXcnQxZUU?oc=5",
+      "source": "www.itsdw.cn",
+      "category": "技术",
+      "published": "2026-12-23",
+      "body_snippet": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 www.itsdw.cn",
+      "_query_boost": 15,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c2"
+      ],
+      "summary_cn": "HAIC 2026以“开放协同汇聚产业力量”为主题，勾勒国产算力软硬件协同与多厂商互联生态图景，属国产算力生态大会综述，无具体产品发布或量化数据披露。",
+      "ppio_signal": null
+    },
+    {
+      "id": "raw-001",
+      "title": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFRUSFQzakZraU5sOVBDZzJtNlhwUVdvN3hPWlFLeDFIc3Z1RkpKWE1xRmpwVWlJNEVZbWdiRG5ZaFdfVncyT3BfdHhLcUdaQ1h4T1lNNFJGS1lJZlJsRGRLX1lxX3VQZV9IYjRHTk9CUS1LbEVnLVdpTWFtNUhTSjZwZms5aXdFZm85cg?oc=5",
+      "source": "21财经",
+      "category": "技术",
+      "published": "2026-12-22",
+      "body_snippet": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 21财经",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": true,
+      "compass_triggered": [
+        "c1"
+      ],
+      "summary_cn": "中国信通院研判2027年算力网与新一代通信网建设方向，值得关注算网协同及分布式算力调度机会，尚非部委正式政策。",
+      "ppio_signal": null
+    },
+    {
+      "id": "raw-002",
+      "title": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCUi1DeU5lWElXYVFKVjgzaGhUV3ItbDYzYW9UUXhYeng3X1FxSm0zbGNKZTdQYkFEdU54SmJwU2REY1Jzb2FncnZ0OHRwOGhXNllqSA?oc=5",
+      "source": "虎嗅网",
+      "category": "海外",
+      "published": "2026-12-24",
+      "body_snippet": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力 虎嗅网",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "📜",
+        "🌏",
+        "🔬"
+      ],
+      "is_deep_read": true,
       "compass_triggered": [
         "c1",
         "c2",
         "c3"
       ],
-      "summary_cn": "智能体有望成为支撑智能经济高质量发展的新形态 - 人工智能 中国信通院技术与标准研究所赵文玉：智能体有望成为支撑智能经济高质量发展的新形态 人工智能",
+      "summary_cn": "据虎嗅网报道，海外两家头部AI企业调整模型研究权限与高端算力分配策略。Anthropic限制Opus预训练研究，引发DeClaude抵制；OpenAI则通过GPT-Ada向头部企业分配顶级算力。两项动向反映先进模型与算力资源的获取门槛可能进一步提高，具体限制范围及适用地区仍待核实。\n\n对PPIO而言，海外闭源模型访问限制可能推动开发者转向开源模型及多供应商推理平台，为Modelhub海外业务和分布式推理服务创造替代需求。但头部企业优先获取高端算力也可能加剧资源集中，抬高独立平台采购成本。港股IPO筹备应重点说明模型供应多元化、跨境服务合规及算力资源保障能力，避免将企业自主限制直接等同于政府出口管制。",
       "ppio_signal": {
-        "positive": "（待 AI 填写）",
-        "risk": "（待 AI 填写）",
-        "beneficiaries": "（待 AI 填写）",
-        "pressure_parties": "（待 AI 填写）"
-      },
-      "_classified_by": "rule"
+        "positive": "海外闭源模型使用门槛提高，有利于开源模型托管、多模型聚合及独立推理服务平台拓展客户。",
+        "risk": "高端算力向头部企业集中，可能增加PPIO资源采购成本及海外模型供应的不确定性。",
+        "beneficiaries": "开源模型厂商（DeepSeek、智谱）、多模型推理平台（硅基流动、PPIO）及独立GPU云服务商",
+        "pressure_parties": "依赖单一海外闭源模型的AI应用企业、缺乏高端GPU长期供应协议的中小算力平台"
+      }
+    },
+    {
+      "id": "raw-003",
+      "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+      "url": "https://www.ithome.com/1/048/254.htm",
+      "source": "IT之家",
+      "published": "2026-12-27",
+      "body_snippet": "",
+      "category": "技术",
+      "lane": "silent",
+      "signals": [
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c2"
+      ],
+      "summary_cn": "百度昆仑芯联合多家太空算力企业探索芯片抗辐射改造，预计2027年下半年启动联合验证，值得跟踪星载边缘计算进展。",
+      "ppio_signal": null
+    },
+    {
+      "id": "raw-005",
+      "title": "英伟达：接到中国订单…重启H200生产 - 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRfbWtRSzhWSG9BbXFMSHU5b0x6MDhGNDVrdG1IS1hSU3I2YkFvQmt1RG00VDNYTkstblFvVENyTWdGMG1Da3ZBYjBGSXJSUm0ydUwtalZCeWZlQ0RscVhvc2RybjVnTm1wLTA3UWE1VFhfMk5zSWQzMEVKeDJyT2NQRHlROGZVbkhUUHlpdWd4bmlPeTZMZ0xDTjFmblRn?oc=5",
+      "source": "朝鮮日報中文版",
+      "category": "海外",
+      "published": "2026-12-27",
+      "body_snippet": "英伟达：接到中国订单…重启H200生产 朝鮮日報中文版",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "🌏",
+        "🔬"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c3"
+      ],
+      "summary_cn": "据报道，英伟达接到中国订单并重启H200生产，或改善国内高端GPU供应预期，但出口许可及实际交付情况仍待核实。",
+      "ppio_signal": null
     }
   ]
 }

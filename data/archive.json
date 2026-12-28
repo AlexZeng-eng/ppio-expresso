@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-27T02:20:05.287Z",
+  "updated_at": "2026-12-28T01:18:32.102Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "mainline": "最高层以三个“始终有利于”为AI定调、上海加码算力要素供给，政策端升温；但字节400亿出海与华为省级生态巡展抬高基建竞争门槛，PPIO须守住边缘云差异化。",
+      "signal_summary": {
+        "🏛️": 2,
+        "📜": 1,
+        "⚔️": 2,
+        "💰": 1,
+        "🌏": 4,
+        "🔬": 2
+      },
+      "wind_indicators": {
+        "policy_heat": 4,
+        "competitor_heat": 4,
+        "capital_heat": 3,
+        "overseas_heat": 4,
+        "overall_sentiment": "升温",
+        "summary": "政策端最高层定调叠加上海专项落地明显升温，竞争端字节出海与华为生态巡展同步加压，海外算力权限收紧构成外部逆风，整体偏暖但赛道拥挤度上升。"
+      },
+      "ppio_index": {
+        "score": 60,
+        "delta": 5,
+        "components": {
+          "policy_tailwind": 38,
+          "competitive_pressure": -22,
+          "capital_sentiment": 14,
+          "regulatory_risk": -12,
+          "overseas_headwind": -14
+        },
+        "interpretation": "最高层定调与上海算力要素政策带来+5升幅，但巨头出海与华为生态圈地抵消部分红利，指数温和上行但仍受合规与出海逆风压制。"
+      },
+      "item_count": {
+        "total": 12,
+        "attend": 5,
+        "silent": 7
+      },
+      "competitor_updates": [
+        "字节跳动：巴西约400亿元人民币数据中心与AI算力基建落地，继东南亚后开辟拉美第二战场，需补充其海外算力布局与资本开支台账",
+        "华为：2026中国行省级算力生态巡展推进至江苏，主题“数智引领 苏智跃升”，聚焦国产算力供给、行业应用场景与生态伙伴招募，需更新其生态伙伴准入与区域覆盖地图",
+        "Anthropic：限制Opus预训练研究权限，引发DeClaude社区抵制，需记录其模型研究访问政策变化",
+        "OpenAI：以GPT-Ada向头部企业定向分配顶级算力，头部客户算力配额机制成型，需跟踪其企业级算力分配名单与定价",
+        "英伟达：接到中国订单并重启H200生产，需更新其对华供给节奏与国产替代窗口判断",
+        "摩尔线程：MTT S5000支撑北京移动千卡级“京芯”智算中心首月满载投运，需补充国产GPU适配验证记录",
+        "百度昆仑芯：联合多家太空算力公司探索抗辐射改造，计划2027年下半年启动联合验证，属远期算力形态前瞻条目"
+      ]
+    },
     {
       "date": "2026-12-27",
       "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
@@ -3401,44 +3447,6 @@
       "item_count": {
         "total": 10,
         "attend": 3,
-        "silent": 7
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-23",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 0,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 0,
-        "🌏": 0,
-        "🔬": 8
-      },
-      "wind_indicators": {
-        "policy_heat": 2,
-        "competitor_heat": 2,
-        "capital_heat": 2,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 0,
-          "competitive_pressure": 0,
-          "capital_sentiment": 0,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 9,
-        "attend": 2,
         "silent": 7
       },
       "competitor_updates": []

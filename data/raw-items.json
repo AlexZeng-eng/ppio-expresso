@@ -1,123 +1,82 @@
 {
-  "generated_at": "2026-12-27T02:20:04.446Z",
+  "generated_at": "2026-12-28T01:16:51.310Z",
   "week": "2026-W53",
   "date_range": {
-    "from": "2026-12-20",
-    "to": "2026-12-27"
+    "from": "2026-12-21",
+    "to": "2026-12-28"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
-      "title": "习近平总书记关切事｜让未来产业拔节生长 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZaVplQTR2UnJneVQ0S3B4bnREMjJWQjBITVVDTXNlemhEZ21RMEsyVkI1QVlRX3NOZG15OThWak1hb0EtZ3FnNHZNbE41YVd5S25mNXl6NDNhT1ZsVkllQkNRdEpBTUZ1ak5IaV95RDFNblFoeTJZaA?oc=5",
-      "source": "央视网",
-      "category": "政策",
-      "published": "2026-12-26",
-      "body_snippet": "习近平总书记关切事｜让未来产业拔节生长 央视网",
-      "_query_boost": 35
+      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
+      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
+      "source": "工信部-新闻",
+      "published": "2026-12-28",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-002",
-      "title": "“六张网”建设：向新而行，为发展蓄势-中新网 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZFlPbnFKREtWUldNMTViVGwwZ2RVT1pjMWpfMXJfdkdwSm92d3ZwLWtmOWQ4OXZteE5kdEhCQlpJdGJRdG9RQzYxZHZFaU4wZTRMdmFfQm41QXZ6cDhja21WZzBZQzRo?oc=5",
-      "source": "中国新闻网",
-      "category": "政策",
-      "published": "2026-12-21",
-      "body_snippet": "“六张网”建设：向新而行，为发展蓄势-中新网 中国新闻网",
-      "_query_boost": 0
+      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+      "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_127202a760f240168617fb274670bb04.html",
+      "source": "工信部-新闻",
+      "published": "2026-12-28",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-003",
-      "title": "硅谷投资人Elad Gil提出AI正在让资本与劳动合并，并分析工资、算力与城市竞争影响 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Wc3ZMUW9XN21JVWh3Qks4ZkpqQmFUM2dINk1WWHdLWWFMeDFPME43Q2hMQXFlcENNV0VjbmNMS1NnUG5RNGdrV1VzVC1xVDNMdk90Uw?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-25",
-      "body_snippet": "硅谷投资人Elad Gil提出AI正在让资本与劳动合并，并分析工资、算力与城市竞争影响 虎嗅网",
-      "_query_boost": 0
+      "title": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xbGlnejhnaDRwMkN6d2o4VVktMzk1U2lmcF90emdfckNadko5Uk1oc19HVTdjYzlvOTRFWlVlS3pQc29zYVhJVFlJbw?oc=5",
+      "source": "36Kr",
+      "category": "竞品",
+      "published": "2026-12-24",
+      "body_snippet": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 36Kr",
+      "_query_boost": 20
     },
     {
       "id": "raw-004",
-      "title": "一鼓作气实现“十五五”良好开局 朱忠明主持市政府常务会议",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261226/8cb5692ea2c84eb29f7d187193949a82.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-26",
+      "title": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
+      "url": "https://www.ithome.com/1/048/285.htm",
+      "source": "IT之家",
+      "published": "2026-12-28",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-005",
-      "title": "全球文化IP产业发展大会在上海开幕",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261226/283d11303b784379b78d1c997d1bc511.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-26",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "算力基建大变局，AI竞赛迎来新拐点？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xeHA0cnJoUVByY2U5VFctY1NnZWZXTWVEZkJKUDlCeWVUbkdWc0ZyaU5qX0VZQ3kwNy1NaGlpaEU5REVycWwxeHZOUHN3WVQt?oc=5",
+      "source": "36Kr",
+      "category": "海外",
+      "published": "2026-12-27",
+      "body_snippet": "算力基建大变局，AI竞赛迎来新拐点？ 36Kr",
+      "_query_boost": 25
     },
     {
       "id": "raw-006",
-      "title": "华为云携手信通院共建标准，推动故障处置智能体规范发展 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KWTg5RWZ1MVMyUThnQkxDMEd3NFdqS1BwaU1tZ2RlZ054UmtXSmd3ckNBZkhFZjFwb2JMa29TaDQtekp4SlVtcUNrUHU?oc=5",
-      "source": "凤凰网",
-      "category": "监管",
-      "published": "2026-12-25",
-      "body_snippet": "华为云携手信通院共建标准，推动故障处置智能体规范发展 凤凰网",
-      "_query_boost": 15
+      "title": "一张“网”如何让算力随需可达 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbWt2eThmcFhnWmpJX1JxQWJDa1NxSlcwMnZIRGZITUFyY1lES0RRTlFHS0dkN0RzS19DLVhUdU5qZmZ1d1NZQ1o1a09PTzBURVZXUUMtV0ltZlkwY0F4WW1PMUVITGVsM0lJUkd4UDBnTmE3UEwzV1g0VE0?oc=5",
+      "source": "中国日报网",
+      "category": "政策",
+      "published": "2026-12-24",
+      "body_snippet": "一张“网”如何让算力随需可达 中国日报网",
+      "_query_boost": 25
     },
     {
       "id": "raw-007",
-      "title": "酝酿三年，中国《人工智能法》走向审议 - 安全内参",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkbXR5VnJEVVlucHRhTjJUOGhuT2JsaDNtQ2Y2QkFEVUtTS3hJRnVEWVJNYzFHd203SzJBRHhjN1ByZkJ4akxjblJSa3Bidw?oc=5",
-      "source": "安全内参",
+      "title": "数智引领 苏智跃升 华为中国行2026·江苏算力产业及应用生态会议 - Huawei Enterprise",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yUWl4ZllkUUh0UDljNHppbUoxYVA1UUoyUHJvbzhjWXBqYmhwTU9Oa09ObXpTemM2LXVHSXFXZ2Y2V21mR0l6OWN1Y1dabG5VODVUQXhvQ2FLQXlsbHFQUXU3Vi0wVkJvVTBkZnM2OEp6MW8?oc=5",
+      "source": "Huawei Enterprise",
       "category": "监管",
       "published": "2026-12-22",
-      "body_snippet": "酝酿三年，中国《人工智能法》走向审议 安全内参",
+      "body_snippet": "数智引领 苏智跃升 华为中国行2026·江苏算力产业及应用生态会议 Huawei Enterprise",
       "_query_boost": 20
     },
     {
       "id": "raw-008",
-      "title": "盘点2026年AI WAN中国行：五站接力，让算力高效安全流动起来 - C114通信网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44VUo2V0VwRWVQajVCOVJQeXN5NTJTYnNsVjNGdy1tRnpseUhDc0ZxeW9FOVNwQXN4RlBGdVY0UW5FTHdvMUJPRng0QlJXdE9YTnN0WUpXV0U?oc=5",
-      "source": "C114通信网",
-      "category": "监管",
-      "published": "2026-12-21",
-      "body_snippet": "盘点2026年AI WAN中国行：五站接力，让算力高效安全流动起来 C114通信网",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-009",
-      "title": "2026金融行业迎来“安全算力新标尺”：出身论退场，实证论登台 - QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WWnZXXzJvc3lOUU1zaGRlYXNuSEc0U2JHbFN5dkRLajRaOG5QY2JadUd0Skk4YlUxdmRwNXVkNnFTQ2lkWEZRMXJKOTF0bTVZUEJReW5B?oc=5",
-      "source": "QQ News",
-      "category": "技术",
-      "published": "2026-12-21",
-      "body_snippet": "2026金融行业迎来“安全算力新标尺”：出身论退场，实证论登台 QQ News",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-010",
-      "title": "人工智能全球治理高级别会议 - 知识产权律师网",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VOWpFLWlnMmdSOEVXUllXaDdZOVh6cms1aHVadU82VV9Hc21QRDdEWVBKa2NCTmFwTzRzU2w3T0ZIWWw0TThDOEhB?oc=5",
-      "source": "知识产权律师网",
-      "category": "政策",
-      "published": "2026-12-22",
-      "body_snippet": "人工智能全球治理高级别会议 知识产权律师网",
-      "_query_boost": 50
-    },
-    {
-      "id": "raw-011",
-      "title": "中国智能算力规模达259.2万P，地方算力投资加速向超大规模集群与能源富集区集中 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Vb0syT1pCQi02Qy1udTF4NzNMdnhvc2UyOWY5ZFE4UW9XaXFIV3BpTk1MVnVIRThQSnh4QVV5NUV4V2Y1NUp1OHdnZkpYUFdFbzFZbQ?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-21",
-      "body_snippet": "中国智能算力规模达259.2万P，地方算力投资加速向超大规模集群与能源富集区集中 虎嗅网",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-012",
       "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
       "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
       "source": "上海市政府-政策文件",
@@ -126,7 +85,7 @@
       "category": "技术"
     },
     {
-      "id": "raw-013",
+      "id": "raw-009",
       "title": "关于上海市2026年第十批入库科技型中小企业的公告",
       "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261223/e3b423aaef5d457da0729b02d96bb8d4.html",
       "source": "上海市科委",
@@ -135,23 +94,62 @@
       "category": "技术"
     },
     {
-      "id": "raw-014",
-      "title": "中国信通院技术与标准研究所赵文玉：智能体有望成为支撑智能经济高质量发展的新形态 - 人工智能",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXaVFGa0dDME1DV0cwZ2tIa0J3b1ZRaUN0VXVPbWZCam81WTVxN3M0cjN5NHlJNmdoM3ptUW55ajVxVVJfcGF3WDJkMUhGaXJ0ZFE?oc=5",
-      "source": "人工智能",
-      "category": "监管",
-      "published": "2026-12-22",
-      "body_snippet": "中国信通院技术与标准研究所赵文玉：智能体有望成为支撑智能经济高质量发展的新形态 人工智能",
+      "id": "raw-010",
+      "title": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRmp6RW83MXEwYkhON09oTE1Ya1JZdWNVV1VhOWJGbzdDOUs2c043cUdWU3lrcjlvZ3p4MzVIcEdBTndlM1hXcnQxZUU?oc=5",
+      "source": "www.itsdw.cn",
+      "category": "技术",
+      "published": "2026-12-23",
+      "body_snippet": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 www.itsdw.cn",
       "_query_boost": 15
     },
     {
-      "id": "raw-015",
-      "title": "China criticises bill passed by US Congress on AI chip export controls - TVB",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWU1xVDdUbnN1bmlMclVqXzdNd1RHRS1LRnc4Z1V4MThFTl9ZbnFyWlFobjRhTEotMU9TZE5jV25LaktueURBbXJoZjc1bVFrQVRSa2FHTWJFQWFlaHQ0V3c2bnZCbnhBZWRpcTNYbEczRk1VVm5zSmdHWnYzM0R1TDh5TjJTeV9HSDFCZE1fLXFrbkIzNHc?oc=5",
-      "source": "TVB",
-      "category": "海外",
+      "id": "raw-011",
+      "title": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFRUSFQzakZraU5sOVBDZzJtNlhwUVdvN3hPWlFLeDFIc3Z1RkpKWE1xRmpwVWlJNEVZbWdiRG5ZaFdfVncyT3BfdHhLcUdaQ1h4T1lNNFJGS1lJZlJsRGRLX1lxX3VQZV9IYjRHTk9CUS1LbEVnLVdpTWFtNUhTSjZwZms5aXdFZm85cg?oc=5",
+      "source": "21财经",
+      "category": "政策",
       "published": "2026-12-22",
-      "body_snippet": "China criticises bill passed by US Congress on AI chip export controls TVB",
+      "body_snippet": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 21财经",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-012",
+      "title": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCUi1DeU5lWElXYVFKVjgzaGhUV3ItbDYzYW9UUXhYeng3X1FxSm0zbGNKZTdQYkFEdU54SmJwU2REY1Jzb2FncnZ0OHRwOGhXNllqSA?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-24",
+      "body_snippet": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力 虎嗅网",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-013",
+      "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+      "url": "https://www.ithome.com/1/048/254.htm",
+      "source": "IT之家",
+      "published": "2026-12-27",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-014",
+      "title": "织密“六张网”重在协同 - 中金在线",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE1RVmdfeFNvT1RvUUcyLXRkUGdGR2RtZ1JUMC0wYXJsblRHeGVrcnJDTGtCamt3SDZvdTA3VVIzc1Fkd2tfTDJJODNhV29Kc2RCdWdJSkJZaDVDSmZiQ3dsTVFjWEJ1MlE?oc=5",
+      "source": "中金在线",
+      "category": "政策",
+      "published": "2026-12-27",
+      "body_snippet": "织密“六张网”重在协同 中金在线",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-015",
+      "title": "英伟达：接到中国订单…重启H200生产 - 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRfbWtRSzhWSG9BbXFMSHU5b0x6MDhGNDVrdG1IS1hSU3I2YkFvQmt1RG00VDNYTkstblFvVENyTWdGMG1Da3ZBYjBGSXJSUm0ydUwtalZCeWZlQ0RscVhvc2RybjVnTm1wLTA3UWE1VFhfMk5zSWQzMEVKeDJyT2NQRHlROGZVbkhUUHlpdWd4bmlPeTZMZ0xDTjFmblRn?oc=5",
+      "source": "朝鮮日報中文版",
+      "category": "海外",
+      "published": "2026-12-27",
+      "body_snippet": "英伟达：接到中国订单…重启H200生产 朝鮮日報中文版",
       "_query_boost": 0
     }
   ]
