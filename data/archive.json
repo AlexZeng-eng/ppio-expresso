@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-12-28T01:18:32.102Z",
+  "updated_at": "2026-12-29T01:41:22.857Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "mainline": "《人工智能法》草案提请人大初审、美对华芯片出口管制升格为法律，合规与算力供给双收紧；顶层“三个始终有利于”与现代化产业体系定调仍为算力基建叙事背书。",
+      "signal_summary": {
+        "🏛️": 3,
+        "📜": 2,
+        "⚔️": 2,
+        "💰": 1,
+        "🌏": 2,
+        "🔬": 1
+      },
+      "wind_indicators": {
+        "policy_heat": 5,
+        "competitor_heat": 3,
+        "capital_heat": 3,
+        "overseas_heat": 4,
+        "overall_sentiment": "观望",
+        "summary": "政策面高热但方向分化——顶层背书与综合立法收紧同步出现，海外芯片管制成法与数据中心选址阻力并存，方向待合规路径明朗。"
+      },
+      "ppio_index": {
+        "score": 57,
+        "delta": -3,
+        "components": {
+          "policy_tailwind": 34,
+          "competitive_pressure": -20,
+          "capital_sentiment": 12,
+          "regulatory_risk": -22,
+          "overseas_headwind": -12
+        },
+        "interpretation": "高层定调与产业体系背书提供顺风，但《人工智能法》初审叠加美芯片法案自动生效，合规与供应链双向压制，指数小幅回落至57。"
+      },
+      "item_count": {
+        "total": 10,
+        "attend": 7,
+        "silent": 3
+      },
+      "competitor_updates": [
+        "字节跳动：约400亿元量级加码巴西算力与数据中心，成为继东南亚后最大海外AI基建下注，海外本地化算力竞争者升级",
+        "智谱AI：开源GLM-5.4，7540亿参数+循环Transformer架构，开源阵营超大规格模型能力上探，推理算力需求与平台能力门槛同步抬高",
+        "xAI/SpaceX：亚利桑那科奇县7比2批准Colossus 3数据中心园区，集中式超大规模DC继续扩张但选址政治风险显性化",
+        "英伟达：出口管制下对华芯片黑市价格翻倍，渠道价格信号可作为国产/边缘替代算力的定价参照"
+      ]
+    },
     {
       "date": "2026-12-28",
       "mainline": "最高层以三个“始终有利于”为AI定调、上海加码算力要素供给，政策端升温；但字节400亿出海与华为省级生态巡展抬高基建竞争门槛，PPIO须守住边缘云差异化。",
@@ -3385,44 +3428,6 @@
         "💰": 1,
         "🌏": 0,
         "🔬": 7
-      },
-      "wind_indicators": {
-        "policy_heat": 2,
-        "competitor_heat": 2,
-        "capital_heat": 3,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 0,
-          "competitive_pressure": 0,
-          "capital_sentiment": 5,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 10,
-        "attend": 3,
-        "silent": 7
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-24",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 0,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 1,
-        "🌏": 0,
-        "🔬": 8
       },
       "wind_indicators": {
         "policy_heat": 2,

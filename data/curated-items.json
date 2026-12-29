@@ -1,36 +1,35 @@
 {
-  "generated_at": "2026-12-28T01:18:12.109Z",
+  "generated_at": "2026-12-29T01:40:59.293Z",
   "week": "2026-W53",
   "classifier": "deepseek-v4-pro",
   "total_raw": 15,
-  "total_curated": 12,
-  "attend_count": 5,
-  "silent_count": 7,
+  "total_curated": 10,
+  "attend_count": 7,
+  "silent_count": 3,
   "items": [
     {
       "id": "raw-002",
       "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
       "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_127202a760f240168617fb274670bb04.html",
       "source": "工信部-新闻",
-      "published": "2026-12-28",
+      "published": "2026-12-29",
       "body_snippet": "",
-      "category": "治理",
+      "category": "政策",
       "lane": "attend",
       "signals": [
-        "🏛️",
-        "🌏"
+        "🏛️"
       ],
       "is_deep_read": true,
       "compass_triggered": [
         "c1",
         "c3"
       ],
-      "summary_cn": "习近平主席以三个“始终有利于”标定人工智能发展前进方向，将中国AI发展的战略主张凝练为三层框架：有利于技术进步与产业赋能、有利于弥合智能鸿沟与普惠共享、有利于全球治理协同与安全可控。这是中国在全球AI治理议程中最高规格的战略意志表达，延续了2025世界人工智能大会以来中国在AI全球治理、开源开放与算力普惠上的既有立场（该届大会有800余家企业参展、逾70个国家和国际组织代表参与）。\n对PPIO而言，这一战略定调是明确的“梯子”型信号：把算力普惠、模型与算力开放共享写入国家级叙事，与PPIO的边缘云分布式算力、Modelhub海外算力调用高度同向。香港IPO窗口期，这一表述有利于把PPIO定位为“跨区域算力普惠基础设施”而非单纯的算力租赁商，强化海外节点合规叙事的政策背书。需注意“安全可控”与“治理协同”同时被强调，出海业务的数据主权与合规举证将成为估值加分项。",
+      "summary_cn": "习近平主席以“三个‘始终有利于’”标定人工智能发展前进方向，即AI发展应始终有利于增进人民福祉、有利于促进人类文明进步、有利于维护世界和平发展，为全球AI治理提供中国坐标。这一论述与中国此前发布的《全球人工智能治理倡议》、以及提议设立总部设在上海的世界人工智能合作组织形成政策闭环：中国AI核心产业规模已突破6000亿元人民币，算力总规模居全球第二，治理话语权正由“跟跑”转向“设标”。\n\n对PPIO而言，这是最高规格战略意志信号，直接利好“合规优先”的商业路径。一方面，主权AI与普惠算力成为政策叙事主线，PPIO的边缘云分布式算力天然契合“低成本、广覆盖、绿色”的普惠取向，可对接国家级与地方算力调度网络；另一方面，“始终有利于”意味着出海业务必须以合规为前提，Modelhub面向境外提供算力调用与模型服务时，需提前布局出口合规与本地数据治理准备，并为香港IPO的监管问询预留政策叙事材料。",
       "ppio_signal": {
-        "positive": "中国AI战略定调向“普惠共享+开源开放+跨区域协同”倾斜，为边缘云/分布式算力平台的海外节点布局与模型调用服务提供国家级叙事背书，港股IPO时可作为政策同向性证明。",
-        "risk": "“安全可控”与全球治理协同的双重要求，意味着跨境算力调用、模型出口将面临更高的合规举证门槛，若后续配套细则要求本地化许可，海外业务节奏可能被动放缓。",
-        "beneficiaries": "边缘云与分布式算力平台（PPIO）、国产AI芯片厂商（海光信息、寒武纪、摩尔线程）、开源模型与推理服务商（智谱、阶跃星辰）、面向新兴市场的AI应用出海企业",
-        "pressure_parties": "未做合规备案的跨境算力转售商、依赖境外单一模型接口的套壳应用团队、在数据主权地区无本地节点的中小云厂商"
+        "positive": "最高层定调“普惠+治理”双主线，边缘分布式算力有政策叙事加持，PPIO更容易进入国家级算力网络与地方算力调度试点；同时“合规优先”叙事有利于港股IPO讲清监管风险。",
+        "risk": "治理与安全审查要求趋严，境外算力调用、模型产品出口面临合规前置成本；若被要求纳入统一算力调度/备案体系，灵活调度能力可能受限。",
+        "beneficiaries": "普惠算力与边缘云服务商（PPIO、网宿科技、优刻得边缘节点业务）、国产AI芯片厂商（海光、寒武纪、昇腾生态）、AI应用与智能体企业、参与全球AI治理合作组织的上海本地AI园区与出海服务商",
+        "pressure_parties": "依赖境外模型能力做二次分发的聚合平台、未做合规备案的跨境算力转售商、以封闭生态绑定海外芯片与API的算力集成商"
       }
     },
     {
@@ -45,239 +44,210 @@
       "lane": "attend",
       "signals": [
         "⚔️",
-        "💰",
-        "🌏"
+        "💰"
       ],
       "is_deep_read": true,
       "compass_triggered": [
         "c2",
         "c3"
       ],
-      "summary_cn": "字节跳动在巴西投入约400亿元人民币（量级约合50亿美元以上）建设数据中心与AI算力基础设施，被36Kr形容为“吞金的算力，停不下的牌局”。这是继东南亚之后，中国头部AI基建方在拉美的主力落地，核心逻辑是利用巴西水电资源、可再生能源与相对便宜的电力成本，支撑大模型训练与推理的全球化供给，同时为TikTok等既有业务构建本地化算力底座。\n对PPIO的直接影响在于竞品与客户边界同时被改写：字节以重资产自建方式抢占拉美节点，意味着边缘算力在巴西的“算力出海”入口被大厂抢占，PPIO若以分布式轻节点切入，需在本地合规、电力与带宽合作上寻找差异化缝隙，而非正面拼资本开支。另一面，大厂训练需求外溢与本地推理需求暴涨，会为第三方边缘节点与推理分发网络创造增量订单。港股IPO叙事上，PPIO可把“大厂重资产建中心、我们轻资产铺边缘”的效率差讲成资本故事。",
+      "summary_cn": "字节跳动据报以约400亿元人民币量级在巴西加码算力与数据中心布局，成为其继东南亚之后最大规模的海外AI基建下注。巴西的优势在于廉价水电、可再生能源与拉美本地数据主权需求，但痛点同样明显：本地IDC供给稀缺、跨境网络时延高、监管与税务复杂。\n\n对PPIO的直接含义有二：一是竞品边界外扩，字节火山引擎正把“AI Infra+模型+出海”打包输出，与PPIO的海外算力分发叙事在拉美、东南亚市场形成正面重叠，客户与节点资源争夺加剧；二是需求侧验证——中国AI企业出海对“低成本、可就近调度、不依赖单一大厂”的算力供给需求真实存在，这正是PPIO边缘分布式模型的切入口。对香港IPO而言，需准备“竞品以资本开支碾压式扩张、PPIO以轻资产边缘节点差异化”的对比说明，并提示重资产出海可能遭遇的本地审批与环保阻力。",
       "ppio_signal": {
-        "positive": "中国云与AI基建大规模出海拉美，验证了跨区域算力供给的长期需求；大厂训练/推理外溢与本地推理爆发，为第三方边缘节点、推理分发和算力调度平台带来配套订单，也为PPIO讲述“轻资产边缘 vs 重资产IDC”的效率差异提供对照素材。",
-        "risk": "字节以400亿元级资本开支自建基础设施，将拉美算力价格与客户入口快速锁定，PPIO等第三方在巴西、墨西哥的节点议价权与获客成本承压；若其算力池对外开放价格战，边缘算力的性价比叙事会被稀释。",
-        "beneficiaries": "跨境云与数据中心运营商（万国数据海外业务、世纪互联）、服务器与光模块供应链（浪潮信息、中际旭创）、拉美本地电力与再生能源合作方、跟随大厂出海的AI应用服务商",
-        "pressure_parties": "拉美本地中小IDC与云服务商、依赖租用第三方节点做算力转售的轻资产集成商、在巴西无本地化落地能力的中国中型云厂商"
+        "positive": "验证中国AI算力出海是刚性需求，PPIO轻资产边缘节点可用更低资本开支承接拉美、东南亚的中小客户与推理流量；大厂重资产投入会抬高行业整体估值参照系。",
+        "risk": "字节资本开支量级远超PPIO，补贴与打包价格战可能挤压第三方算力服务商；拉美本地合规、数据主权与税务复杂度增加出海成本。",
+        "beneficiaries": "出海的中国云与AI Infra厂商（火山引擎、阿里云、腾讯云）、跨境数据中心运营商（万国数据GDS、光环新网）、服务器与光模块出口厂商（工业富联、中际旭创）、拉美本地ISP与边缘节点合作方",
+        "pressure_parties": "巴西本地中小IDC与云服务商（被大厂规模效应压制）、依赖单一海外大厂低价算力的算力转售商、在拉美已布局但资本开支不足的二线云厂商"
       }
     },
     {
       "id": "raw-004",
-      "title": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
-      "url": "https://www.ithome.com/1/048/285.htm",
-      "source": "IT之家",
-      "published": "2026-12-28",
-      "body_snippet": "",
-      "category": "技术",
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c2"
-      ],
-      "summary_cn": "北京移动千卡级“京芯”智算中心首月即实现满载投运，算力底座采用摩尔线程MTT S5000。这是国产GPU在运营商级千卡集群从可用到满载的规模化验证，释放国产芯片商用例成熟信号；对PPIO而言，国产推理算力供给增加会压低边缘侧单位成本。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-005",
-      "title": "算力基建大变局，AI竞赛迎来新拐点？ - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xeHA0cnJoUVByY2U5VFctY1NnZWZXTWVEZkJKUDlCeWVUbkdWc0ZyaU5qX0VZQ3kwNy1NaGlpaEU5REVycWwxeHZOUHN3WVQt?oc=5",
-      "source": "36Kr",
+      "title": "亚利桑那州科奇县7比2批准SpaceX建设Colossus 3数据中心园区，美国多地居民因选址问题反对数据中心 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTFYzVVFBb3Z0c0dOYXBCcXUzbnVQT1BkQjB1cWY1NUZvOTZ2WEE0QUFfTDJKLTB1WWtvQXRTcldaTWlDZ0tWb2t1U0k4X3M2bmdDWg?oc=5",
+      "source": "虎嗅网",
       "category": "海外",
-      "published": "2026-12-27",
-      "body_snippet": "算力基建大变局，AI竞赛迎来新拐点？ 36Kr",
+      "published": "2026-12-25",
+      "body_snippet": "亚利桑那州科奇县7比2批准SpaceX建设Colossus 3数据中心园区，美国多地居民因选址问题反对数据中心 虎嗅网",
       "_query_boost": 25,
-      "lane": "silent",
-      "signals": [
-        "🌏",
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c3"
-      ],
-      "summary_cn": "36Kr分析文章讨论算力基建格局变化与AI竞赛拐点，指向全球算力投资周期与供给结构再平衡。属行业综述，未涉及具体政策条文或竞品动作；对PPIO的参考在于海外算力扩张节奏与边缘侧需求分布判断。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-001",
-      "title": "一张“网”如何让算力随需可达 - 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbWt2eThmcFhnWmpJX1JxQWJDa1NxSlcwMnZIRGZITUFyY1lES0RRTlFHS0dkN0RzS19DLVhUdU5qZmZ1d1NZQ1o1a09PTzBURVZXUUMtV0ltZlkwY0F4WW1PMUVITGVsM0lJUkd4UDBnTmE3UEwzV1g0VE0?oc=5",
-      "source": "中国日报网",
-      "category": "技术",
-      "published": "2026-12-24",
-      "body_snippet": "一张“网”如何让算力随需可达 中国日报网",
-      "_query_boost": 25,
-      "lane": "silent",
-      "signals": [
-        "🔬"
-      ],
-      "is_deep_read": false,
-      "compass_triggered": [
-        "c1"
-      ],
-      "summary_cn": "中国日报网报道“算力一张网”调度模式，强调算力像水电一样随需可达，指向全国一体化算力网与跨域调度方向，但非部委政策文件，亦无具体量化披露，暂作行业风向感知。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-002",
-      "title": "数智引领 苏智跃升 华为中国行2026·江苏算力产业及应用生态会议 - Huawei Enterprise",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yUWl4ZllkUUh0UDljNHppbUoxYVA1UUoyUHJvbzhjWXBqYmhwTU9Oa09ObXpTemM2LXVHSXFXZ2Y2V21mR0l6OWN1Y1dabG5VODVUQXhvQ2FLQXlsbHFQUXU3Vi0wVkJvVTBkZnM2OEp6MW8?oc=5",
-      "source": "Huawei Enterprise",
-      "category": "竞品",
-      "published": "2026-12-22",
-      "body_snippet": "数智引领 苏智跃升 华为中国行2026·江苏算力产业及应用生态会议 Huawei Enterprise",
-      "_query_boost": 20,
       "lane": "attend",
       "signals": [
-        "⚔️"
+        "🌏"
       ],
-      "is_deep_read": false,
+      "is_deep_read": true,
       "compass_triggered": [
+        "c3",
         "c2"
       ],
-      "summary_cn": "华为中国行2026·江苏算力产业及应用生态会议在江苏落地，为华为2026年度省级算力生态巡展的第若干站之一，主题为“数智引领 苏智跃升”，聚焦国产算力供给、行业应用场景与生态伙伴招募。公开信息仅披露会议标题，具体签约项目、算力规模与伙伴名单未公开，属日程与活动类快讯，非深度政策或产品发布材料。\n\n对PPIO而言，这是直接竞品在华东算力需求密集省份的生态卡位：华为以省级巡展方式绑定地方国资、行业客户与集成商，压缩第三方算力平台的增量入口，尤其在政府与制造业客户上形成“芯片+云+生态”一体捆绑。PPIO需以边缘侧低时延、异构复用与按需计费差异化突围，并警惕其在江苏等地的智算中心节点对边缘推理客户的截流；同时该省算力需求扩容亦为边缘算力伙伴关系留有合作缝隙。",
+      "summary_cn": "亚利桑那州科奇县以7比2的投票结果批准SpaceX（xAI体系）建设Colossus 3数据中心园区，同时美国多地爆发居民反对数据中心选址的抗议，焦点集中在用水、噪音、电价抬升与土地用途。这表明“反AI基建”已在地方政治层面形成实际阻力：审批周期拉长、环保与社区诉讼增多，超大规模集中式园区的落地成本显著上升。\n\n这一信号对PPIO是典型的“海外镜像、反向利好”：美国集中式千兆瓦级园区遭遇社区与监管摩擦，会推动AI算力向更分散、靠近负荷侧与可再生能源侧的部署模式迁移，正是边缘分布式算力叙事的外部验证。同时也提示风险——若该模式被复制到欧洲与东南亚，PPIO在当地的节点选址、能耗披露与社区沟通同样会被纳入审查。对香港IPO而言，这是可引用的“集中式扩张受限”行业论据，用以支撑PPIO轻量化、分布式节点的路径选择。",
       "ppio_signal": {
-        "positive": "国产算力生态成熟度提升，带动边缘侧推理需求外溢，边缘节点运营商与异构调度平台可承接华为体系外的长尾、低时延场景",
-        "risk": "华为以省级巡展+国资绑定方式垄断地方算力入口，第三方算力平台在政企市场被边缘化；生态伙伴排他性条款可能限制PPIO接入国产芯片供应渠道",
-        "beneficiaries": "国产AI芯片厂商(昇腾/海光/寒武纪)、地方国资智算中心运营方、华为生态集成商与服务商",
-        "pressure_parties": "独立第三方算力平台(如无问芯穹/硅基流动类算力调度商)、传统区域性IDC与中小云厂商、依赖单一芯片供应链的算力集成商"
+        "positive": "集中式超大规模园区审批与社区阻力抬升，行业向分布式、靠近负荷与绿电侧部署迁移，边缘算力服务商的相对成本与合规优势凸显。",
+        "risk": "反数据中心情绪可能外溢至欧盟与东南亚，PPIO本地节点同样面临能耗披露、选址社区沟通与用电审查；美国AI算力扩张放缓也可能短期压制推理需求增速。",
+        "beneficiaries": "边缘/分布式算力服务商（PPIO、网宿科技）、绿电富集区的小型模块化IDC运营商、储能与液冷/能效优化厂商、中东与北欧主权算力承接方（G42、Humain、北欧绿电园区）",
+        "pressure_parties": "在美选址的超大规模集中式数据中心运营商（Digital Realty、CyrusOne、Equinix新园区）、依赖单体千兆瓦园区训练的AI厂商（xAI、OpenAI等超大规模训练集群）、以美国园区为主的重资产算力集成商"
       }
     },
     {
-      "id": "raw-003",
-      "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
-      "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
-      "source": "上海市政府-政策文件",
-      "published": "2026-12-23",
-      "body_snippet": "",
+      "id": "raw-001",
+      "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》 - 龙岗政府在线",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVWY4bEVKNkRGRV81NThFdlcySllEck9adHladnNlUGpwdDd5Wlk5QWtaTnRkNktjS0tPY0NrVWZudl9EZzZGNWlyMGRXbVc5TWNKRmRMMUdlUkNFQkFOYm4teG52cnZPSUczM283QjA?oc=5",
+      "source": "龙岗政府在线",
       "category": "政策",
+      "published": "2026-12-25",
+      "body_snippet": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》 龙岗政府在线",
+      "_query_boost": 30,
       "lane": "attend",
       "signals": [
         "🏛️"
       ],
       "is_deep_read": true,
       "compass_triggered": [
-        "c1",
-        "c3"
+        "c1"
       ],
-      "summary_cn": "上海市政府办公厅于2026年12月印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》，属市级政府层面发布的AI专项政策文件，围绕创新主体培育、算力与语料等要素供给、模型应用落地、创业孵化载体与要素市场配置等提出系统举措。该文件与上海此前推出的模速空间、浦东AI创新应用先导区及AI服务贸易出海政策构成连续政策序列，公开渠道仅见标题与印发主体，具体条款待原文核验。\n\n对PPIO构成明确的政策顺风：上海持续以“要素供给+生态载体”方式加码AI，意味着算力券、算力调度、中小企业模型服务等财政与场景资源将进一步放开，边缘云按需算力可直接承接本地创业企业的低成本推理需求，也能借上海AI出海政策通道延伸至Modelhub海外算力叙事。风险在于政策资源可能优先导向市属国资平台与本地大厂生态，PPIO需尽快争取进入算力供给目录与创新载体合作名单，同时关注配套合规要求（数据出境、模型备案）对跨境算力业务的约束。",
+      "summary_cn": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》，系统阐述了以科技创新引领产业升级、加快建设现代化产业体系的路径，强调要推动传统产业改造升级、培育壮大新兴产业与未来产业，把实体经济与数字经济、新型基础设施统筹起来，并对产业链供应链自主可控提出要求。文章被地方党政门户（龙岗政府在线）第一时间转载学习，属于中央层面最高规格的政策定调。\n\n对 PPIO 而言，这是港股IPO前极强的政策背书信号：现代化产业体系明确把智能化、绿色化、融合化作为方向，边缘算力与分布式算力属于新型基础设施补短板的一部分，有助于 PPIO 在招股材料中将“算力普惠+国产算力适配”包装成国家战略配套叙事。同时，“自主可控”表述强化了国产芯片、国产算力调度平台的采购偏好，PPIO 需加快异构算力（国产GPU/NPU）适配，但也要注意中央强调避免重复建设与“内卷式竞争”，可能带来对地方算力盲目上马的收紧。",
       "ppio_signal": {
-        "positive": "上海AI创新创业生态政策带来算力券、孵化载体与中小企业模型服务需求，边缘云按需GPU与异构调度可低成本切入；叠加上海AI出海与算力境外调用政策，利好PPIO Modelhub海外算力叙事及港股IPO故事线",
-        "risk": "资源分配可能向市属国资算力平台与本地头部厂商倾斜；配套的数据出境、模型备案合规门槛提高，跨境算力业务需增配合规成本",
-        "beneficiaries": "边缘算力与算力调度平台(PPIO类)、AI应用创业企业、模型服务商、上海本地AI孵化载体与算力券承接方",
-        "pressure_parties": "传统IDC与高价整机租赁商、无合规跨境通道的中小算力中间商、未纳入目录的独立GPU经销商"
+        "positive": "中央定调现代化产业体系与新型基础设施，边缘/分布式算力作为算力网络末梢获得政策正当性，有利于PPIO的IPO战略叙事、地方政府边缘节点合作与国资客户采购。",
+        "risk": "文章强调防止低水平重复建设与产业内卷，若后续配套细则收紧地方算力投资，可能影响PPIO依赖的政府/园区类边缘节点订单节奏；同时“自主可控”要求会抬高国产芯片适配的研发成本。",
+        "beneficiaries": "国产AI芯片厂商(华为昇腾、海光、寒武纪)、分布式/边缘算力平台(PPIO、优刻得、七牛云)、算力调度与推理优化软件商、国产服务器与液冷等新型基础设施配套商。",
+        "pressure_parties": "依赖进口高端GPU做算力转售的集成商、地方国资主导但利用率低的传统智算中心、缺乏国产芯片适配能力的纯GPU云服务商。"
       }
     },
     {
-      "id": "raw-005",
-      "title": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 - www.itsdw.cn",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRmp6RW83MXEwYkhON09oTE1Ya1JZdWNVV1VhOWJGbzdDOUs2c043cUdWU3lrcjlvZ3p4MzVIcEdBTndlM1hXcnQxZUU?oc=5",
-      "source": "www.itsdw.cn",
+      "id": "raw-002",
+      "title": "智谱AI开源GLM-5.4模型：采用循环Transformer架构，参数规模达7540亿 ｜#AI资讯# #智谱AI# #开源大模型# - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZ29YVVZxbzY3d0FBU3JMb29DZ1hpeFpjRXdHbWlBWE1qRVNrcGQ2N2JKOFAtQkoycXhxXzlIUWkwYldEaTRrdmFjWnNveXJ0Z0xLczZ3?oc=5",
+      "source": "搜狐网",
       "category": "技术",
-      "published": "2026-12-23",
-      "body_snippet": "以开放协同汇聚产业力量，HAIC 2026勾勒国产算力新图景 www.itsdw.cn",
-      "_query_boost": 15,
-      "lane": "silent",
+      "published": "2026-12-25",
+      "body_snippet": "智谱AI开源GLM-5.4模型：采用循环Transformer架构，参数规模达7540亿 ｜#AI资讯# #智谱AI# #开源大模型# 搜狐网",
+      "_query_boost": 20,
+      "lane": "attend",
       "signals": [
-        "🔬"
+        "🔬",
+        "⚔️"
       ],
-      "is_deep_read": false,
+      "is_deep_read": true,
       "compass_triggered": [
         "c2"
       ],
-      "summary_cn": "HAIC 2026以“开放协同汇聚产业力量”为主题，勾勒国产算力软硬件协同与多厂商互联生态图景，属国产算力生态大会综述，无具体产品发布或量化数据披露。",
-      "ppio_signal": null
+      "summary_cn": "智谱AI开源GLM-5.4大模型，采用循环Transformer（Looped Transformer）架构，参数规模达7540亿，属当前开源阵营的超大规格模型。循环Transformer通过权重共享与迭代递归计算，用较少的层数换取更深的等效推理深度，代表国产厂商在架构层面而非单纯堆参数的创新路线，预计将显著降低单次推理的显存占用，并在长链推理任务上提升性能。\n\n对PPIO：一方面，智谱是主导推理侧的头部模型厂商，超大模型开源会迅速放大推理侧调用需求，长上下文与递归计算带来更高的显存占用与推理延迟，这恰好是边缘云分布式推理与算力调度的价值区间；PPIO Modelhub 若能第一时间完成GLM-5.4适配并提供低门槛的推理API/私有化部署，可承接中小开发者的溢出需求。另一方面，智谱自身也在做算力与MaaS基建，与PPIO存在间接竞品关系，其开源策略可能把开发者流量锁定在自有云平台，形成对PPIO边缘推理流量的挤压。",
+      "ppio_signal": {
+        "positive": "7540亿参数超大模型开源直接拉高推理算力需求，循环Transformer降低单token计算量但加大对显存带宽与调度的要求，边缘分布式推理的经济性提升；PPIO可借首日适配+低成本推理API获取开发者流量。",
+        "risk": "智谱等模型厂商自建MaaS与算力平台，形成“模型+算力”一体化竞争，可能把开源模型的付费流量留在自身体系内；超大模型对单节点显存要求高，边缘小节点的适配门槛上升。",
+        "beneficiaries": "分布式边缘算力平台(PPIO、无问芯穹、硅基流动)、推理优化与量化框架厂商、国产GPU/NPU厂商(华为昇腾、寒武纪、海光)、中小AI应用开发者。",
+        "pressure_parties": "只卖裸算力、缺乏模型适配与推理加速能力的传统IDC/算力转售商、单机显存有限的低端云计算服务商、闭源模型按token高定价的中小MaaS商。"
+      }
     },
     {
-      "id": "raw-001",
-      "title": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFRUSFQzakZraU5sOVBDZzJtNlhwUVdvN3hPWlFLeDFIc3Z1RkpKWE1xRmpwVWlJNEVZbWdiRG5ZaFdfVncyT3BfdHhLcUdaQ1h4T1lNNFJGS1lJZlJsRGRLX1lxX3VQZV9IYjRHTk9CUS1LbEVnLVdpTWFtNUhTSjZwZms5aXdFZm85cg?oc=5",
-      "source": "21财经",
-      "category": "技术",
-      "published": "2026-12-22",
-      "body_snippet": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 21财经",
-      "_query_boost": 0,
-      "lane": "silent",
+      "id": "raw-003",
+      "title": "构建安全风险防治体系，中国人工智能法草案提请初次审议 - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yc2MzR0QwQWZycnJObkNHWjV3aWUyVVRmX3hqRGUtal9pZFhqM2kwWVk4NFZGLTRfdVN0elptOFV6U3lSQjFJM0dBY2NjNjJqdU4wNmlR?oc=5",
+      "source": "Jiemian.com",
+      "category": "监管",
+      "published": "2026-12-28",
+      "body_snippet": "构建安全风险防治体系，中国人工智能法草案提请初次审议 Jiemian.com",
+      "_query_boost": 20,
+      "lane": "attend",
       "signals": [
-        "🔬"
+        "📜",
+        "🏛️"
       ],
       "is_deep_read": true,
       "compass_triggered": [
         "c1"
       ],
-      "summary_cn": "中国信通院研判2027年算力网与新一代通信网建设方向，值得关注算网协同及分布式算力调度机会，尚非部委正式政策。",
-      "ppio_signal": null
-    },
-    {
-      "id": "raw-002",
-      "title": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCUi1DeU5lWElXYVFKVjgzaGhUV3ItbDYzYW9UUXhYeng3X1FxSm0zbGNKZTdQYkFEdU54SmJwU2REY1Jzb2FncnZ0OHRwOGhXNllqSA?oc=5",
-      "source": "虎嗅网",
-      "category": "海外",
-      "published": "2026-12-24",
-      "body_snippet": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力 虎嗅网",
-      "_query_boost": 0,
-      "lane": "attend",
-      "signals": [
-        "📜",
-        "🌏",
-        "🔬"
-      ],
-      "is_deep_read": true,
-      "compass_triggered": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "summary_cn": "据虎嗅网报道，海外两家头部AI企业调整模型研究权限与高端算力分配策略。Anthropic限制Opus预训练研究，引发DeClaude抵制；OpenAI则通过GPT-Ada向头部企业分配顶级算力。两项动向反映先进模型与算力资源的获取门槛可能进一步提高，具体限制范围及适用地区仍待核实。\n\n对PPIO而言，海外闭源模型访问限制可能推动开发者转向开源模型及多供应商推理平台，为Modelhub海外业务和分布式推理服务创造替代需求。但头部企业优先获取高端算力也可能加剧资源集中，抬高独立平台采购成本。港股IPO筹备应重点说明模型供应多元化、跨境服务合规及算力资源保障能力，避免将企业自主限制直接等同于政府出口管制。",
+      "summary_cn": "中国《人工智能法》草案提请全国人大常委会初次审议，核心是构建覆盖训练数据、模型能力、内容输出与应用场景的安全风险防治体系，确立风险分级分类、全生命周期监管与主体责任要求。作为中国第一部人工智能领域综合性基础性法律，草案将经历初次审议、后续二审与三审程序，最终出台尚需时间，但监管框架方向已明确：安全与发展并重，且对高风险场景设置更严的合规义务。\n\n对PPIO：草案将“算力提供者”纳入AI全生命周期主体链条的可能性较高，平台类企业需承担训练数据来源核验、模型安全备案、日志留存与可追溯等义务，增加边缘节点上的合规系统投入，但也提高了无合规能力的零散算力转售者的进入门槛，利好规范化平台。PPIO 在港股IPO进程中，监管明确化本身是确定性利好（减少上市审核的政策不确定性），但需在招股书风险因素与合规章节提前披露，并关注处于境外调用场景（Modelhub海外算力）是否会被纳入跨境监管口径。",
       "ppio_signal": {
-        "positive": "海外闭源模型使用门槛提高，有利于开源模型托管、多模型聚合及独立推理服务平台拓展客户。",
-        "risk": "高端算力向头部企业集中，可能增加PPIO资源采购成本及海外模型供应的不确定性。",
-        "beneficiaries": "开源模型厂商（DeepSeek、智谱）、多模型推理平台（硅基流动、PPIO）及独立GPU云服务商",
-        "pressure_parties": "依赖单一海外闭源模型的AI应用企业、缺乏高端GPU长期供应协议的中小算力平台"
+        "positive": "AI基础性法律落地明确了合规范式，抬高了杂牌算力转售商的准入门槛，规范化边缘云平台(PPIO)的相对优势扩大；立法明确也有利于减少港股IPO的政策不确定性。",
+        "risk": "算力提供方可能被赋予数据核验、模型备案、日志溯源等连带义务，边缘节点分散部署增加合规改造成本；若境外算力调用/模型出海的场景被纳入跨境监管，将对PPIO Modelhub海外叙事形成口径约束。",
+        "beneficiaries": "合规能力强的头部云与算力平台(阿里云、华为云、PPIO)、AI安全与模型评测服务商、数据治理与合规审计厂商、国产可信推理芯片厂商。",
+        "pressure_parties": "无合规体系的小型算力转售商与矿场式GPU出租方、跨境调用境外模型的灰色代理服务商、缺乏安全备案能力的中小MaaS创业公司。"
       }
     },
     {
-      "id": "raw-003",
-      "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
-      "url": "https://www.ithome.com/1/048/254.htm",
-      "source": "IT之家",
+      "id": "raw-004",
+      "title": "Trump to Let China AI Chip Export Bill Become Law Without Signature - TVB",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSXdISWZ1aVZqZC1EVF9SWUZiandwMm1LcmlsWFZmWVozSEp5czBpZ2JQYWZUY1VWdk1jNU94UDVlTmNPMXBEeGtNZHMzQ1p0Z3JOQ2luVDkyaU45dlRwaks3dWdEcnhEOW1HX1EwQnRVdDRyV2ZEaEdNN2VNUHhQRU5QMjFqdVctTWdOWDZxU2V1dw?oc=5",
+      "source": "TVB",
+      "category": "海外",
+      "published": "2026-12-28",
+      "body_snippet": "Trump to Let China AI Chip Export Bill Become Law Without Signature TVB",
+      "_query_boost": 0,
+      "lane": "attend",
+      "signals": [
+        "🌏",
+        "📜"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c3",
+        "c1"
+      ],
+      "summary_cn": "美国国会对华AI芯片出口管制相关法案在通过后，特朗普选择不签署、让其在不签字的情况下自动生效，即依据美国宪法总统逾期不签则自动成为法律。这意味着对华AI芯片的出口限制从此前的行政令/部门规则层面进一步升级为国会立法形式，政策回撤空间大幅收窄，后续无论政府更替都更难松动，并且为后续追加限制（如先进封装、HBM、设备零部件）预留了法条接口。\n\n对PPIO：对华高端GPU供给的长期刚性受限得到确认，算力成本抬升与供给不确定性将长期存在，这为主打异构调度、国产算力适配和边缘分布式的平台创造结构性机会；PPIO 若能强化对国产GPU/NPU池化能力，可在客户“去单一芯片依赖”的迁移需求中获益。风险在于短期国内高端推理卡进一步紧缺，可能拖慢客户训练与微调需求，间接压缩平台利用率与单位经济性。",
+      "ppio_signal": {
+        "positive": "对华芯片管制法制化确认供给长期受限，国产算力替代与异构调度需求刚性上升，边缘分布式算力因不依赖高端大卡集群而获得差异化竞争空间。",
+        "risk": "短期高端GPU与HBM供给趋紧、二手与黑市价格抬升，抬高算力采购与租赁成本，客户训练类需求受抑制，平台算力利用率与毛利可能承压。",
+        "beneficiaries": "国产AI芯片厂商(华为昇腾、寒武纪、海光)、异构算力调度平台(PPIO、无问芯穹、优刻得)、推理优化与模型压缩厂商、国产HBM/先进封装产业链。",
+        "pressure_parties": "依赖英伟达高端GPU的智算中心与算力租赁商、以进口卡为核心资产的中小云服务商、需要大规模训练的中小模型创业公司。"
+      }
+    },
+    {
+      "id": "raw-005",
+      "title": "美出口管制下英伟达芯片在中国黑市价格翻倍 - 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWtud3BHeVNJWDkzbVZyOTdhUlFDZm1ZbzRCbUFfOUxFM0xiOVdoWVNLNGs2a2NNSTN2YlFXSlo1My1NMHo1R1RjcU9zSWxrUkhRNnJsaWlsMHE3T1g5cWRLcDRFcTU0bW40ZFJvM0RLRi1CWWc?oc=5",
+      "source": "朝鮮日報中文版",
+      "category": "海外",
       "published": "2026-12-27",
-      "body_snippet": "",
-      "category": "技术",
+      "body_snippet": "美出口管制下英伟达芯片在中国黑市价格翻倍 朝鮮日報中文版",
+      "_query_boost": 0,
       "lane": "silent",
       "signals": [
+        "🌏"
+      ],
+      "is_deep_read": false,
+      "compass_triggered": [
+        "c3"
+      ],
+      "summary_cn": "朝鲜日报中文版报道，在美国出口管制下，英伟达AI芯片在中国黑市价格翻倍。这反映出国内高端算力供给的紧张程度与对灰色渠道的依赖上升，也说明合规算力的溢价空间仍在扩大。",
+      "ppio_signal": null
+    },
+    {
+      "id": "raw-001",
+      "title": "2026年AI产业链利润分化：上游算力供应商兑现收入，云厂商与大模型公司仍待验证回报 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tdXVId2lxYzN3TVZrX3VFdE5YQXd6enBRT2h2X0hCa1c1ZDBIMUU5RTdfZDZiMllRRlY5ekhfM19WTXVoY3kzZzhQcmxPb2tXLXNqNw?oc=5",
+      "source": "虎嗅网",
+      "category": "资本",
+      "published": "2026-12-28",
+      "body_snippet": "2026年AI产业链利润分化：上游算力供应商兑现收入，云厂商与大模型公司仍待验证回报 虎嗅网",
+      "_query_boost": 0,
+      "lane": "silent",
+      "signals": [
+        "💰",
         "🔬"
       ],
       "is_deep_read": false,
       "compass_triggered": [
         "c2"
       ],
-      "summary_cn": "百度昆仑芯联合多家太空算力企业探索芯片抗辐射改造，预计2027年下半年启动联合验证，值得跟踪星载边缘计算进展。",
+      "summary_cn": "2026年AI产业链利润分化显现：上游算力供应商已兑现收入，云厂商与大模型公司回报仍待验证。对PPIO而言，算力供给端变现窗口已开，但需以高利用率与成本控制守住边缘云毛利。",
       "ppio_signal": null
     },
     {
       "id": "raw-005",
-      "title": "英伟达：接到中国订单…重启H200生产 - 朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRfbWtRSzhWSG9BbXFMSHU5b0x6MDhGNDVrdG1IS1hSU3I2YkFvQmt1RG00VDNYTkstblFvVENyTWdGMG1Da3ZBYjBGSXJSUm0ydUwtalZCeWZlQ0RscVhvc2RybjVnTm1wLTA3UWE1VFhfMk5zSWQzMEVKeDJyT2NQRHlROGZVbkhUUHlpdWd4bmlPeTZMZ0xDTjFmblRn?oc=5",
-      "source": "朝鮮日報中文版",
+      "title": "Trump won’t sign China chip-export bill, Axios reports - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE42WXZDbE14ZUlSb3VpdzRGeXdSUWhHS1VzVjllengwWW5VbGFfbFBlOHdMOWxVUThFUzBhdWVULV9WUQ?oc=5",
+      "source": "Digg",
       "category": "海外",
-      "published": "2026-12-27",
-      "body_snippet": "英伟达：接到中国订单…重启H200生产 朝鮮日報中文版",
+      "published": "2026-12-24",
+      "body_snippet": "Trump won’t sign China chip-export bill, Axios reports Digg",
       "_query_boost": 0,
       "lane": "silent",
       "signals": [
-        "🌏",
-        "🔬"
+        "🌏"
       ],
       "is_deep_read": false,
       "compass_triggered": [
         "c3"
       ],
-      "summary_cn": "据报道，英伟达接到中国订单并重启H200生产，或改善国内高端GPU供应预期，但出口许可及实际交付情况仍待核实。",
+      "summary_cn": "据Axios报道，特朗普拒绝签署对华芯片出口管制法案，美国芯片出口立法遇阻。短期利好中国算力供给稳定，但政策仍存反复，PPIO的海外算力采购与国产替代需双轨评估。",
       "ppio_signal": null
     }
   ]
