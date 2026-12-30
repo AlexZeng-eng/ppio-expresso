@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-29T01:39:59.262Z",
+  "generated_at": "2026-12-30T01:08:34.713Z",
   "week": "2026-W53",
   "date_range": {
-    "from": "2026-12-22",
-    "to": "2026-12-29"
+    "from": "2026-12-23",
+    "to": "2026-12-30"
   },
   "fetch_method": "live",
   "item_count": 15,
   "items": [
     {
       "id": "raw-001",
-      "title": "哈工程召开学习贯彻习近平总书记视察学校重要讲话重要指示精神暨教育科技人才一体化发展座谈会",
-      "url": "https://www.miit.gov.cn/xwfb/gxdt/bsdt/art/2026/art_459eb6075e524f348527459c5aa15fc5.html",
-      "source": "工信部-新闻",
-      "published": "2026-12-29",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "习近平总书记关切事｜让未来产业拔节生长 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZaVplQTR2UnJneVQ0S3B4bnREMjJWQjBITVVDTXNlemhEZ21RMEsyVkI1QVlRX3NOZG15OThWak1hb0EtZ3FnNHZNbE41YVd5S25mNXl6NDNhT1ZsVkllQkNRdEpBTUZ1ak5IaV95RDFNblFoeTJZaA?oc=5",
+      "source": "央视网",
+      "category": "政策",
+      "published": "2026-12-26",
+      "body_snippet": "习近平总书记关切事｜让未来产业拔节生长 央视网",
+      "_query_boost": 35
     },
     {
       "id": "raw-002",
-      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
-      "url": "https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_127202a760f240168617fb274670bb04.html",
-      "source": "工信部-新闻",
+      "title": "关于印发《中国（上海）自由贸易试验区临港新片区企业投资项目承诺制改革实施方案》的通知",
+      "url": "https://fgw.sh.gov.cn/fgw_gfxwj/20261229/20dce6b249ff454ab3747a773974da04.html",
+      "source": "上海市发改委",
       "published": "2026-12-29",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-003",
-      "title": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xbGlnejhnaDRwMkN6d2o4VVktMzk1U2lmcF90emdfckNadko5Uk1oc19HVTdjYzlvOTRFWlVlS3pQc29zYVhJVFlJbw?oc=5",
-      "source": "36Kr",
-      "category": "竞品",
-      "published": "2026-12-24",
-      "body_snippet": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 36Kr",
-      "_query_boost": 20
+      "title": "【文字】《中国（上海）自由贸易试验区临港新片区企业投资项目承诺制改革实施方案》政策解读",
+      "url": "https://fgw.sh.gov.cn/fgw_zcjd/20261229/1834a85690fc4f50b06c0a32e7e45d98.html",
+      "source": "上海市发改委",
+      "published": "2026-12-29",
+      "body_snippet": "",
+      "category": "政策"
     },
     {
       "id": "raw-004",
-      "title": "亚利桑那州科奇县7比2批准SpaceX建设Colossus 3数据中心园区，美国多地居民因选址问题反对数据中心 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTFYzVVFBb3Z0c0dOYXBCcXUzbnVQT1BkQjB1cWY1NUZvOTZ2WEE0QUFfTDJKLTB1WWtvQXRTcldaTWlDZ0tWb2t1U0k4X3M2bmdDWg?oc=5",
-      "source": "虎嗅网",
-      "category": "海外",
-      "published": "2026-12-25",
-      "body_snippet": "亚利桑那州科奇县7比2批准SpaceX建设Colossus 3数据中心园区，美国多地居民因选址问题反对数据中心 虎嗅网",
-      "_query_boost": 25
+      "title": "人工智能法草案提请审议：立法如何提速，哪些问题待厘清？ - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2xneGc0cjFpbmYzejBhNlJsRV9HdmpRRHA5UmMzd0FqSHNKdjZNUTV5amdhUl9FQVR4YUUydFJOR2NseTVhVk1yNjU3OTNqaEYteGlRUGotMHlnT3ZsNkFGSUVJVUVUZEtPWG5PdTE0Uzk2b3dNTGdHYjg0cVJRNzdHRmpicWxL?oc=5",
+      "source": "搜狐网",
+      "category": "监管",
+      "published": "2026-12-29",
+      "body_snippet": "人工智能法草案提请审议：立法如何提速，哪些问题待厘清？ 搜狐网",
+      "_query_boost": 20
     },
     {
       "id": "raw-005",
-      "title": "织密基建“六张网”赋能发展新格局丨全域覆盖 万物智联 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQVjExcXR6R25jMHE0RF85V0NVa1Z3bXVBZ2FGSTVvR1EyY19qV21kREpwbmpJWGlRaU1QY1lVZFEwNktTTWY1UG1MUWNOVnd1SVdqUkZXZ1o2SW5TR3VxbHQ2U1ZuaTZTLWFpVzRxME8wUQ?oc=5",
-      "source": "京报网",
-      "category": "政策",
-      "published": "2026-12-28",
-      "body_snippet": "织密基建“六张网”赋能发展新格局丨全域覆盖 万物智联 京报网",
-      "_query_boost": 25
+      "title": "2026年人工智能发展观察：智能体加速研发，算力与治理承压 - 信息化观察网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6V1h3TUs4ZFF3Rk5YZzVkUk8zczhSWGszeGFxRXpMeE1wT0FCRXFjOGtld1Y5T2EzcmVTWC1BejQ4NTVjNGFMcnlZOGdQa2xrSmVaSXZjQjJfZ0N3NmFaUA?oc=5",
+      "source": "信息化观察网",
+      "category": "监管",
+      "published": "2026-12-29",
+      "body_snippet": "2026年人工智能发展观察：智能体加速研发，算力与治理承压 信息化观察网",
+      "_query_boost": 20
     },
     {
       "id": "raw-006",
-      "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》 - 龙岗政府在线",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVWY4bEVKNkRGRV81NThFdlcySllEck9adHladnNlUGpwdDd5Wlk5QWtaTnRkNktjS0tPY0NrVWZudl9EZzZGNWlyMGRXbVc5TWNKRmRMMUdlUkNFQkFOYm4teG52cnZPSUczM283QjA?oc=5",
-      "source": "龙岗政府在线",
+      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单｜夯基育链——“六张网”蓄势赋能的投资答卷 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkJGQkQ1cGpBZXVOTVVfTU1SQzUtS2Jlb05oQ0JuSnQtN3pRcUQyWVVlLXFDVG9ITWlXa2E5MWlMM3NIYWdOSW5uZERtQmZjOXJVX3B3cmxvZEJ1ZDNobGF5X0hWNjJ5UGplTkkyV3g3WG0yUzJSdmpmVjdKU2lhdWhn?oc=5",
+      "source": "新华网",
       "category": "政策",
-      "published": "2026-12-25",
-      "body_snippet": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》 龙岗政府在线",
-      "_query_boost": 30
+      "published": "2026-12-28",
+      "body_snippet": "新华社旗下四大财经媒体看“十五五”开局成绩单｜夯基育链——“六张网”蓄势赋能的投资答卷 新华网",
+      "_query_boost": 0
     },
     {
       "id": "raw-007",
       "title": "智谱AI开源GLM-5.4模型：采用循环Transformer架构，参数规模达7540亿 ｜#AI资讯# #智谱AI# #开源大模型# - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZ29YVVZxbzY3d0FBU3JMb29DZ1hpeFpjRXdHbWlBWE1qRVNrcGQ2N2JKOFAtQkoycXhxXzlIUWkwYldEaTRrdmFjWnNveXJ0Z0xLczZ3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0VGUUQ3U0RhRWh3MnluZVVWUmxZM1F5UGwwNHhDVDRxLTZod1hYWmRnSHlOc3RLQkM2OGszc09ITThYbFVqTVMzdkpTUG15aWg3bHA5MU9tMnlrQmdvTjdQZ2VSR2dHc1dESVZCd000dERfTExaNlVEZklBZ2RldDgyUktucmh0ZzIxVg?oc=5",
       "source": "搜狐网",
       "category": "技术",
       "published": "2026-12-25",
@@ -78,26 +78,44 @@
     },
     {
       "id": "raw-008",
-      "title": "构建安全风险防治体系，中国人工智能法草案提请初次审议 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yc2MzR0QwQWZycnJObkNHWjV3aWUyVVRmX3hqRGUtal9pZFhqM2kwWVk4NFZGLTRfdVN0elptOFV6U3lSQjFJM0dBY2NjNjJqdU4wNmlR?oc=5",
-      "source": "Jiemian.com",
-      "category": "监管",
-      "published": "2026-12-28",
-      "body_snippet": "构建安全风险防治体系，中国人工智能法草案提请初次审议 Jiemian.com",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-009",
-      "title": "Trump to Let China AI Chip Export Bill Become Law Without Signature - TVB",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSXdISWZ1aVZqZC1EVF9SWUZiandwMm1LcmlsWFZmWVozSEp5czBpZ2JQYWZUY1VWdk1jNU94UDVlTmNPMXBEeGtNZHMzQ1p0Z3JOQ2luVDkyaU45dlRwaks3dWdEcnhEOW1HX1EwQnRVdDRyV2ZEaEdNN2VNUHhQRU5QMjFqdVctTWdOWDZxU2V1dw?oc=5",
-      "source": "TVB",
+      "title": "摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LVlrZzBxQ1JNNEgxR0dueFFxcHViRmVQcjlPVUNZXy1WWkR1WU5fNDFxd0NRYWdtcnRrRHAtUnB1ck5rNkIzeGlYUi1NUFQtdFFMZmx3cDdMUVZYSVlIYWFTQkFER3JMSktz?oc=5",
+      "source": "联合早报",
       "category": "海外",
-      "published": "2026-12-28",
-      "body_snippet": "Trump to Let China AI Chip Export Bill Become Law Without Signature TVB",
+      "published": "2026-12-29",
+      "body_snippet": "摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补 联合早报",
       "_query_boost": 0
     },
     {
+      "id": "raw-009",
+      "title": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 - chinafocus.news",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2bURVRUxCRzVEdlFKWFUwS3JYcHkyeV8yT0RPRmlocDRrSGg0djh2Y1Q3RUlXZkNsNFB2RDFtajMxQmd2YkxDOTVFdTdsTHBzTzdXcUt3?oc=5",
+      "source": "chinafocus.news",
+      "category": "海外",
+      "published": "2026-12-24",
+      "body_snippet": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 chinafocus.news",
+      "_query_boost": 25
+    },
+    {
       "id": "raw-010",
+      "title": "上海科技成果“赋权改革”试点 “全部赋权”转化金额超40亿元",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261229/c0c6589d974347fc8c3bb2cdeae9a19f.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-29",
+      "body_snippet": "",
+      "category": "资本"
+    },
+    {
+      "id": "raw-011",
+      "title": "上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》的通知",
+      "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+      "source": "上海市政府-政策文件",
+      "published": "2026-12-29",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-012",
       "title": "美出口管制下英伟达芯片在中国黑市价格翻倍 - 朝鮮日報中文版",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWtud3BHeVNJWDkzbVZyOTdhUlFDZm1ZbzRCbUFfOUxFM0xiOVdoWVNLNGs2a2NNSTN2YlFXSlo1My1NMHo1R1RjcU9zSWxrUkhRNnJsaWlsMHE3T1g5cWRLcDRFcTU0bW40ZFJvM0RLRi1CWWc?oc=5",
       "source": "朝鮮日報中文版",
@@ -107,50 +125,32 @@
       "_query_boost": 0
     },
     {
-      "id": "raw-011",
-      "title": "2026年AI产业链利润分化：上游算力供应商兑现收入，云厂商与大模型公司仍待验证回报 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tdXVId2lxYzN3TVZrX3VFdE5YQXd6enBRT2h2X0hCa1c1ZDBIMUU5RTdfZDZiMllRRlY5ekhfM19WTXVoY3kzZzhQcmxPb2tXLXNqNw?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-28",
-      "body_snippet": "2026年AI产业链利润分化：上游算力供应商兑现收入，云厂商与大模型公司仍待验证回报 虎嗅网",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-012",
-      "title": "赋能青年在消费领域创新创业 中国青年创青春大赛专项赛闭幕会举行",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261228/74bd817eadcd42379d0f07931882d890.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-28",
-      "body_snippet": "",
-      "category": "技术"
-    },
-    {
       "id": "raw-013",
-      "title": "合拍 产业同频跨域联动 静安的节拍对上了",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261228/cc92ed1fec6e47f4a5901bcd7ebe91ad.html",
-      "source": "上海市政府-动态",
-      "published": "2026-12-28",
-      "body_snippet": "",
-      "category": "技术"
+      "title": "清华法学院教授申卫星：为何当下是人工智能立法的关键窗口期 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00dll1RWpQWGRyWW1SNk93TWhNY1JzOU5lZXBlLUd2RTB1TnkxSS1lTzRsb0gzal9FZllPY25DcC15dm5qc2UyRW1SOVpEeXQyazB4TVRUOXJEWHZUWVpneGlsVlNxOUVUd1Axd1FJMzJVckFIdXpXWg?oc=5",
+      "source": "央视网",
+      "category": "监管",
+      "published": "2026-12-29",
+      "body_snippet": "清华法学院教授申卫星：为何当下是人工智能立法的关键窗口期 央视网",
+      "_query_boost": 20
     },
     {
       "id": "raw-014",
-      "title": "上海市人民政府办公厅关于印发《上海市生物制造产业培育发展行动方案》的通知",
-      "url": "https://www.shanghai.gov.cn/nw12344/20261228/cf929d3cccee4aa3a3b4adee7380e99b.html",
-      "source": "上海市政府-政策文件",
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "url": "https://www.qbitai.com/2026/12/519961.html",
+      "source": "量子位",
       "published": "2026-12-28",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-015",
-      "title": "Trump won’t sign China chip-export bill, Axios reports - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE42WXZDbE14ZUlSb3VpdzRGeXdSUWhHS1VzVjllengwWW5VbGFfbFBlOHdMOWxVUThFUzBhdWVULV9WUQ?oc=5",
-      "source": "Digg",
-      "category": "海外",
-      "published": "2026-12-24",
-      "body_snippet": "Trump won’t sign China chip-export bill, Axios reports Digg",
+      "title": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4waHVRMEQ1X2YzNlVUZFUwRGNHWm1TNUJXNEo1em5OS3FlWVVLQXl5SEFYS3NPeUFMYTk2bjM3aVhmbmx3UVJqcDQ3dEx2SzBjNFJTNw?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-28",
+      "body_snippet": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 虎嗅网",
       "_query_boost": 0
     }
   ]

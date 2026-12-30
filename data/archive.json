@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-29T01:41:22.857Z",
+  "updated_at": "2026-12-30T01:11:06.268Z",
   "days": [
+    {
+      "date": "2026-12-30",
+      "mainline": "今日主线：高层定调未来产业与上海“模塑申城”方案落地，算力基建叙事获政策加码；《人工智能法》草案提请人大常委会审议，立法提速使合规窗口收窄。",
+      "signal_summary": {
+        "🏛️": 2,
+        "📜": 3,
+        "⚔️": 1,
+        "💰": 0,
+        "🌏": 1,
+        "🔬": 1
+      },
+      "wind_indicators": {
+        "policy_heat": 4,
+        "competitor_heat": 2,
+        "capital_heat": 2,
+        "overseas_heat": 3,
+        "overall_sentiment": "升温",
+        "summary": "政策端高层定调与地方方案同日落地推高热度，但立法审议与芯片走私调查使监管面双向收紧，整体偏暖中带不确定。"
+      },
+      "ppio_index": {
+        "score": 60,
+        "delta": 3,
+        "components": {
+          "policy_tailwind": 42,
+          "competitive_pressure": -19,
+          "capital_sentiment": 13,
+          "regulatory_risk": -14,
+          "overseas_headwind": -12
+        },
+        "interpretation": "高层未来产业定调与上海方案落地抬升政策顺风，但AI立法提速与芯片跨境调查抵消部分增益，指数小幅上行至60。"
+      },
+      "item_count": {
+        "total": 11,
+        "attend": 6,
+        "silent": 5
+      },
+      "competitor_updates": [
+        "智谱AI：开源GLM-5.4，7540亿参数循环Transformer架构，需更新模型供给与推理算力需求档案",
+        "太初元碁：国产算力支撑低空经济三大技术成果发布，更新国产算力生态合作/替代观察条目",
+        "摩尔线程：创始人称中美AI算力1:7差距靠晶片填补，更新国产算力供给格局判断"
+      ]
+    },
     {
       "date": "2026-12-29",
       "mainline": "《人工智能法》草案提请人大初审、美对华芯片出口管制升格为法律，合规与算力供给双收紧；顶层“三个始终有利于”与现代化产业体系定调仍为算力基建叙事背书。",
@@ -3408,44 +3450,6 @@
           "capital_sentiment": 10,
           "regulatory_risk": 0,
           "overseas_headwind": -4
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 10,
-        "attend": 3,
-        "silent": 7
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-25",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 0,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 1,
-        "🌏": 0,
-        "🔬": 7
-      },
-      "wind_indicators": {
-        "policy_heat": 2,
-        "competitor_heat": 2,
-        "capital_heat": 3,
-        "overseas_heat": 2,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 0,
-          "competitive_pressure": 0,
-          "capital_sentiment": 5,
-          "regulatory_risk": 0,
-          "overseas_headwind": 0
         },
         "interpretation": "规则估算，仅供参考"
       },
