@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T01:08:34.713Z",
+  "generated_at": "2026-12-31T01:42:40.932Z",
   "week": "2026-W53",
   "date_range": {
-    "from": "2026-12-23",
-    "to": "2026-12-30"
+    "from": "2026-12-24",
+    "to": "2026-12-31"
   },
   "fetch_method": "live",
   "item_count": 15,
@@ -20,138 +20,137 @@
     },
     {
       "id": "raw-002",
-      "title": "关于印发《中国（上海）自由贸易试验区临港新片区企业投资项目承诺制改革实施方案》的通知",
-      "url": "https://fgw.sh.gov.cn/fgw_gfxwj/20261229/20dce6b249ff454ab3747a773974da04.html",
+      "title": "上海市发展改革委关于印发《上海市新型电力系统建设“十五五”规划》的通知",
+      "url": "https://fgw.sh.gov.cn/fgw_ny/20261230/3b1d7bb2bea04acaa81d79e972baecb7.html",
       "source": "上海市发改委",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-003",
-      "title": "【文字】《中国（上海）自由贸易试验区临港新片区企业投资项目承诺制改革实施方案》政策解读",
-      "url": "https://fgw.sh.gov.cn/fgw_zcjd/20261229/1834a85690fc4f50b06c0a32e7e45d98.html",
-      "source": "上海市发改委",
-      "published": "2026-12-29",
-      "body_snippet": "",
-      "category": "政策"
+      "title": "人大常委会｜“人工智能综合性立法正当其时”——专家解读人工智能法草案初次提请审议 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4welJ1TjlGcFFoWG5KTzNfVXgybzNXSnpjcUNraU45UlZlYXFPbFZSTmVBZXJKOFMweVVULXd5RkI1ZlNIaWJob1Bna2dELUxJdjNHaHlKT2tvcXhxVWNJV0lXRzc?oc=5",
+      "source": "新京报",
+      "category": "监管",
+      "published": "2026-12-30",
+      "body_snippet": "人大常委会｜“人工智能综合性立法正当其时”——专家解读人工智能法草案初次提请审议 新京报",
+      "_query_boost": 20
     },
     {
       "id": "raw-004",
-      "title": "人工智能法草案提请审议：立法如何提速，哪些问题待厘清？ - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2xneGc0cjFpbmYzejBhNlJsRV9HdmpRRHA5UmMzd0FqSHNKdjZNUTV5amdhUl9FQVR4YUUydFJOR2NseTVhVk1yNjU3OTNqaEYteGlRUGotMHlnT3ZsNkFGSUVJVUVUZEtPWG5PdTE0Uzk2b3dNTGdHYjg0cVJRNzdHRmpicWxL?oc=5",
-      "source": "搜狐网",
-      "category": "监管",
-      "published": "2026-12-29",
-      "body_snippet": "人工智能法草案提请审议：立法如何提速，哪些问题待厘清？ 搜狐网",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-005",
-      "title": "2026年人工智能发展观察：智能体加速研发，算力与治理承压 - 信息化观察网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6V1h3TUs4ZFF3Rk5YZzVkUk8zczhSWGszeGFxRXpMeE1wT0FCRXFjOGtld1Y5T2EzcmVTWC1BejQ4NTVjNGFMcnlZOGdQa2xrSmVaSXZjQjJfZ0N3NmFaUA?oc=5",
-      "source": "信息化观察网",
-      "category": "监管",
-      "published": "2026-12-29",
-      "body_snippet": "2026年人工智能发展观察：智能体加速研发，算力与治理承压 信息化观察网",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-006",
-      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单｜夯基育链——“六张网”蓄势赋能的投资答卷 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkJGQkQ1cGpBZXVOTVVfTU1SQzUtS2Jlb05oQ0JuSnQtN3pRcUQyWVVlLXFDVG9ITWlXa2E5MWlMM3NIYWdOSW5uZERtQmZjOXJVX3B3cmxvZEJ1ZDNobGF5X0hWNjJ5UGplTkkyV3g3WG0yUzJSdmpmVjdKU2lhdWhn?oc=5",
-      "source": "新华网",
-      "category": "政策",
-      "published": "2026-12-28",
-      "body_snippet": "新华社旗下四大财经媒体看“十五五”开局成绩单｜夯基育链——“六张网”蓄势赋能的投资答卷 新华网",
+      "title": "【券商聚焦】招商证券：运营商聚焦算力与Token经营 维持推荐评级-证券之星 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95V3hVa3M4bUJqRkQ2V0JBcEpOSGJxVzhIQ05OaktBYml3MHAxdDFmQ21BRkVFZWxub3RrelQ1UUpVazhQa1RRVnhIMVlJOHdkUF9DSEw5MmltZGVfSEE?oc=5",
+      "source": "证券之星",
+      "category": "技术",
+      "published": "2026-12-30",
+      "body_snippet": "【券商聚焦】招商证券：运营商聚焦算力与Token经营 维持推荐评级-证券之星 证券之星",
       "_query_boost": 0
     },
     {
+      "id": "raw-005",
+      "title": "Options Market Statistics | NVIDIA Pre Market Down 2.81%, Trump Lets China AI Chip Curbs Take Effect - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTnAwWVh6WDZBcWU3TGNqcUJhRkhhcmh5ZWgzOXJSYVQxeDh0UGFtaHlLbnlLc2wtWFNBSFh1YWN5eHc3d2sxTVRRemo2SkltaUlUQ2liWnNyRE5hWGp4dl9jWG1ERWpCUUx5Znl2akwxZUFST1Z3NWRTd3F2V2Y5R2NrUllmdnZBWFhBdUxYbmQ1cURNcUVEVVMxbzBTMVJXekl6V2JWSzhNZ0RSRTF1WW9oMHBKWm4tQmo1a1BNbDgyN0FySVFJc2VHMDRmZEVtNWJrczN4UnBtQlU?oc=5",
+      "source": "Moomoo",
+      "category": "海外",
+      "published": "2026-12-29",
+      "body_snippet": "Options Market Statistics | NVIDIA Pre Market Down 2.81%, Trump Lets China AI Chip Curbs Take Effect Moomoo",
+      "_query_boost": 0
+    },
+    {
+      "id": "raw-006",
+      "title": "算力基建大变局，AI竞赛迎来新拐点？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02d281SlNOVFBsY2dJTU5oQ19DWk54alRFb0U2TTBBMWhjQ2pnVmZlN1VrTlBLSXFCdGd2WnU5VzlHYXF1c1YyTHBacWhTUQ?oc=5",
+      "source": "36Kr",
+      "category": "海外",
+      "published": "2026-12-26",
+      "body_snippet": "算力基建大变局，AI竞赛迎来新拐点？ 36Kr",
+      "_query_boost": 25
+    },
+    {
       "id": "raw-007",
-      "title": "智谱AI开源GLM-5.4模型：采用循环Transformer架构，参数规模达7540亿 ｜#AI资讯# #智谱AI# #开源大模型# - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0VGUUQ3U0RhRWh3MnluZVVWUmxZM1F5UGwwNHhDVDRxLTZod1hYWmRnSHlOc3RLQkM2OGszc09ITThYbFVqTVMzdkpTUG15aWg3bHA5MU9tMnlrQmdvTjdQZ2VSR2dHc1dESVZCd000dERfTExaNlVEZklBZ2RldDgyUktucmh0ZzIxVg?oc=5",
-      "source": "搜狐网",
+      "title": "腾讯科技Hi Tech Day：业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zcTNPdXplRk9DbC1ZclVBeDUxUDBUTWkzWmFnTWg4Uk5KSUtCVEY2WG4tY29JYURScXc0WGFQMHgxUmVoOFhXS2lTS3doTDRIeVZSUw?oc=5",
+      "source": "虎嗅网",
       "category": "技术",
-      "published": "2026-12-25",
-      "body_snippet": "智谱AI开源GLM-5.4模型：采用循环Transformer架构，参数规模达7540亿 ｜#AI资讯# #智谱AI# #开源大模型# 搜狐网",
-      "_query_boost": 20
+      "published": "2026-12-30",
+      "body_snippet": "腾讯科技Hi Tech Day：业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能 虎嗅网",
+      "_query_boost": 0
     },
     {
       "id": "raw-008",
-      "title": "摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3LVlrZzBxQ1JNNEgxR0dueFFxcHViRmVQcjlPVUNZXy1WWkR1WU5fNDFxd0NRYWdtcnRrRHAtUnB1ck5rNkIzeGlYUi1NUFQtdFFMZmx3cDdMUVZYSVlIYWFTQkFER3JMSktz?oc=5",
-      "source": "联合早报",
-      "category": "海外",
-      "published": "2026-12-29",
-      "body_snippet": "摩尔线程创始人：中美AI算力1:7 差距要靠晶片填补 联合早报",
+      "title": "2026年国内半导体融资事件同比增长34.3%，资本向AI算力与设备材料集中 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wb3I1b2dPRUJCOHhhS2xlNW5LQW9IOE1PTlZVMkhfdjUzOTVwRjJxLU5vdzFtc1BKWjBmWDljR1JDOTRvbGRpNDJqZVhHU0w2YlVFTA?oc=5",
+      "source": "虎嗅网",
+      "category": "技术",
+      "published": "2026-12-31",
+      "body_snippet": "2026年国内半导体融资事件同比增长34.3%，资本向AI算力与设备材料集中 虎嗅网",
       "_query_boost": 0
     },
     {
       "id": "raw-009",
-      "title": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 - chinafocus.news",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2bURVRUxCRzVEdlFKWFUwS3JYcHkyeV8yT0RPRmlocDRrSGg0djh2Y1Q3RUlXZkNsNFB2RDFtajMxQmd2YkxDOTVFdTdsTHBzTzdXcUt3?oc=5",
-      "source": "chinafocus.news",
-      "category": "海外",
-      "published": "2026-12-24",
-      "body_snippet": "近400台先进AI服务器流入中国：黄乐家族商业网络与英伟达芯片失控调查 chinafocus.news",
-      "_query_boost": 25
+      "title": "10万亿参数级基模“攀峰”前沿 上海发布深入推进“模塑申城”加快智能经济发展实施方案",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261230/f3e7558b26884ab098a73356287efd63.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-30",
+      "body_snippet": "",
+      "category": "技术"
     },
     {
       "id": "raw-010",
-      "title": "上海科技成果“赋权改革”试点 “全部赋权”转化金额超40亿元",
-      "url": "https://www.shanghai.gov.cn/nw4411/20261229/c0c6589d974347fc8c3bb2cdeae9a19f.html",
+      "title": "向系统构建产业竞争力聚焦 上海科技产业重大工程正发生投向、布局、建设逻辑三个新变化",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261230/2369f3f0949645c4a73d629f53b82690.html",
       "source": "上海市政府-动态",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "body_snippet": "",
-      "category": "资本"
+      "category": "竞品"
     },
     {
       "id": "raw-011",
-      "title": "上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》的通知",
-      "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
-      "source": "上海市政府-政策文件",
-      "published": "2026-12-29",
+      "title": "复利 浦东产业向新 成果密集兑现",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261230/3367d7be4e394b1cbabd205e7221c8f3.html",
+      "source": "上海市政府-动态",
+      "published": "2026-12-30",
       "body_snippet": "",
       "category": "技术"
     },
     {
       "id": "raw-012",
-      "title": "美出口管制下英伟达芯片在中国黑市价格翻倍 - 朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdWtud3BHeVNJWDkzbVZyOTdhUlFDZm1ZbzRCbUFfOUxFM0xiOVdoWVNLNGs2a2NNSTN2YlFXSlo1My1NMHo1R1RjcU9zSWxrUkhRNnJsaWlsMHE3T1g5cWRLcDRFcTU0bW40ZFJvM0RLRi1CWWc?oc=5",
-      "source": "朝鮮日報中文版",
-      "category": "海外",
-      "published": "2026-12-27",
-      "body_snippet": "美出口管制下英伟达芯片在中国黑市价格翻倍 朝鮮日報中文版",
-      "_query_boost": 0
-    },
-    {
-      "id": "raw-013",
-      "title": "清华法学院教授申卫星：为何当下是人工智能立法的关键窗口期 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00dll1RWpQWGRyWW1SNk93TWhNY1JzOU5lZXBlLUd2RTB1TnkxSS1lTzRsb0gzal9FZllPY25DcC15dm5qc2UyRW1SOVpEeXQyazB4TVRUOXJEWHZUWVpneGlsVlNxOUVUd1Axd1FJMzJVckFIdXpXWg?oc=5",
-      "source": "央视网",
-      "category": "监管",
-      "published": "2026-12-29",
-      "body_snippet": "清华法学院教授申卫星：为何当下是人工智能立法的关键窗口期 央视网",
-      "_query_boost": 20
-    },
-    {
-      "id": "raw-014",
-      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-      "url": "https://www.qbitai.com/2026/12/519961.html",
-      "source": "量子位",
-      "published": "2026-12-28",
+      "title": "关于印发《上海张江国家自主创新示范区专项发展资金管理办法》的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html",
+      "source": "上海市科委",
+      "published": "2026-12-30",
       "body_snippet": "",
       "category": "技术"
     },
     {
+      "id": "raw-013",
+      "title": "关于组织申报国家重点研发计划“面向脑健康的脑机接口新技术开发与产业化应用”重点专项2026年度项目的...",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20261230/b4a41054e3a44a26986cf83f646258df.html",
+      "source": "上海市科委",
+      "published": "2026-12-30",
+      "body_snippet": "",
+      "category": "技术"
+    },
+    {
+      "id": "raw-014",
+      "title": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 - 财富号",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa05PRXphbVhDaDNqbVNZWTcxZnZzQUpRc0FFR1BzczFWU1V2dVlvOGdJUXVxNzhGNlcyaUxybkZBVERGemxZOUdMc1JzRXgxX3BMajVOT2dtVWZrdkFiS18yXzRfc0NLU2x0R3RfVS1JQ0U2dW55eXlBcm94S3BXTU5RVm9tUTRRY3BKNWxjWDlEdW9aa0UxbTZkUUxaTG9kb2JHdjU0UU9jZlhjRm5JTkZVeUdiZXEzSHUwX2VPRmRDS3dpaDhDTy0wVFZxNzZpeVBGRl9tWlhtV0plZG93aEgxakxWYndobEVfU096QVFNZ1JaM3Q3dVFjQVhaMkQzbnc?oc=5",
+      "source": "财富号",
+      "category": "竞品",
+      "published": "2026-12-25",
+      "body_snippet": "吞金的算力，停不下的牌局：字节400亿豪赌巴西 财富号",
+      "_query_boost": 20
+    },
+    {
       "id": "raw-015",
-      "title": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4waHVRMEQ1X2YzNlVUZFUwRGNHWm1TNUJXNEo1em5OS3FlWVVLQXl5SEFYS3NPeUFMYTk2bjM3aVhmbmx3UVJqcDQ3dEx2SzBjNFJTNw?oc=5",
-      "source": "虎嗅网",
-      "category": "技术",
-      "published": "2026-12-28",
-      "body_snippet": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 虎嗅网",
-      "_query_boost": 0
+      "title": "山东垂域大模型发展观察 - 昆明信息港",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpNEEzMXQ2UGtISHR0NVpaSFNwSF9yRHNoLUx0TFQ3MjZtQ1RGZDU3YXlyN3lTUzIwRGM0NlNpUDJzeDhnbVZsZy05NEFaN0pvbmJwQk5PZzNDaUlnY2Jwa1JKZw?oc=5",
+      "source": "昆明信息港",
+      "category": "政策",
+      "published": "2026-12-29",
+      "body_snippet": "山东垂域大模型发展观察 昆明信息港",
+      "_query_boost": 45
     }
   ]
 }

@@ -1,0 +1,1936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPIO 产业政策信息流 — 2026-W53</title>
+<link rel="stylesheet" href="reader.css">
+<style>
+  /* ============ Swiss 基座覆盖（覆盖 course.css 的 :root）============
+     瑞士国际主义 + 柠檬黄 #FFD500 单色锚点。
+     --serif 别名到 --sans：一处封死，所有引用 --serif 的组件自动无衬线。 */
+  :root{
+    --paper:#fafaf8; --paper-rgb:250,250,248;
+    --ink:#0a0a0a; --ink-soft:#525252; --ink-mute:#737373;
+    --grey-1:#f0f0ee; --grey-2:#d4d4d2; --grey-3:#737373;
+    --rule:#e0e0e0; --rule-soft:#ececec;
+    --bg:#fafaf8; --bg-soft:#f0f0ee; --bg-code:#f0f0ee;
+    --accent:#FFD500; --accent-rgb:255,213,0; --accent-on:#0a0a0a;
+    --link:#0a0a0a;
+    --sans:"Inter","Helvetica Neue","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei UI",sans-serif;
+    --serif:var(--sans);
+    --mono:"JetBrains Mono","SF Mono","IBM Plex Mono",Menlo,monospace;
+  }
+  body.feed-page,body.archive-page,body.article-page{
+    font-family:var(--sans); background:var(--paper); color:var(--ink);
+    font-feature-settings:"ss01","cv11";
+    -webkit-font-smoothing:antialiased;
+  }
+  /* 全局直角 + 去阴影（瑞士风硬规则，!important 压过内联与 reader.css）*/
+  .feed-page *,.archive-page *,.article-page *{border-radius:0!important; box-shadow:none!important}
+  .feed-page .feed-card:hover{box-shadow:none!important}
+
+  .ppio-signal {
+    margin-top: 0.45rem;
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    background: var(--bg-soft);
+    border-left: 3px solid var(--rule);
+    padding: 0.45rem 0.7rem;
+    border-radius: 0 3px 3px 0;
+  }
+  .ppio-signal summary {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--ink-mute);
+    cursor: pointer;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .ppio-signal summary:hover { color: var(--ink-soft); }
+  .ppio-signal p { margin: 0.25rem 0 0; }
+
+  .ppio-speed-read {
+    margin-top: 4rem;
+    padding-top: 1.6rem;
+    border-top: 2px solid var(--ink);
+  }
+  .speed-read-title {
+    font-family: var(--mono);
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 0 0 1rem;
+    font-weight: 600;
+  }
+  .speed-read-mainline {
+    font-family: var(--sans);
+    font-size: 1.3rem;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 0 0 1.4rem;
+    padding: 1rem 1.2rem;
+    background: var(--grey-1);
+    border-left: 3px solid var(--accent);
+  }
+  .speed-read-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+  }
+  @media (max-width: 640px) {
+    .speed-read-grid { grid-template-columns: 1fr; }
+  }
+  .speed-card {
+    padding: 0.8rem 0.9rem;
+    border-radius: 3px;
+    font-family: var(--sans);
+    font-size: 0.84rem;
+    line-height: 1.55;
+  }
+  .speed-card h4 {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 0.5rem;
+  }
+  .speed-card ul { margin: 0; padding-left: 1.1rem; }
+  .speed-card li { margin-bottom: 0.28rem; color: var(--ink-soft); }
+  .speed-card li:last-child { margin-bottom: 0; }
+  .signal-positive { background: var(--grey-1); border: 1px solid var(--rule); }
+  .signal-positive h4 { color: var(--ink); }
+  .signal-risk { background: var(--accent); border: 1px solid var(--accent); color: var(--accent-on); }
+  .signal-risk h4 { color: var(--accent-on); }
+  .speed-card ul li.muted { color: var(--ink-mute); font-style: italic; list-style: none; }
+  .signal-watch { background: var(--grey-1); border: 1px solid var(--rule); }
+  .signal-watch h4 { color: var(--ink); }
+  .signal-action { background: var(--grey-1); border: 1px solid var(--rule); }
+  .signal-action h4 { color: var(--ink); }
+
+  /* ── Policy Momentum ── */
+  .momentum-section {
+    margin-top: 4rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  .momentum-row {
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.6rem;
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+  }
+  .momentum-thread {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+  }
+  .momentum-arrow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    margin-bottom: 0.4rem;
+  }
+  .momentum-from { color: var(--ink-mute); }
+  .momentum-chevron { color: var(--ink-mute); }
+  .momentum-to { color: var(--ink); font-weight: 600; }
+  .momentum-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.12rem 0.5rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .momentum-interp {
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .momentum-absent {
+    margin-top: 0.8rem;
+    padding: 0.6rem 0.9rem;
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--ink);
+    font-family: var(--sans);
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.5rem;
+    align-items: baseline;
+  }
+  .momentum-absent-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--ink);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    text-transform: uppercase;
+  }
+  .momentum-absent-item {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.12rem 0.45rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+  }
+  .word-cloud-section {
+    margin-top: 4rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  .word-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.8rem;
+    align-items: baseline;
+    padding: 0.8rem 0;
+    line-height: 1.8;
+  }
+  .wc-word {
+    font-family: var(--sans);
+    color: var(--ink);
+    cursor: default;
+    transition: opacity 0.15s, background 0.15s, color 0.15s;
+    white-space: nowrap;
+    padding: 0 0.2rem;
+  }
+  .wc-word:hover { opacity: 1 !important; background: var(--accent); color: var(--accent-on); }
+
+  /* ── Wind indicators ── */
+  .wind-section {
+    margin-top: 4rem;
+    padding: 1.2rem 1.3rem;
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+  }
+  .wind-header { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.5rem; }
+  .wind-header .speed-read-title { margin: 0; }
+  .wind-sentiment {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.15rem 0.55rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .wind-summary {
+    font-family: var(--sans);
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    margin: 0 0 1rem;
+    line-height: 1.55;
+  }
+  .wind-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.6rem;
+  }
+  @media (max-width: 640px) { .wind-grid { grid-template-columns: repeat(2, 1fr); } }
+  .wind-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 0.6rem 0.75rem;
+  }
+  .wind-label { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-mute); letter-spacing: 0.06em; text-transform: uppercase; }
+  .wind-bar { display: flex; gap: 3px; align-items: center; }
+  .heat-dot { width: 8px; height: 8px; }
+  .heat-on { background: var(--ink); }
+  .heat-off { background: var(--grey-2); }
+
+  /* ── Feed cards ── */
+  .feed-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.4rem; }
+  .feed-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 1.1rem 1.3rem 1rem;
+    transition: border-color 0.15s;
+    border-left: 3px solid transparent;
+  }
+  .feed-card:hover { border-color: var(--ink); border-left-color: var(--accent); }
+  .feed-card.is-tab-hidden { display: none; }
+  .card-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.45rem;
+    margin-bottom: 0.55rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--ink-mute);
+  }
+  .card-source { font-weight: 600; color: var(--ink); letter-spacing: 0.02em; }
+  .card-sep { color: var(--rule); }
+  .card-date { color: var(--ink-mute); }
+  .card-cat {
+    padding: 0.12rem 0.5rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+    letter-spacing: 0.02em;
+  }
+  .card-badge--en {
+    padding: 0.12rem 0.45rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    background: var(--ink);
+    color: var(--paper);
+    letter-spacing: 0.04em;
+  }
+  .card-rank { margin-left: auto; color: var(--ink-mute); font-size: 0.68rem; font-family: var(--mono); }
+  .card-title {
+    font-family: var(--sans);
+    font-size: 1.3rem;
+    font-weight: 200;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.6rem;
+    color: var(--ink);
+  }
+  .card-title a { color: inherit; text-decoration: none; }
+  .card-title a:hover { background: var(--accent); color: var(--accent-on); }
+  .card-excerpt {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    margin: 0;
+    font-weight: 300;
+  }
+
+  /* ── Analysis sub-tabs ── */
+  .analysis-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 1.6rem;
+  }
+  .atab {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.55rem 1.1rem;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    background: none;
+    color: var(--ink-mute);
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+    text-transform: uppercase;
+  }
+  .atab:hover { color: var(--ink); }
+  .atab.is-active { color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* ── History table ── */
+  .hist-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.84rem; }
+  .hist-table th { font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-mute); border-bottom: 2px solid var(--ink); padding: 0.45rem 0.55rem; text-align: left; }
+  .hist-table td { padding: 0.5rem 0.55rem; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-soft); }
+  .hist-table tr:hover td { background: var(--grey-1); }
+  .hist-table a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  .hist-table a:hover { background: var(--accent); color: var(--accent-on); }
+  .hist-mainline { max-width: 320px; line-height: 1.4; font-size: 0.8rem; }
+
+  /* ── Trend grid ── */
+  .trend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem; }
+  @media (max-width: 600px) { .trend-grid { grid-template-columns: 1fr; } }
+  .trend-card { background: var(--grey-1); border: 1px solid var(--rule); padding: 0.9rem 1rem; }
+  .trend-card-title { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-mute); letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 0.6rem; }
+  .view-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid var(--ink);
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  .view-tab {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.6rem 1.3rem;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    background: none;
+    color: var(--ink-mute);
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+    text-transform: uppercase;
+  }
+  .view-tab:hover { color: var(--ink); }
+  .view-tab.is-active { color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* ── Analysis panel ── */
+  .analysis-panel { max-width: 860px; margin: 0 auto; padding: 1.5rem; }
+  .analysis-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2.4rem;
+  }
+  @media (max-width: 560px) { .analysis-summary { grid-template-columns: 1fr; } }
+  .ppio-index-card {
+    background: var(--grey-1);
+    border: 1px solid var(--rule);
+    padding: 1.3rem 1.5rem;
+  }
+  .ppio-index-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 0.5rem;
+  }
+  .ppio-index-score {
+    font-family: var(--sans);
+    font-size: min(8vw, 5rem);
+    font-weight: 200;
+    color: var(--ink);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    margin-bottom: 0.4rem;
+  }
+  .ppio-index-delta {
+    font-size: 1.1rem;
+    font-weight: 200;
+    margin-left: 0.5rem;
+  }
+  .ppio-index-interp {
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    font-weight: 300;
+  }
+  .analysis-section {
+    margin-bottom: 2.8rem;
+    padding-bottom: 2.2rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .analysis-section:last-child { border-bottom: none; }
+  .analysis-title {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 0 0 0.35rem;
+  }
+  .analysis-desc {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    color: var(--ink-mute);
+    margin: 0 0 1.2rem;
+    font-weight: 300;
+  }
+  .chart-wrap { position: relative; }
+  .chart-wrap--quadrant { max-width: 540px; margin: 0 auto; }
+  .chart-wrap--bar { max-width: 560px; }
+  .chart-wrap--donut { max-width: 380px; margin: 0 auto; }
+  .quadrant-bg {
+    position: absolute;
+    inset: 32px 8px 32px 48px;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .quadrant-bg .ql {
+    position: absolute;
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.5rem;
+    opacity: 0.85;
+  }
+  .ql-tl { top: 4px; left: 4px; background: var(--ink); color: var(--paper); }
+  .ql-tr { top: 4px; right: 4px; background: var(--grey-2); color: var(--ink); }
+  .ql-bl { bottom: 4px; left: 4px; background: var(--accent); color: var(--accent-on); }
+  .ql-br { bottom: 4px; right: 4px; background: var(--grey-1); color: var(--ink); border: 1px solid var(--rule); }
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.9rem;
+    margin-top: 0.9rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+  }
+  .legend-item { display: flex; align-items: center; gap: 0.35rem; }
+  .legend-dot { width: 10px; height: 10px; flex-shrink: 0; }
+</style>
+</head>
+<body class="feed-page">
+<header class="page-header">
+  <span class="brand">PPIO 产业政策信息流</span>
+  <span class="header-meta">
+    最后更新: <time datetime="2026-W53">2026-W53</time>
+  </span>
+  <nav class="header-nav" aria-label="导航">
+    <a href="manage.html">管理</a>
+    <a href="monthly.html">月报</a>
+    <a href="archive.html">日报存档 →</a>
+  </nav>
+</header>
+
+<!-- 顶层视图切换：今日 / 分析 -->
+<nav class="view-tabs" role="tablist" aria-label="视图切换">
+  <button class="view-tab is-active" data-view="feed" role="tab" aria-selected="true">今日</button>
+  <button class="view-tab" data-view="analysis" role="tab" aria-selected="false">分析</button>
+</nav>
+
+<!-- 今日视图 -->
+<div id="view-feed" class="view-panel">
+<nav class="feed-tabs" role="tablist">
+          <button class="tab is-active" data-tab="all" role="tab" aria-selected="true">
+            全部 <span class="tab-count">10</span>
+          </button>
+          <button class="tab" data-tab="政策" role="tab" aria-selected="false">
+      政策 <span class="tab-count">3</span>
+    </button>
+          <button class="tab" data-tab="竞品" role="tab" aria-selected="false">
+      竞品 <span class="tab-count">2</span>
+    </button>
+          <button class="tab" data-tab="监管" role="tab" aria-selected="false">
+      监管 <span class="tab-count">1</span>
+    </button>
+          <button class="tab" data-tab="资本" role="tab" aria-selected="false">
+      资本 <span class="tab-count">1</span>
+    </button>
+          <button class="tab" data-tab="海外" role="tab" aria-selected="false">
+      海外 <span class="tab-count">2</span>
+    </button>
+          <button class="tab" data-tab="技术" role="tab" aria-selected="false">
+      技术 <span class="tab-count">1</span>
+    </button>
+          <button class="tab" data-tab="治理" role="tab" aria-selected="false">
+      治理 <span class="tab-count">0</span>
+    </button>
+        </nav>
+<main class="feed">
+  <section class="feed-section">
+    <h2 class="date-section" title="2026-W53">2026-W53</h2>
+    <ol class="feed-list">
+      <li class="feed-card" data-deep="true" data-tags="政策">
+        <div class="card-header">
+          <span class="card-source">央视网</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-26</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">政策</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="中央/部委级别的政策文件与部署" aria-label="中央/部委级别的政策文件与部署">🏛️</span></span>
+          <span class="card-rank">#1</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZaVplQTR2UnJneVQ0S3B4bnREMjJWQjBITVVDTXNlemhEZ21RMEsyVkI1QVlRX3NOZG15OThWak1hb0EtZ3FnNHZNbE41YVd5S25mNXl6NDNhT1ZsVkllQkNRdEpBTUZ1ak5IaV95RDFNblFoeTJZaA?oc=5" target="_blank" rel="noopener">习近平总书记关切事｜让未来产业拔节生长 - 央视网</a>
+        </h2>
+        <p class="card-excerpt">央视网发布习近平总书记“关切事”专题，聚焦培育未来产业。报道把未来产业列为“十五五”开局之年（2026年）的产业政策重点，国家层面确定的六大未来产业方向（未来制造、未来信息、未来材料、未来能源、未来空间、未来健康）合计涵盖AI大模型、智能算力、量子科技等前沿领域，并强调以科技创新带动产业创新。
+
+这对PPIO构成顶层战略背书：未来信息与未来能源方向的核心支撑正是算力和电力基础设施，边缘与分布式算力有望被纳入地方未来产业培育清单、算力并网调度和新基建专项支持范围，增强PPIO在港股IPO中“算力基础设施”主线的政策适配度，也为其争取能耗指标和绿电来源提供依据。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>中央最高层为“未来产业”定调，AI与算力基础设施长期政策确定性提高，边缘算力更易进入地方未来产业园区、算力调度试点与用能保障清单；对PPIO这类已形成分布式算力网络的平台，是IPO叙事中的政策资产。</p>
+            <p><strong>🔴 风险信号：</strong>政策资源可能优先流向央企或国家队的超大规模智算中心，独立第三方分布式算力平台在能耗指标、电价优惠和政务订单上处于弱势，被“政策性需求挤出”。</p>
+            <p><strong>↑ 受益方：</strong>国产AI芯片厂商（海光、寒武纪、燧原）、算力调度与推理平台类企业、地方未来产业园区与算力网络运营商、边缘计算节点设备商（边缘服务器、液冷、光模块）</p>
+            <p><strong>↓ 承压方：</strong>缺乏政策背书的区域性中小IDC与纯机柜租赁商、依赖海外GPU的中小算力集成商、没有绿电供给能力的高能耗机房</p>
+          </details>
+      </li>
+      <li class="feed-card" data-deep="true" data-tags="监管">
+        <div class="card-header">
+          <span class="card-source">新京报</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-30</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">监管</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="AI立法、安全审查、合规动向" aria-label="AI立法、安全审查、合规动向">📜</span><span class="signal-chip" data-tip="中央/部委级别的政策文件与部署" aria-label="中央/部委级别的政策文件与部署">🏛️</span></span>
+          <span class="card-rank">#2</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE4welJ1TjlGcFFoWG5KTzNfVXgybzNXSnpjcUNraU45UlZlYXFPbFZSTmVBZXJKOFMweVVULXd5RkI1ZlNIaWJob1Bna2dELUxJdjNHaHlKT2tvcXhxVWNJV0lXRzc?oc=5" target="_blank" rel="noopener">人大常委会｜“人工智能综合性立法正当其时”——专家解读人工智能法草案初次提请审议 - 新京报</a>
+        </h2>
+        <p class="card-excerpt">新京报报道，人工智能法草案首次提请全国人大常委会审议，专家认为“综合性立法正当其时”。这是继2023年七部门《生成式人工智能服务管理暂行办法》之后，中国AI治理首次上升到法律层级，从部门规章走向覆盖数据、算力、模型、应用的全链条立法，预计涉及安全评估、备案、责任划分和跨境流动等条款。
+
+PPIO在香港IPO进程中，这类综合性立法直接关系到合规披露和业务边界：一方面，“持牌、可审计、可追溯”的算力服务更容易获得政企客户信任；另一方面，模型备案、跨境数据流动约束会加大Modelhub海外算力调用和境外模型接入的合规审查成本，需提前把法规适配写进招股书和风控材料。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>AI治理从规章升级为法律，规则透明度提升，合规门槛提高会淘汰一批打擦边球的中小服务商；具备备案、审计、数据隔离能力的算力平台可把“合规算力”作为对政企与出海客户的差异化卖点，也有利于在港股IPO中强化治理叙事。</p>
+            <p><strong>🔴 风险信号：</strong>综合性立法可能强化模型上线备案、训练数据溯源与跨境数据流动审查，PPIO的边缘节点分布与海外算力调度涉及数据出境路径，合规成本与不确定性上升；违规处罚力度可能显著高于现行规章。</p>
+            <p><strong>↑ 受益方：</strong>合规能力强的头部云与智算平台（阿里云、百度智能云、华为云）、AI安全评估与合规咨询机构（信通院生态企业）、法律科技与数据治理服务商、持牌可审计的算力交易平台</p>
+            <p><strong>↓ 承压方：</strong>无备案能力的中小AI应用与套壳API服务商、跨境数据流转依赖度高的算力贸易与模型代理平台、境外模型的灰色接入渠道商</p>
+          </details>
+      </li>
+      <li class="feed-card" data-deep="false" data-tags="竞品">
+        <div class="card-header">
+          <span class="card-source">证券之星</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-30</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">竞品</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="竞争对手的融资、产品、战略变化" aria-label="竞争对手的融资、产品、战略变化">⚔️</span></span>
+          <span class="card-rank">#3</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE95V3hVa3M4bUJqRkQ2V0JBcEpOSGJxVzhIQ05OaktBYml3MHAxdDFmQ21BRkVFZWxub3RrelQ1UUpVazhQa1RRVnhIMVlJOHdkUF9DSEw5MmltZGVfSEE?oc=5" target="_blank" rel="noopener">【券商聚焦】招商证券：运营商聚焦算力与Token经营 维持推荐评级-证券之星 - 证券之星</a>
+        </h2>
+        <p class="card-excerpt">招商证券发布券商研报，维持三大运营商板块推荐评级，核心逻辑是运营商正从卖带宽管道转向“算力加Token”经营：算力资源按需售卖、推理Token按量计费成为新的收入结构，是电信运营商资本开支第二增长曲线。
+
+对PPIO而言，这是间接竞品在商业模式上的对标验证，但也意味着竞争加剧：三大运营商手握网络、政务客户和电力能耗指标，若以集采和低价Token抢占推理市场，将直接压低第三方边缘云的推理单价，PPIO需强化在低时延边缘场景和异构算力调度上的差异化。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>运营商亲自推动“算力加Token”计费，等同为按量付费的推理经济做市场教育，边缘推理需求外溢到第三方节点；运营商庞大算力投入也会带来跨网、跨地域的边缘补充需求。</p>
+            <p><strong>🔴 风险信号：</strong>三大运营商以政务客户资源、网络骨干和能耗指标优势切入推理算力，通过规模化集采压低单价，对第三方云形成定价压制；招商证券的推荐评级也会引导资本流向运营商而非独立算力平台。</p>
+            <p><strong>↑ 受益方：</strong>三大运营商（中国移动、中国电信、中国联通）及其算力供应链上的服务器与光模块厂商（中际旭创、紫光股份、浪潮信息）、运营商生态内的推理优化软件商</p>
+            <p><strong>↓ 承压方：</strong>第三方云与IDC服务商（优刻得、首都在线、七牛云）、独立算力租赁与GPU集群运营商、没有网络资源的中小推理API服务商</p>
+          </details>
+      </li>
+      <li class="feed-card" data-deep="false" data-tags="海外">
+        <div class="card-header">
+          <span class="card-source">Moomoo</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-29</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">海外</span>
+          <span class="card-badge card-badge--en">EN</span>
+          <span class="signal-chips"><span class="signal-chip" data-tip="美国/欧盟AI监管与政策动向" aria-label="美国/欧盟AI监管与政策动向">🌏</span><span class="signal-chip" data-tip="AI立法、安全审查、合规动向" aria-label="AI立法、安全审查、合规动向">📜</span></span>
+          <span class="card-rank">#4</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTnAwWVh6WDZBcWU3TGNqcUJhRkhhcmh5ZWgzOXJSYVQxeDh0UGFtaHlLbnlLc2wtWFNBSFh1YWN5eHc3d2sxTVRRemo2SkltaUlUQ2liWnNyRE5hWGp4dl9jWG1ERWpCUUx5Znl2akwxZUFST1Z3NWRTd3F2V2Y5R2NrUllmdnZBWFhBdUxYbmQ1cURNcUVEVVMxbzBTMVJXekl6V2JWSzhNZ0RSRTF1WW9oMHBKWm4tQmo1a1BNbDgyN0FySVFJc2VHMDRmZEVtNWJrczN4UnBtQlU?oc=5" target="_blank" rel="noopener">Options Market Statistics | NVIDIA Pre Market Down 2.81%, Trump Lets China AI Chip Curbs Take Effect - Moomoo</a>
+        </h2>
+        <p class="card-excerpt">Moomoo报道，特朗普方面放行并让针对中国的AI芯片出口管制生效，NVIDIA盘前下跌2.81%。市场把这一动作解读为对华高端AI芯片供给的进一步收紧，英伟达中国业务收入预期承压，同时中国算力供给缺口与国产替代紧迫性同步上升。
+
+对PPIO而言，这既是供应链风险，也是业务窗口：其边缘节点若依赖海外高端卡，扩容节奏与客户推理成本会受影响；但高端卡稀缺会抬高存量算力租金，国产推理卡的适配与异构调度能力反而成为PPIO分布式算力池的差异化优势，并给Modelhub海外算力调度带来对比价值。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>高端GPU稀缺性提升存量算力价值与租赁单价；管制压力转化为国产推理卡的部署动力，PPIO的异构资源调度和国产适配能力可形成差异化，边缘侧低算力密度推理场景相对不受高端卡限制。</p>
+            <p><strong>🔴 风险信号：</strong>海外先进芯片获取受阻，边缘节点GPU扩容与海外节点供货周期承压；客户推理成本上升可能推迟项目落地节奏，同时对美技术敏感客户更趋谨慎，影响Modelhub海外算力调用的需求弹性。</p>
+            <p><strong>↑ 受益方：</strong>国产AI芯片厂商（寒武纪、海光、燧原、摩尔线程）、国产服务器与推理优化软件栈企业、存量GPU算力持有与租赁方</p>
+            <p><strong>↓ 承压方：</strong>依赖英伟达渠道的算力集成与租赁商、海外云及GPU代理渠道、以大规模训练为主业、需要海外高端卡集群的算力服务商</p>
+          </details>
+      </li>
+      <li class="feed-card" data-deep="true" data-tags="政策">
+        <div class="card-header">
+          <span class="card-source">上海市政府-动态</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-30</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">政策</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="中央/部委级别的政策文件与部署" aria-label="中央/部委级别的政策文件与部署">🏛️</span></span>
+          <span class="card-rank">#5</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.shanghai.gov.cn/nw4411/20261230/f3e7558b26884ab098a73356287efd63.html" target="_blank" rel="noopener">10万亿参数级基模“攀峰”前沿 上海发布深入推进“模塑申城”加快智能经济发展实施方案</a>
+        </h2>
+        <p class="card-excerpt">上海市政府12月30日发布深入推进“模塑申城”加快智能经济发展实施方案，明确向10万亿参数级基础大模型前沿布局，围绕“模塑申城”工程打通大模型研发、训练到推理应用的全链条，配套模速空间、语料供给与算力调度等要素保障。这是继AI服务贸易与出海政策之后，上海在智能经济层面推出的又一份顶层方案，组织逻辑指向“模型—算力—应用”一体化。
+对PPIO而言，方案把模型参数规模与推理应用同时推上新量级，直接放大分布式推理算力需求，与PPIO边缘云+Modelhub海外算力的叙事高度契合；上海同时是潜在客户池与政策背书来源，有利于港股IPO阶段的政策确定性与订单落地。需注意方案同步强化模型备案、安全评估与算力纳管，PPIO须在合规与资源调度层面同步对齐，避免成为被监管加压的一环。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>上海以市级实施方案明确支持“模塑申城”大模型生态与算力要素供给，分布式推理与算力调度平台的合规地位被政策确认；PPIO可借上海政策背书争取智算中心、模速空间生态及出海企业的推理算力订单，强化港股IPO的政策确定性叙事。</p>
+            <p><strong>🔴 风险信号：</strong>方案强化模型备案、安全评估与算力统筹纳管，边缘节点分散接入可能面临资源登记、数据出境与调度合规审查；若政策倾向由国资平台统一纳管算力，市场化边缘算力供应商的接入门槛将上升。</p>
+            <p><strong>↑ 受益方：</strong>国产推理芯片与加速卡厂商（沐曦、寒武纪、海光）、上海本地大模型企业（阶跃星辰、智谱、商汤）、模型推理与算力调度服务商、AI应用与行业智能体开发企业。</p>
+            <p><strong>↓ 承压方：</strong>依赖海外高端GPU的算力集成商、未完成模型备案的中小模型服务商、无合规纳管能力的灰色算力转售商、传统IDC与自建集群厂商。</p>
+          </details>
+      </li>
+      <li class="feed-card" data-deep="true" data-tags="政策">
+        <div class="card-header">
+          <span class="card-source">上海市政府-动态</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-30</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">政策</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="中央/部委级别的政策文件与部署" aria-label="中央/部委级别的政策文件与部署">🏛️</span></span>
+          <span class="card-rank">#6</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://www.shanghai.gov.cn/nw4411/20261230/2369f3f0949645c4a73d629f53b82690.html" target="_blank" rel="noopener">向系统构建产业竞争力聚焦 上海科技产业重大工程正发生投向、布局、建设逻辑三个新变化</a>
+        </h2>
+        <p class="card-excerpt">上海市政府12月30日刊文指出，本地科技产业重大工程正沿着投向、布局、建设逻辑三个维度发生系统性变化：投向由单点补贴转向系统构建产业竞争力，布局由分散项目转向集群化承载，建设逻辑由政府主导转向政府与市场协同。这三点调整意味着上海AI与算力类重大工程的立项标准、资金结构与场景开放方式将同步改写，供应商竞争门槛从“拿项目”转向“进体系”。
+对PPIO而言，该导向既打开上海算力枢纽、智算中心与推理基础设施的参与窗口，也提高了入围门槛——需以可被系统集成的算力组件身份进入，而非单点交付。结合香港IPO进程，政策资源向体系化集中有利于PPIO在长三角沉淀示范案例与可复制订单；但重大工程多由大型国企与传统云厂商主导，边缘算力供应商在总包分层中易被压到低毛利位置，需提前锁定标准与接口话语权。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>上海科技重大工程从单点补贴转向体系化产业竞争力构建，为边缘/分布式算力作为“可集成算力组件”进入智算中心、推理基础设施与行业智能体场景提供制度化入口，有利于PPIO在长三角形成政府侧标杆案例并支撑IPO业务叙事。</p>
+            <p><strong>🔴 风险信号：</strong>工程主导权向国资平台与综合集成商集中，边缘算力供应商议价能力下降、易被压至低毛利分包层；投向强调产业竞争力指标（上架率、利用率、本地产业带动），PPIO需承受更高的交付与考核压力。</p>
+            <p><strong>↑ 受益方：</strong>国产算力芯片与服务器厂商（海光、寒武纪、华为昇腾生态伙伴）、系统集成与总包型国资科技企业、智算中心运营商、AI推理与行业模型应用企业。</p>
+            <p><strong>↓ 承压方：</strong>单点交付型中小算力集成商、缺乏体系接口能力的边缘节点运营商、传统自建IDC厂商、依赖零散政府补贴的轻资产算力转售商。</p>
+          </details>
+      </li>
+      <li class="feed-card" data-deep="true" data-tags="竞品">
+        <div class="card-header">
+          <span class="card-source">财富号</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-25</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">竞品</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="竞争对手的融资、产品、战略变化" aria-label="竞争对手的融资、产品、战略变化">⚔️</span><span class="signal-chip" data-tip="行业融资事件、估值变化、IPO动态" aria-label="行业融资事件、估值变化、IPO动态">💰</span></span>
+          <span class="card-rank">#7</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxPa05PRXphbVhDaDNqbVNZWTcxZnZzQUpRc0FFR1BzczFWU1V2dVlvOGdJUXVxNzhGNlcyaUxybkZBVERGemxZOUdMc1JzRXgxX3BMajVOT2dtVWZrdkFiS18yXzRfc0NLU2x0R3RfVS1JQ0U2dW55eXlBcm94S3BXTU5RVm9tUTRRY3BKNWxjWDlEdW9aa0UxbTZkUUxaTG9kb2JHdjU0UU9jZlhjRm5JTkZVeUdiZXEzSHUwX2VPRmRDS3dpaDhDTy0wVFZxNzZpeVBGRl9tWlhtV0plZG93aEgxakxWYndobEVfU096QVFNZ1JaM3Q3dVFjQVhaMkQzbnc?oc=5" target="_blank" rel="noopener">吞金的算力，停不下的牌局：字节400亿豪赌巴西 - 财富号</a>
+        </h2>
+        <p class="card-excerpt">财富号12月25日刊文关注字节跳动在巴西的算力布局，标题提及400亿规模的投资押注，反映头部互联网企业海外算力基础设施扩张动向。由于现有内容仅包含标题，投资币种、建设规模、资金来源、投产时间及业务用途均有待核实，尚不能认定为已落实的资本开支。
+
+对PPIO而言，若字节持续加码巴西算力基础设施，可能加剧拉美地区算力资源、网络节点及企业客户竞争，同时验证海外本地化算力需求。PPIO可通过轻资产分布式调度、异构算力聚合及Modelhub跨区域推理服务形成差异化，并在港股IPO叙事中突出相较大型自建数据中心的资本效率优势，重点跟踪字节是否向第三方开放当地算力。</p>
+        <details class="ppio-signal">
+            <summary>PPIO 信号</summary>
+            <p><strong>🟢 利好信号：</strong>头部企业海外算力布局有望验证拉美市场需求，为分布式算力聚合及本地化推理服务创造机会。</p>
+            <p><strong>🔴 风险信号：</strong>字节若将海外自建算力商业化，可能凭借规模和成本优势挤压PPIO海外业务定价空间。</p>
+            <p><strong>↑ 受益方：</strong>海外数据中心运营商（如Ascenty、Scala Data Centers）、服务器供应商、跨境网络服务商及当地电力供应商。</p>
+            <p><strong>↓ 承压方：</strong>海外独立GPU云服务商（如Vast.ai、RunPod）、分布式算力平台及缺乏规模采购优势的区域云厂商。</p>
+          </details>
+      </li>
+    </ol>
+  </section>
+
+  
+  <section class="feed-section">
+    <h2 class="date-section" title="简报">简报 (lane:silent)</h2>
+    <ol class="feed-list">
+      <li class="feed-card" data-deep="false" data-tags="海外">
+        <div class="card-header">
+          <span class="card-source">36Kr</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-26</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">海外</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="美国/欧盟AI监管与政策动向" aria-label="美国/欧盟AI监管与政策动向">🌏</span><span class="signal-chip" data-tip="模型能力跃迁、基础设施突破" aria-label="模型能力跃迁、基础设施突破">🔬</span></span>
+          <span class="card-rank">#8</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE02d281SlNOVFBsY2dJTU5oQ19DWk54alRFb0U2TTBBMWhjQ2pnVmZlN1VrTlBLSXFCdGd2WnU5VzlHYXF1c1YyTHBacWhTUQ?oc=5" target="_blank" rel="noopener">算力基建大变局，AI竞赛迎来新拐点？ - 36Kr</a>
+        </h2>
+        <p class="card-excerpt">36Kr讨论算力基建格局变化与AI竞赛拐点，聚焦超大规模数据中心的资本开支节奏与利用率分化。属海外/行业评述，未含具体政策文本或竞品实质动作，与PPIO边缘分布式算力叙事仅间接相关。</p>
+        
+      </li>
+      <li class="feed-card" data-deep="false" data-tags="技术">
+        <div class="card-header">
+          <span class="card-source">虎嗅网</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-30</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">技术</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="模型能力跃迁、基础设施突破" aria-label="模型能力跃迁、基础设施突破">🔬</span></span>
+          <span class="card-rank">#9</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zcTNPdXplRk9DbC1ZclVBeDUxUDBUTWkzWmFnTWg4Uk5KSUtCVEY2WG4tY29JYURScXc0WGFQMHgxUmVoOFhXS2lTS3doTDRIeVZSUw?oc=5" target="_blank" rel="noopener">腾讯科技Hi Tech Day：业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能 - 虎嗅网</a>
+        </h2>
+        <p class="card-excerpt">腾讯科技Hi Tech Day上业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能。属会议观点汇总，缺乏具体产品、融资或政策落点，暂作感知层留存。</p>
+        
+      </li>
+      <li class="feed-card" data-deep="false" data-tags="资本">
+        <div class="card-header">
+          <span class="card-source">虎嗅网</span>
+          <span class="card-sep">·</span>
+          <time class="card-date">2026-12-31</time>
+          <span class="card-sep">·</span>
+          <span class="card-cat">资本</span>
+          
+          <span class="signal-chips"><span class="signal-chip" data-tip="行业融资事件、估值变化、IPO动态" aria-label="行业融资事件、估值变化、IPO动态">💰</span></span>
+          <span class="card-rank">#10</span>
+        </div>
+        <h2 class="card-title">
+          <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wb3I1b2dPRUJCOHhhS2xlNW5LQW9IOE1PTlZVMkhfdjUzOTVwRjJxLU5vdzFtc1BKWjBmWDljR1JDOTRvbGRpNDJqZVhHU0w2YlVFTA?oc=5" target="_blank" rel="noopener">2026年国内半导体融资事件同比增长34.3%，资本向AI算力与设备材料集中 - 虎嗅网</a>
+        </h2>
+        <p class="card-excerpt">2026年国内半导体融资事件同比增长34.3%，资本明显向AI算力与设备材料集中。属行业统计口径，未涉及边缘/分布式算力赛道的具体融资事件，作资本风向感知记录。</p>
+        
+      </li>
+    </ol>
+  </section>
+
+  <section class="wind-section">
+  <div class="wind-header">
+    <h2 class="speed-read-title">本周风向</h2>
+    <span class="wind-sentiment" style="background:#FFD500;color:#0a0a0a">升温</span>
+  </div>
+  <p class="wind-summary">政策面一日四信号（高层+立法+上海两条）显著升温，产业空间叙事强化但合规门槛同步抬高；竞争侧运营商入场与字节海外扩产形成中期挤压，整体偏暖中带压。</p>
+  <div class="wind-grid">
+    <div class="wind-item">
+      <span class="wind-label">政策热度</span>
+      <span class="wind-bar"><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span></span>
+    </div>
+    <div class="wind-item">
+      <span class="wind-label">竞品动态</span>
+      <span class="wind-bar"><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-off"></span><span class="heat-dot heat-off"></span></span>
+    </div>
+    <div class="wind-item">
+      <span class="wind-label">资本活跃</span>
+      <span class="wind-bar"><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-off"></span><span class="heat-dot heat-off"></span><span class="heat-dot heat-off"></span></span>
+    </div>
+    <div class="wind-item">
+      <span class="wind-label">海外监管</span>
+      <span class="wind-bar"><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-on"></span><span class="heat-dot heat-off"></span><span class="heat-dot heat-off"></span></span>
+    </div>
+  </div>
+</section>
+  <section class="ppio-speed-read">
+    <h2 class="speed-read-title">PPIO 信号速读</h2>
+    <p class="speed-read-mainline"><strong>今日主线：</strong>高层与上海同日均加码未来产业与算力基建，AI综合立法首次升到法律层级；运营商转向“算力+Token”经营、字节海外400亿扩产，利好叙事与合规压力同时抬高。</p>
+    <div class="speed-read-grid">
+      <div class="speed-card signal-positive">
+        <h4>🟢 利好信号</h4>
+        <ul><li>【高层信号】习近平总书记“关切事”专题将未来产业列为“十五五”开局产业政策重点，六大方向中未来信息/未来能源与算力基础设施直接相关，PPIO“算力网=新基建”叙事获最高层背书</li><li>上海“模塑申城”方案明确向10万亿参数级基模前沿布局，打通训练到推理全链条并配套算力、语料、模速空间，推理侧分布式算力需求确定性提升</li><li>特朗普方面放行对华AI芯片管制生效、NVIDIA盘前跌2.81%，高端GPU供给进一步收紧，国产化与分布式闲置算力替代窗口打开</li></ul>
+      </div>
+      <div class="speed-card signal-risk">
+        <h4>🔴 风险信号</h4>
+        <ul><li>人工智能法草案首次提请全国人大常委会审议，AI治理从部门规章升至法律层级，合规义务法制化，叠加VIE/境外上市备案口径不确定，红筹架构审核窗口收窄</li><li>招商证券研报指向运营商从卖带宽转向“算力+Token”按量计费，运营商凭牌照、机房与政企客户直接下沉推理计费，与PPIO平台业务正面重叠</li><li>字节400亿级巴西算力押注显示头部客户自建与外扩加速，头部自给率上升将压缩第三方算力平台的溢出订单空间</li></ul>
+      </div>
+    </div>
+  </section>
+  <section class="momentum-section">
+  <h2 class="speed-read-title">政策动能追踪</h2>
+  <div class="momentum-row">
+      <div class="momentum-thread">人工智能综合立法</div>
+      <div class="momentum-arrow">
+        <span class="momentum-from">2023年七部门《生成式人工智能服务管理暂行办法》（部门规章层级）</span>
+        <span class="momentum-chevron">→</span>
+        <span class="momentum-to">人工智能法草案首次提请全国人大常委会初次审议</span>
+        <span class="momentum-badge" style="background:#FFD500;color:#0a0a0a">升级</span>
+      </div>
+      <div class="momentum-interp">AI治理升至法律层级，备案与合规义务法制化，VIE架构审查口径不确定性上升</div>
+    </div><div class="momentum-row">
+      <div class="momentum-thread">未来产业与算力基建</div>
+      <div class="momentum-arrow">
+        <span class="momentum-from">十五五规划建议部署未来产业方向</span>
+        <span class="momentum-chevron">→</span>
+        <span class="momentum-to">总书记“关切事”专题定调 + 上海“模塑申城”实施方案（10万亿参数级基模）</span>
+        <span class="momentum-badge" style="background:#FFD500;color:#0a0a0a">升级</span>
+      </div>
+      <div class="momentum-interp">中央定调叠加地方实施细则，训练+推理算力采购扩容，算力网基建叙事获双背书</div>
+    </div>
+  <div class="momentum-absent">
+        <span class="momentum-absent-label">预期未见：</span>
+        <span class="momentum-absent-item">人工智能法草案对应的配套算力/数据合规细则或征求意见稿</span><span class="momentum-absent-item">内地企业境外上市（含VIE架构）备案最新口径或港股IPO审核指引更新</span><span class="momentum-absent-item">国家算力网/算力互联互通类新一批部委级政策文件</span><span class="momentum-absent-item">无问芯穹等AI Infra竞品的后续融资或产品定位变动</span>
+      </div>
+</section>
+  <section class="word-cloud-section">
+  <h2 class="speed-read-title">本周高频词</h2>
+  <div class="word-cloud">
+    <span class="wc-word" style="font-size:2.00rem;opacity:1.00" title="IPO: 5次">IPO</span>
+    <span class="wc-word" style="font-size:1.58rem;opacity:0.83" title="分布式算力: 4次">分布式算力</span>
+    <span class="wc-word" style="font-size:1.17rem;opacity:0.67" title="大模型: 3次">大模型</span>
+    <span class="wc-word" style="font-size:1.17rem;opacity:0.67" title="算力调度: 3次">算力调度</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="算力基础设施: 2次">算力基础设施</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="香港IPO: 2次">香港IPO</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="算力: 2次">算力</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="边缘云: 2次">边缘云</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="证券之星: 2次">证券之星</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="腾讯科技Hi: 2次">腾讯科技Hi</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="虎嗅网: 2次">虎嗅网</span>
+    <span class="wc-word" style="font-size:0.75rem;opacity:0.50" title="布局: 2次">布局</span>
+  </div>
+</section>
+
+  <div class="feed-end">
+    <a href="archive.html">浏览往期日报 →</a>
+  </div>
+</main>
+</div>
+
+<!-- 分析视图 -->
+<div id="view-analysis" class="view-panel" style="display:none">
+  <main class="feed analysis-panel">
+
+  <!-- 分析子 tab -->
+  <nav class="analysis-tabs" role="tablist">
+    <button class="atab is-active" data-atab="today" role="tab">今日分析</button>
+    <button class="atab" data-atab="trend" role="tab">30天趋势</button>
+    <button class="atab" data-atab="history" role="tab">历史存档</button>
+  </nav>
+
+  <!-- 今日分析 -->
+  <div class="atab-panel" id="atab-today">
+    <div class="analysis-summary">
+      <div class="ppio-index-card">
+        <div class="ppio-index-label">PPIO 战略环境指数</div>
+        <div class="ppio-index-score">63<span class="ppio-index-delta" style="color:#0a0a0a">+3</span></div>
+        <div class="ppio-index-interp">高层定调+上海方案+芯片管制三重推升算力需求与国产替代叙事，但AI立法升格与运营商入场抵消部分增益，指数小幅上行3点。</div>
+      </div>
+      <div class="ppio-index-card">
+        <div class="ppio-index-label">今日整体风向</div>
+        <div class="ppio-index-score" style="color:#0a0a0a">升温</div>
+        <div class="ppio-index-interp">政策面一日四信号（高层+立法+上海两条）显著升温，产业空间叙事强化但合规门槛同步抬高；竞争侧运营商入场与字节海外扩产形成中期挤压，整体偏暖中带压。</div>
+      </div>
+    </div>
+    <section class="analysis-section">
+      <h2 class="analysis-title">机会-威胁象限图</h2>
+      <p class="analysis-desc">点大小 = 重要程度 · 颜色 = 新闻类别 · 悬停查看详情</p>
+      <div class="chart-wrap chart-wrap--quadrant">
+        <div class="quadrant-bg">
+          <span class="ql ql-tl">⚠ 险境</span>
+          <span class="ql ql-tr">🔴 红海</span>
+          <span class="ql ql-bl">🌱 机遇</span>
+          <span class="ql ql-br">🟢 蓝海</span>
+        </div>
+        <canvas id="chart-quadrant"></canvas>
+      </div>
+      <div class="chart-legend" id="quadrant-legend"></div>
+    </section>
+    <section class="analysis-section">
+      <h2 class="analysis-title">PPIO 指数成分分解</h2>
+      <p class="analysis-desc">各因子对今日综合指数的贡献（绿=正向，红=负向）</p>
+      <div class="chart-wrap chart-wrap--bar"><canvas id="chart-index"></canvas></div>
+    </section>
+    <section class="analysis-section">
+      <h2 class="analysis-title">今日 Attend 信号分布</h2>
+      <p class="analysis-desc">深度处理条目按类别分布</p>
+      <div class="chart-wrap chart-wrap--donut"><canvas id="chart-signals"></canvas></div>
+    </section>
+  </div>
+
+  <!-- 30天趋势 -->
+  <div class="atab-panel" id="atab-trend" style="display:none">
+    
+    <div class="trend-grid">
+      <div class="trend-card">
+        <p class="trend-card-title">PPIO 战略环境指数</p>
+        <div style="height:160px"><canvas id="chart-trend-index"></canvas></div>
+      </div>
+      <div class="trend-card">
+        <p class="trend-card-title">每日 Attend 条数</p>
+        <div style="height:160px"><canvas id="chart-trend-attend"></canvas></div>
+      </div>
+      <div class="trend-card">
+        <p class="trend-card-title">政策热度</p>
+        <div style="height:160px"><canvas id="chart-trend-policy"></canvas></div>
+      </div>
+      <div class="trend-card">
+        <p class="trend-card-title">竞争热度</p>
+        <div style="height:160px"><canvas id="chart-trend-compete"></canvas></div>
+      </div>
+    </div>
+    <script id="trend-data" type="application/json">{"dates":["11-27","11-28","11-29","11-30","12-02","12-03","12-04","12-05","12-06","12-07","12-08","12-09","12-11","12-12","12-13","12-14","12-16","12-17","12-18","12-21","12-22","12-23","12-24","12-25","12-26","12-27","12-28","12-29","12-30","12-31"],"attend":[3,3,3,6,3,5,4,5,4,5,3,3,3,4,3,3,3,7,6,4,5,9,4,6,5,3,5,7,6,7],"index":[55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,58,59,62,58,52,54,58,55,55,60,57,60,63],"policy":[2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,2,2,4,2,5,5,5,4,5,2,2,4,5,4,5],"compete":[2,2,3,4,2,3,2,3,3,2,2,2,2,3,3,3,2,4,4,3,2,4,3,4,2,2,4,3,2,3]}</script>
+  </div>
+
+  <!-- 历史存档 -->
+  <div class="atab-panel" id="atab-history" style="display:none">
+    <p style="font-family:var(--sans);font-size:0.82rem;color:var(--ink-mute);margin:0 0 1rem">共 90 天记录</p>
+    <div style="overflow-x:auto">
+      <table class="hist-table">
+        <thead><tr>
+          <th>日期</th><th>当日主线</th><th>信号</th><th>深度/总</th><th>指数</th><th>风向</th>
+        </tr></thead>
+        <tbody><tr>
+      <td><a href="reports/2026-12-31.html" target="_blank">2026-12-31</a></td>
+      <td class="hist-mainline">高层与上海同日均加码未来产业与算力基建，AI综合立法首次升到法律层级；运营商转向“算力+Token”经营、字节海外400亿扩产，利好叙事与合规压力同时抬高。</td>
+      <td style="white-space:nowrap">🏛️×4 📜×2 ⚔️×2 💰×1 🌏×1</td>
+      <td>7/10</td>
+      <td>63<span style="color:#0a0a0a;font-size:0.75rem">+3</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-30.html" target="_blank">2026-12-30</a></td>
+      <td class="hist-mainline">今日主线：高层定调未来产业与上海“模塑申城”方案落地，算力基建叙事获政策加码；《人工智能法》草案提请人大常委会审议，立法提速使合规窗口收窄。</td>
+      <td style="white-space:nowrap">🏛️×2 📜×3 ⚔️×1 🌏×1 🔬×1</td>
+      <td>6/11</td>
+      <td>60<span style="color:#0a0a0a;font-size:0.75rem">+3</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-29.html" target="_blank">2026-12-29</a></td>
+      <td class="hist-mainline">《人工智能法》草案提请人大初审、美对华芯片出口管制升格为法律，合规与算力供给双收紧；顶层“三个始终有利于”与现代化产业体系定调仍为算力基建叙事背书。</td>
+      <td style="white-space:nowrap">🏛️×3 📜×2 ⚔️×2 💰×1 🌏×2 🔬×1</td>
+      <td>7/10</td>
+      <td>57<span style="color:#FFD500;font-size:0.75rem">-3</span></td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">观望</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-28.html" target="_blank">2026-12-28</a></td>
+      <td class="hist-mainline">最高层以三个“始终有利于”为AI定调、上海加码算力要素供给，政策端升温；但字节400亿出海与华为省级生态巡展抬高基建竞争门槛，PPIO须守住边缘云差异化。</td>
+      <td style="white-space:nowrap">🏛️×2 📜×1 ⚔️×2 💰×1 🌏×4 🔬×2</td>
+      <td>5/12</td>
+      <td>60<span style="color:#0a0a0a;font-size:0.75rem">+5</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-27.html" target="_blank">2026-12-27</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🔬×4</td>
+      <td>3/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-26.html" target="_blank">2026-12-26</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 🌏×1 🔬×2</td>
+      <td>5/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-25.html" target="_blank">2026-12-25</a></td>
+      <td class="hist-mainline">高层定调AI发展，上海OPC政策打开Sandbox获客新空间；英伟达供货争议叠加AI立法预期，港股IPO合规压力仍在。</td>
+      <td style="white-space:nowrap">🏛️×2 📜×2 ⚔️×2 💰×1 🌏×2 🔬×1</td>
+      <td>6/11</td>
+      <td>58<span style="color:#0a0a0a;font-size:0.75rem">+4</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-24.html" target="_blank">2026-12-24</a></td>
+      <td class="hist-mainline">今日主线：高层明确AI发展方向，上海出台创新创业扶持政策；华为加码江苏算力生态，GLM-5.4开源抬高推理基础设施门槛。</td>
+      <td style="white-space:nowrap">🏛️×2 ⚔️×2 🔬×1</td>
+      <td>4/10</td>
+      <td>54<span style="color:#0a0a0a;font-size:0.75rem">+2</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">活跃</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-23.html" target="_blank">2026-12-23</a></td>
+      <td class="hist-mainline">算力网建设与地方补贴扩围强化PPIO基建叙事，但人工智能立法提速、美国芯片管制升级及竞品合规能力进阶形成三重压力。</td>
+      <td style="white-space:nowrap">🏛️×4 📜×4 ⚔️×3 🌏×3 🔬×2</td>
+      <td>9/11</td>
+      <td>52<span style="color:#FFD500;font-size:0.75rem">-6</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-22.html" target="_blank">2026-12-22</a></td>
+      <td class="hist-mainline">算力网建设与算力券扩围利好PPIO基建及服务叙事，但人工智能法审议临近，叠加美国芯片出口合规风险，港股IPO需前置监管评估。</td>
+      <td style="white-space:nowrap">🏛️×4 📜×2 🌏×1 🔬×1</td>
+      <td>5/8</td>
+      <td>58<span style="color:#FFD500;font-size:0.75rem">-4</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-21.html" target="_blank">2026-12-21</a></td>
+      <td class="hist-mainline">今日主线：高层定调AI发展与安全并重，上海推进全国算力网枢纽建设，利好PPIO分布式算力叙事；跨境算力监管风险同步升温。</td>
+      <td style="white-space:nowrap">🏛️×3 📜×1 ⚔️×1 🌏×3</td>
+      <td>4/11</td>
+      <td>62<span style="color:#0a0a0a;font-size:0.75rem">+3</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-18.html" target="_blank">2026-12-18</a></td>
+      <td class="hist-mainline">今日主线：字节大模型年入破500亿且行业推理算力消耗超60%，商业化需求井喷；但美商务部遭国会严拷芯片流向，硬件断供阴霾重现。</td>
+      <td style="white-space:nowrap">📜×1 ⚔️×3 💰×1 🌏×1 🔬×3</td>
+      <td>6/11</td>
+      <td>59<span style="color:#0a0a0a;font-size:0.75rem">+1</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">活跃</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-17.html" target="_blank">2026-12-17</a></td>
+      <td class="hist-mainline">算力政策口径从「扩机架」转向「有效供给」，边缘分布式算力叙事获政策背书；但Cloudflare 86亿美元押注CPU+边缘推理算力，直接对标PPIO主赛道，竞争强度抬升。</td>
+      <td style="white-space:nowrap">🏛️×3 ⚔️×4 💰×2 🌏×1 🔬×3</td>
+      <td>7/13</td>
+      <td>58<span style="color:#0a0a0a;font-size:0.75rem">+3</span></td>
+      <td><span style="color:#0a0a0a;font-weight:600;font-size:0.78rem">升温</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-16.html" target="_blank">2026-12-16</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🔬×9</td>
+      <td>3/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-14.html" target="_blank">2026-12-14</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 💰×1 🔬×7</td>
+      <td>3/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-13.html" target="_blank">2026-12-13</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 💰×1 🔬×10</td>
+      <td>3/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-12.html" target="_blank">2026-12-12</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 ⚔️×1 🌏×2 🔬×9</td>
+      <td>4/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-11.html" target="_blank">2026-12-11</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 🌏×2 🔬×10</td>
+      <td>3/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-09.html" target="_blank">2026-12-09</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×8</td>
+      <td>3/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-08.html" target="_blank">2026-12-08</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×11</td>
+      <td>3/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-07.html" target="_blank">2026-12-07</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 🌏×1 🔬×8</td>
+      <td>5/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-06.html" target="_blank">2026-12-06</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 💰×1 🌏×1 🔬×5</td>
+      <td>4/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-05.html" target="_blank">2026-12-05</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 💰×1 🌏×1 🔬×6</td>
+      <td>5/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-04.html" target="_blank">2026-12-04</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🌏×1 🔬×8</td>
+      <td>4/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-03.html" target="_blank">2026-12-03</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 ⚔️×1 💰×1 🌏×2 🔬×9</td>
+      <td>5/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-12-02.html" target="_blank">2026-12-02</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🌏×1 🔬×6</td>
+      <td>3/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-30.html" target="_blank">2026-11-30</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 ⚔️×2 💰×2 🔬×6</td>
+      <td>6/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-29.html" target="_blank">2026-11-29</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 💰×2 🌏×1 🔬×7</td>
+      <td>3/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-28.html" target="_blank">2026-11-28</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×1 🔬×7</td>
+      <td>3/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-27.html" target="_blank">2026-11-27</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×4</td>
+      <td>3/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-26.html" target="_blank">2026-11-26</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×1 🔬×11</td>
+      <td>3/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-25.html" target="_blank">2026-11-25</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×2 🌏×1 🔬×8</td>
+      <td>3/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-24.html" target="_blank">2026-11-24</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 💰×2 🌏×2 🔬×8</td>
+      <td>4/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-23.html" target="_blank">2026-11-23</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×2 🌏×3 🔬×9</td>
+      <td>0/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-22.html" target="_blank">2026-11-22</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×2 🌏×4 🔬×10</td>
+      <td>1/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-21.html" target="_blank">2026-11-21</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×4 🔬×11</td>
+      <td>0/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-20.html" target="_blank">2026-11-20</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×3 🌏×3 🔬×9</td>
+      <td>0/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-19.html" target="_blank">2026-11-19</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×4 🔬×10</td>
+      <td>0/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-18.html" target="_blank">2026-11-18</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×5 🔬×9</td>
+      <td>0/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-17.html" target="_blank">2026-11-17</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×9</td>
+      <td>0/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-16.html" target="_blank">2026-11-16</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×2 🔬×6</td>
+      <td>0/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-15.html" target="_blank">2026-11-15</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×4</td>
+      <td>1/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-14.html" target="_blank">2026-11-14</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×3 🔬×6</td>
+      <td>2/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-13.html" target="_blank">2026-11-13</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×3 🔬×6</td>
+      <td>1/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-12.html" target="_blank">2026-11-12</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×3 🔬×6</td>
+      <td>1/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-11.html" target="_blank">2026-11-11</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×3 🔬×4</td>
+      <td>2/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-09.html" target="_blank">2026-11-09</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×1 🔬×9</td>
+      <td>3/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-08.html" target="_blank">2026-11-08</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×3 🔬×8</td>
+      <td>1/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-07.html" target="_blank">2026-11-07</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🔬×8</td>
+      <td>0/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-06.html" target="_blank">2026-11-06</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🔬×8</td>
+      <td>0/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-05.html" target="_blank">2026-11-05</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🔬×5</td>
+      <td>1/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-04.html" target="_blank">2026-11-04</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 💰×1 🔬×6</td>
+      <td>1/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-03.html" target="_blank">2026-11-03</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×5</td>
+      <td>0/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-02.html" target="_blank">2026-11-02</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🔬×5</td>
+      <td>2/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-11-01.html" target="_blank">2026-11-01</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🌏×1 🔬×2</td>
+      <td>0/4</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-31.html" target="_blank">2026-10-31</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×1 🔬×6</td>
+      <td>0/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-30.html" target="_blank">2026-10-30</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 🔬×7</td>
+      <td>1/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-29.html" target="_blank">2026-10-29</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×4</td>
+      <td>2/5</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-28.html" target="_blank">2026-10-28</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×2 🌏×1 🔬×6</td>
+      <td>1/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-27.html" target="_blank">2026-10-27</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">💰×2 🔬×6</td>
+      <td>1/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-26.html" target="_blank">2026-10-26</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×4</td>
+      <td>3/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-25.html" target="_blank">2026-10-25</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 💰×1 🌏×1 🔬×4</td>
+      <td>4/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-24.html" target="_blank">2026-10-24</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 💰×2 🔬×4</td>
+      <td>5/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-23.html" target="_blank">2026-10-23</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🔬×9</td>
+      <td>5/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-22.html" target="_blank">2026-10-22</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🔬×9</td>
+      <td>4/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-21.html" target="_blank">2026-10-21</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 📜×1 🔬×9</td>
+      <td>7/12</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-20.html" target="_blank">2026-10-20</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🔬×8</td>
+      <td>5/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-19.html" target="_blank">2026-10-19</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🔬×7</td>
+      <td>5/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-18.html" target="_blank">2026-10-18</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 💰×1 🔬×8</td>
+      <td>4/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-17.html" target="_blank">2026-10-17</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🔬×7</td>
+      <td>4/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-16.html" target="_blank">2026-10-16</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 💰×2 🔬×3</td>
+      <td>3/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-15.html" target="_blank">2026-10-15</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×2 💰×1 🔬×4</td>
+      <td>5/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-14.html" target="_blank">2026-10-14</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🔬×3</td>
+      <td>4/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-13.html" target="_blank">2026-10-13</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 🔬×3</td>
+      <td>2/4</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-12.html" target="_blank">2026-10-12</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×2 ⚔️×1 💰×1 🔬×3</td>
+      <td>4/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-11.html" target="_blank">2026-10-11</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×2 ⚔️×1 💰×1 🔬×3</td>
+      <td>4/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-10.html" target="_blank">2026-10-10</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×2 💰×2 🔬×4</td>
+      <td>2/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-09.html" target="_blank">2026-10-09</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 ⚔️×2 💰×2 🔬×7</td>
+      <td>3/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-08.html" target="_blank">2026-10-08</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🏛️×1 📜×1 ⚔️×2 💰×2 🔬×7</td>
+      <td>4/11</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-07.html" target="_blank">2026-10-07</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 ⚔️×2 💰×2 🔬×6</td>
+      <td>3/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-06.html" target="_blank">2026-10-06</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×2 💰×2 🌏×1 🔬×7</td>
+      <td>2/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-05.html" target="_blank">2026-10-05</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 💰×1 🌏×1 🔬×9</td>
+      <td>1/9</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-04.html" target="_blank">2026-10-04</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 🌏×1 🔬×4</td>
+      <td>1/5</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-03.html" target="_blank">2026-10-03</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 💰×1 🌏×1 🔬×4</td>
+      <td>1/6</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-02.html" target="_blank">2026-10-02</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 💰×1 🌏×2 🔬×5</td>
+      <td>1/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-10-01.html" target="_blank">2026-10-01</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 🌏×2 🔬×4</td>
+      <td>1/5</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-09-30.html" target="_blank">2026-09-30</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">📜×1 ⚔️×1 💰×1 🌏×2 🔬×7</td>
+      <td>4/8</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-09-29.html" target="_blank">2026-09-29</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">⚔️×1 💰×1 🌏×1 🔬×4</td>
+      <td>2/5</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-09-28.html" target="_blank">2026-09-28</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×5</td>
+      <td>2/7</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr>
+<tr>
+      <td><a href="reports/2026-09-27.html" target="_blank">2026-09-27</a></td>
+      <td class="hist-mainline">今日政策与竞争信号持续跟踪中，详情见各条目分析。</td>
+      <td style="white-space:nowrap">🌏×1 🔬×8</td>
+      <td>2/10</td>
+      <td>55</td>
+      <td><span style="color:#737373;font-weight:600;font-size:0.78rem">平稳</span></td>
+    </tr></tbody>
+      </table></div>
+  </div>
+</main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+  // ── View tabs (本周 / 分析) ──
+  (function() {
+    const viewTabs = document.querySelectorAll('.view-tab');
+    const viewPanels = document.querySelectorAll('.view-panel');
+    viewTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        viewTabs.forEach(t => { t.classList.remove('is-active'); t.setAttribute('aria-selected','false'); });
+        tab.classList.add('is-active'); tab.setAttribute('aria-selected','true');
+        const v = tab.dataset.view;
+        viewPanels.forEach(p => { p.style.display = p.id === 'view-' + v ? '' : 'none'; });
+        if (v === 'analysis') { initAnalysisTab('today'); }
+      });
+    });
+  })();
+
+  // ── Analysis sub-tabs ──
+  (function() {
+    const atabs = document.querySelectorAll('.atab');
+    atabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        atabs.forEach(t => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        const id = tab.dataset.atab;
+        document.querySelectorAll('.atab-panel').forEach(p => {
+          p.style.display = p.id === 'atab-' + id ? '' : 'none';
+        });
+        initAnalysisTab(id);
+      });
+    });
+  })();
+
+  // ── Feed category tabs ──
+  (function() {
+    const tabs = document.querySelectorAll('.feed-tabs .tab');
+    const rows = document.querySelectorAll('.feed-card');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => { t.classList.remove('is-active'); t.setAttribute('aria-selected', 'false'); });
+        tab.classList.add('is-active');
+        tab.setAttribute('aria-selected', 'true');
+        const tag = tab.dataset.tab;
+        rows.forEach(row => {
+          if (tag === 'all') row.classList.remove('is-tab-hidden');
+          else row.classList.toggle('is-tab-hidden', !(row.dataset.tags || '').split(/\s+/).includes(tag));
+        });
+      });
+    });
+  })();
+
+  // ── Analysis charts ──
+  const chartsInited = {};
+  function initAnalysisTab(tab) {
+    if (chartsInited[tab]) return;
+    chartsInited[tab] = true;
+
+    const SYNTHESIS = {"generated_at":"2026-12-31T01:44:50.593Z","date":"2026-12-31","date_label":"2026-12-31","mainline":"高层与上海同日均加码未来产业与算力基建，AI综合立法首次升到法律层级；运营商转向“算力+Token”经营、字节海外400亿扩产，利好叙事与合规压力同时抬高。","signal_summary":{"🏛️":4,"📜":2,"⚔️":2,"💰":1,"🌏":1,"🔬":0},"speed_read":{"positive":["【高层信号】习近平总书记“关切事”专题将未来产业列为“十五五”开局产业政策重点，六大方向中未来信息/未来能源与算力基础设施直接相关，PPIO“算力网=新基建”叙事获最高层背书","上海“模塑申城”方案明确向10万亿参数级基模前沿布局，打通训练到推理全链条并配套算力、语料、模速空间，推理侧分布式算力需求确定性提升","特朗普方面放行对华AI芯片管制生效、NVIDIA盘前跌2.81%，高端GPU供给进一步收紧，国产化与分布式闲置算力替代窗口打开"],"risk":["人工智能法草案首次提请全国人大常委会审议，AI治理从部门规章升至法律层级，合规义务法制化，叠加VIE/境外上市备案口径不确定，红筹架构审核窗口收窄","招商证券研报指向运营商从卖带宽转向“算力+Token”按量计费，运营商凭牌照、机房与政企客户直接下沉推理计费，与PPIO平台业务正面重叠","字节400亿级巴西算力押注显示头部客户自建与外扩加速，头部自给率上升将压缩第三方算力平台的溢出订单空间"]},"wind_indicators":{"policy_heat":5,"competitor_heat":3,"capital_heat":2,"overseas_heat":3,"overall_sentiment":"升温","summary":"政策面一日四信号（高层+立法+上海两条）显著升温，产业空间叙事强化但合规门槛同步抬高；竞争侧运营商入场与字节海外扩产形成中期挤压，整体偏暖中带压。"},"competitor_updates":["运营商云（天翼云/移动云/联通云）：新增竞品条目——招商证券维持推荐评级，核心逻辑为从带宽管道转向“算力+Token”经营，算力按需售卖+推理Token计费成为第二增长曲线，需标注其政企渠道与牌照壁垒","字节跳动：更新海外算力基建档案——巴西400亿规模投资押注（币种、规模、资金来源、投产时间待核实，仅标题级信息）","AI Infra 赛道：上海“模塑申城”配套模速空间/语料/算力池，形成地方国资背景算力服务聚合体，作为间接竞品纳入观察"],"item_axes":[{"id":"1","title":"习近平总书记关切事｜让未来产业拔节生长","policy_axis":0.7,"competition_axis":0.1,"impact_score":4,"axis_reason":"最高层对未来产业定调，为算力网类基建叙事提供政策护城河，短期不直接改变竞争格局"},{"id":"2","title":"人大常委会｜AI综合性立法正当其时","policy_axis":-0.3,"competition_axis":0.1,"impact_score":4,"axis_reason":"立法层级提升强化长期规则确定性但短期合规成本与备案不确定性上升，对IPO架构审查偏收紧"},{"id":"3","title":"招商证券：运营商聚焦算力与Token经营","policy_axis":0,"competition_axis":0.6,"impact_score":4,"axis_reason":"运营商以牌照+机房+政企渠道直接切入推理Token计费，与PPIO平台化算力服务高度重叠"},{"id":"4","title":"NVIDIA盘前跌2.81%，特朗普让对华AI芯片管制生效","policy_axis":-0.5,"competition_axis":0.2,"impact_score":4,"axis_reason":"高端芯片对华供给收紧提升整体合规与供应链风险，同时抬升国产/分布式算力替代价值"},{"id":"5","title":"上海发布“模塑申城”智能经济实施方案","policy_axis":0.8,"competition_axis":0.2,"impact_score":4,"axis_reason":"10万亿参数级基模与全链条打通直接扩大训练+推理算力采购，地方算力池同步带来国资背景竞争者"},{"id":"6","title":"上海科技产业重大工程三个新变化","policy_axis":0.6,"competition_axis":0.1,"impact_score":3,"axis_reason":"从单点补贴转向系统构建产业竞争力与集群化承载，利于成规模算力平台中标，但偏向头部集群主体"},{"id":"7","title":"吞金的算力，停不下的牌局：字节400亿豪赌巴西","policy_axis":0,"competition_axis":0.4,"impact_score":3,"axis_reason":"头部自建海外算力提升自给率，中长期挤压第三方平台订单；仅标题级信息，影响强度暂不高"}],"ppio_index":{"score":63,"delta":3,"components":{"policy_tailwind":42,"competitive_pressure":-18,"capital_sentiment":16,"regulatory_risk":-12,"overseas_headwind":-15},"interpretation":"高层定调+上海方案+芯片管制三重推升算力需求与国产替代叙事，但AI立法升格与运营商入场抵消部分增益，指数小幅上行3点。"},"policy_momentum":[{"thread":"人工智能综合立法","last_signal":"2023年七部门《生成式人工智能服务管理暂行办法》（部门规章层级）","this_signal":"人工智能法草案首次提请全国人大常委会初次审议","level_delta":"升级","interpretation":"AI治理升至法律层级，备案与合规义务法制化，VIE架构审查口径不确定性上升"},{"thread":"未来产业与算力基建","last_signal":"十五五规划建议部署未来产业方向","this_signal":"总书记“关切事”专题定调 + 上海“模塑申城”实施方案（10万亿参数级基模）","level_delta":"升级","interpretation":"中央定调叠加地方实施细则，训练+推理算力采购扩容，算力网基建叙事获双背书"}],"expected_but_absent":["人工智能法草案对应的配套算力/数据合规细则或征求意见稿","内地企业境外上市（含VIE架构）备案最新口径或港股IPO审核指引更新","国家算力网/算力互联互通类新一批部委级政策文件","无问芯穹等AI Infra竞品的后续融资或产品定位变动"],"_generated_by":"ai"};
+    const ITEMS = [{"id":"raw-001","title":"习近平总书记关切事｜让未来产业拔节生长 - 央视网","url":"https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZaVplQTR2UnJneVQ0S3B4bnREMjJWQjBITVVDTXNlemhEZ21RMEsyVkI1QVlRX3NOZG15OThWak1hb0EtZ3FnNHZNbE41YVd5S25mNXl6NDNhT1ZsVkllQkNRdEpBTUZ1ak5IaV95RDFNblFoeTJZaA?oc=5","source":"央视网","category":"政策","published":"2026-12-26","body_snippet":"习近平总书记关切事｜让未来产业拔节生长 央视网","_query_boost":35,"lane":"attend","signals":["🏛️"],"is_deep_read":true,"compass_triggered":["c1"],"summary_cn":"央视网发布习近平总书记“关切事”专题，聚焦培育未来产业。报道把未来产业列为“十五五”开局之年（2026年）的产业政策重点，国家层面确定的六大未来产业方向（未来制造、未来信息、未来材料、未来能源、未来空间、未来健康）合计涵盖AI大模型、智能算力、量子科技等前沿领域，并强调以科技创新带动产业创新。\n\n这对PPIO构成顶层战略背书：未来信息与未来能源方向的核心支撑正是算力和电力基础设施，边缘与分布式算力有望被纳入地方未来产业培育清单、算力并网调度和新基建专项支持范围，增强PPIO在港股IPO中“算力基础设施”主线的政策适配度，也为其争取能耗指标和绿电来源提供依据。","ppio_signal":{"positive":"中央最高层为“未来产业”定调，AI与算力基础设施长期政策确定性提高，边缘算力更易进入地方未来产业园区、算力调度试点与用能保障清单；对PPIO这类已形成分布式算力网络的平台，是IPO叙事中的政策资产。","risk":"政策资源可能优先流向央企或国家队的超大规模智算中心，独立第三方分布式算力平台在能耗指标、电价优惠和政务订单上处于弱势，被“政策性需求挤出”。","beneficiaries":"国产AI芯片厂商（海光、寒武纪、燧原）、算力调度与推理平台类企业、地方未来产业园区与算力网络运营商、边缘计算节点设备商（边缘服务器、液冷、光模块）","pressure_parties":"缺乏政策背书的区域性中小IDC与纯机柜租赁商、依赖海外GPU的中小算力集成商、没有绿电供给能力的高能耗机房"}},{"id":"raw-003","title":"人大常委会｜“人工智能综合性立法正当其时”——专家解读人工智能法草案初次提请审议 - 新京报","url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE4welJ1TjlGcFFoWG5KTzNfVXgybzNXSnpjcUNraU45UlZlYXFPbFZSTmVBZXJKOFMweVVULXd5RkI1ZlNIaWJob1Bna2dELUxJdjNHaHlKT2tvcXhxVWNJV0lXRzc?oc=5","source":"新京报","category":"监管","published":"2026-12-30","body_snippet":"人大常委会｜“人工智能综合性立法正当其时”——专家解读人工智能法草案初次提请审议 新京报","_query_boost":20,"lane":"attend","signals":["📜","🏛️"],"is_deep_read":true,"compass_triggered":["c1","c3"],"summary_cn":"新京报报道，人工智能法草案首次提请全国人大常委会审议，专家认为“综合性立法正当其时”。这是继2023年七部门《生成式人工智能服务管理暂行办法》之后，中国AI治理首次上升到法律层级，从部门规章走向覆盖数据、算力、模型、应用的全链条立法，预计涉及安全评估、备案、责任划分和跨境流动等条款。\n\nPPIO在香港IPO进程中，这类综合性立法直接关系到合规披露和业务边界：一方面，“持牌、可审计、可追溯”的算力服务更容易获得政企客户信任；另一方面，模型备案、跨境数据流动约束会加大Modelhub海外算力调用和境外模型接入的合规审查成本，需提前把法规适配写进招股书和风控材料。","ppio_signal":{"positive":"AI治理从规章升级为法律，规则透明度提升，合规门槛提高会淘汰一批打擦边球的中小服务商；具备备案、审计、数据隔离能力的算力平台可把“合规算力”作为对政企与出海客户的差异化卖点，也有利于在港股IPO中强化治理叙事。","risk":"综合性立法可能强化模型上线备案、训练数据溯源与跨境数据流动审查，PPIO的边缘节点分布与海外算力调度涉及数据出境路径，合规成本与不确定性上升；违规处罚力度可能显著高于现行规章。","beneficiaries":"合规能力强的头部云与智算平台（阿里云、百度智能云、华为云）、AI安全评估与合规咨询机构（信通院生态企业）、法律科技与数据治理服务商、持牌可审计的算力交易平台","pressure_parties":"无备案能力的中小AI应用与套壳API服务商、跨境数据流转依赖度高的算力贸易与模型代理平台、境外模型的灰色接入渠道商"}},{"id":"raw-004","title":"【券商聚焦】招商证券：运营商聚焦算力与Token经营 维持推荐评级-证券之星 - 证券之星","url":"https://news.google.com/rss/articles/CBMiXkFVX3lxTE95V3hVa3M4bUJqRkQ2V0JBcEpOSGJxVzhIQ05OaktBYml3MHAxdDFmQ21BRkVFZWxub3RrelQ1UUpVazhQa1RRVnhIMVlJOHdkUF9DSEw5MmltZGVfSEE?oc=5","source":"证券之星","category":"竞品","published":"2026-12-30","body_snippet":"【券商聚焦】招商证券：运营商聚焦算力与Token经营 维持推荐评级-证券之星 证券之星","_query_boost":0,"lane":"attend","signals":["⚔️"],"is_deep_read":false,"compass_triggered":["c2"],"summary_cn":"招商证券发布券商研报，维持三大运营商板块推荐评级，核心逻辑是运营商正从卖带宽管道转向“算力加Token”经营：算力资源按需售卖、推理Token按量计费成为新的收入结构，是电信运营商资本开支第二增长曲线。\n\n对PPIO而言，这是间接竞品在商业模式上的对标验证，但也意味着竞争加剧：三大运营商手握网络、政务客户和电力能耗指标，若以集采和低价Token抢占推理市场，将直接压低第三方边缘云的推理单价，PPIO需强化在低时延边缘场景和异构算力调度上的差异化。","ppio_signal":{"positive":"运营商亲自推动“算力加Token”计费，等同为按量付费的推理经济做市场教育，边缘推理需求外溢到第三方节点；运营商庞大算力投入也会带来跨网、跨地域的边缘补充需求。","risk":"三大运营商以政务客户资源、网络骨干和能耗指标优势切入推理算力，通过规模化集采压低单价，对第三方云形成定价压制；招商证券的推荐评级也会引导资本流向运营商而非独立算力平台。","beneficiaries":"三大运营商（中国移动、中国电信、中国联通）及其算力供应链上的服务器与光模块厂商（中际旭创、紫光股份、浪潮信息）、运营商生态内的推理优化软件商","pressure_parties":"第三方云与IDC服务商（优刻得、首都在线、七牛云）、独立算力租赁与GPU集群运营商、没有网络资源的中小推理API服务商"}},{"id":"raw-005","title":"Options Market Statistics | NVIDIA Pre Market Down 2.81%, Trump Lets China AI Chip Curbs Take Effect - Moomoo","url":"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTnAwWVh6WDZBcWU3TGNqcUJhRkhhcmh5ZWgzOXJSYVQxeDh0UGFtaHlLbnlLc2wtWFNBSFh1YWN5eHc3d2sxTVRRemo2SkltaUlUQ2liWnNyRE5hWGp4dl9jWG1ERWpCUUx5Znl2akwxZUFST1Z3NWRTd3F2V2Y5R2NrUllmdnZBWFhBdUxYbmQ1cURNcUVEVVMxbzBTMVJXekl6V2JWSzhNZ0RSRTF1WW9oMHBKWm4tQmo1a1BNbDgyN0FySVFJc2VHMDRmZEVtNWJrczN4UnBtQlU?oc=5","source":"Moomoo","category":"海外","published":"2026-12-29","body_snippet":"Options Market Statistics | NVIDIA Pre Market Down 2.81%, Trump Lets China AI Chip Curbs Take Effect Moomoo","_query_boost":0,"lane":"attend","signals":["🌏","📜"],"is_deep_read":false,"compass_triggered":["c3","c1"],"summary_cn":"Moomoo报道，特朗普方面放行并让针对中国的AI芯片出口管制生效，NVIDIA盘前下跌2.81%。市场把这一动作解读为对华高端AI芯片供给的进一步收紧，英伟达中国业务收入预期承压，同时中国算力供给缺口与国产替代紧迫性同步上升。\n\n对PPIO而言，这既是供应链风险，也是业务窗口：其边缘节点若依赖海外高端卡，扩容节奏与客户推理成本会受影响；但高端卡稀缺会抬高存量算力租金，国产推理卡的适配与异构调度能力反而成为PPIO分布式算力池的差异化优势，并给Modelhub海外算力调度带来对比价值。","ppio_signal":{"positive":"高端GPU稀缺性提升存量算力价值与租赁单价；管制压力转化为国产推理卡的部署动力，PPIO的异构资源调度和国产适配能力可形成差异化，边缘侧低算力密度推理场景相对不受高端卡限制。","risk":"海外先进芯片获取受阻，边缘节点GPU扩容与海外节点供货周期承压；客户推理成本上升可能推迟项目落地节奏，同时对美技术敏感客户更趋谨慎，影响Modelhub海外算力调用的需求弹性。","beneficiaries":"国产AI芯片厂商（寒武纪、海光、燧原、摩尔线程）、国产服务器与推理优化软件栈企业、存量GPU算力持有与租赁方","pressure_parties":"依赖英伟达渠道的算力集成与租赁商、海外云及GPU代理渠道、以大规模训练为主业、需要海外高端卡集群的算力服务商"}},{"id":"raw-1","title":"算力基建大变局，AI竞赛迎来新拐点？ - 36Kr","url":"https://news.google.com/rss/articles/CBMiTkFVX3lxTE02d281SlNOVFBsY2dJTU5oQ19DWk54alRFb0U2TTBBMWhjQ2pnVmZlN1VrTlBLSXFCdGd2WnU5VzlHYXF1c1YyTHBacWhTUQ?oc=5","source":"36Kr","category":"海外","published":"2026-12-26","body_snippet":"算力基建大变局，AI竞赛迎来新拐点？ 36Kr","_query_boost":25,"lane":"silent","signals":["🌏","🔬"],"is_deep_read":false,"compass_triggered":["c2","c3"],"summary_cn":"36Kr讨论算力基建格局变化与AI竞赛拐点，聚焦超大规模数据中心的资本开支节奏与利用率分化。属海外/行业评述，未含具体政策文本或竞品实质动作，与PPIO边缘分布式算力叙事仅间接相关。","ppio_signal":null},{"id":"raw-2","title":"腾讯科技Hi Tech Day：业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能 - 虎嗅网","url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zcTNPdXplRk9DbC1ZclVBeDUxUDBUTWkzWmFnTWg4Uk5KSUtCVEY2WG4tY29JYURScXc0WGFQMHgxUmVoOFhXS2lTS3doTDRIeVZSUw?oc=5","source":"虎嗅网","category":"技术","published":"2026-12-30","body_snippet":"腾讯科技Hi Tech Day：业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能 虎嗅网","_query_boost":0,"lane":"silent","signals":["🔬"],"is_deep_read":false,"compass_triggered":["c2"],"summary_cn":"腾讯科技Hi Tech Day上业界预判2027年AI产业走向，聚焦大模型进化、国产算力与具身智能。属会议观点汇总，缺乏具体产品、融资或政策落点，暂作感知层留存。","ppio_signal":null},{"id":"raw-3","title":"2026年国内半导体融资事件同比增长34.3%，资本向AI算力与设备材料集中 - 虎嗅网","url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wb3I1b2dPRUJCOHhhS2xlNW5LQW9IOE1PTlZVMkhfdjUzOTVwRjJxLU5vdzFtc1BKWjBmWDljR1JDOTRvbGRpNDJqZVhHU0w2YlVFTA?oc=5","source":"虎嗅网","category":"资本","published":"2026-12-31","body_snippet":"2026年国内半导体融资事件同比增长34.3%，资本向AI算力与设备材料集中 虎嗅网","_query_boost":0,"lane":"silent","signals":["💰"],"is_deep_read":false,"compass_triggered":["c2"],"summary_cn":"2026年国内半导体融资事件同比增长34.3%，资本明显向AI算力与设备材料集中。属行业统计口径，未涉及边缘/分布式算力赛道的具体融资事件，作资本风向感知记录。","ppio_signal":null},{"id":"raw-4","title":"10万亿参数级基模“攀峰”前沿 上海发布深入推进“模塑申城”加快智能经济发展实施方案","url":"https://www.shanghai.gov.cn/nw4411/20261230/f3e7558b26884ab098a73356287efd63.html","source":"上海市政府-动态","published":"2026-12-30","body_snippet":"","category":"政策","lane":"attend","signals":["🏛️"],"is_deep_read":true,"compass_triggered":["c1","c2"],"summary_cn":"上海市政府12月30日发布深入推进“模塑申城”加快智能经济发展实施方案，明确向10万亿参数级基础大模型前沿布局，围绕“模塑申城”工程打通大模型研发、训练到推理应用的全链条，配套模速空间、语料供给与算力调度等要素保障。这是继AI服务贸易与出海政策之后，上海在智能经济层面推出的又一份顶层方案，组织逻辑指向“模型—算力—应用”一体化。\n对PPIO而言，方案把模型参数规模与推理应用同时推上新量级，直接放大分布式推理算力需求，与PPIO边缘云+Modelhub海外算力的叙事高度契合；上海同时是潜在客户池与政策背书来源，有利于港股IPO阶段的政策确定性与订单落地。需注意方案同步强化模型备案、安全评估与算力纳管，PPIO须在合规与资源调度层面同步对齐，避免成为被监管加压的一环。","ppio_signal":{"positive":"上海以市级实施方案明确支持“模塑申城”大模型生态与算力要素供给，分布式推理与算力调度平台的合规地位被政策确认；PPIO可借上海政策背书争取智算中心、模速空间生态及出海企业的推理算力订单，强化港股IPO的政策确定性叙事。","risk":"方案强化模型备案、安全评估与算力统筹纳管，边缘节点分散接入可能面临资源登记、数据出境与调度合规审查；若政策倾向由国资平台统一纳管算力，市场化边缘算力供应商的接入门槛将上升。","beneficiaries":"国产推理芯片与加速卡厂商（沐曦、寒武纪、海光）、上海本地大模型企业（阶跃星辰、智谱、商汤）、模型推理与算力调度服务商、AI应用与行业智能体开发企业。","pressure_parties":"依赖海外高端GPU的算力集成商、未完成模型备案的中小模型服务商、无合规纳管能力的灰色算力转售商、传统IDC与自建集群厂商。"}},{"id":"raw-5","title":"向系统构建产业竞争力聚焦 上海科技产业重大工程正发生投向、布局、建设逻辑三个新变化","url":"https://www.shanghai.gov.cn/nw4411/20261230/2369f3f0949645c4a73d629f53b82690.html","source":"上海市政府-动态","published":"2026-12-30","body_snippet":"","category":"政策","lane":"attend","signals":["🏛️"],"is_deep_read":true,"compass_triggered":["c1","c2"],"summary_cn":"上海市政府12月30日刊文指出，本地科技产业重大工程正沿着投向、布局、建设逻辑三个维度发生系统性变化：投向由单点补贴转向系统构建产业竞争力，布局由分散项目转向集群化承载，建设逻辑由政府主导转向政府与市场协同。这三点调整意味着上海AI与算力类重大工程的立项标准、资金结构与场景开放方式将同步改写，供应商竞争门槛从“拿项目”转向“进体系”。\n对PPIO而言，该导向既打开上海算力枢纽、智算中心与推理基础设施的参与窗口，也提高了入围门槛——需以可被系统集成的算力组件身份进入，而非单点交付。结合香港IPO进程，政策资源向体系化集中有利于PPIO在长三角沉淀示范案例与可复制订单；但重大工程多由大型国企与传统云厂商主导，边缘算力供应商在总包分层中易被压到低毛利位置，需提前锁定标准与接口话语权。","ppio_signal":{"positive":"上海科技重大工程从单点补贴转向体系化产业竞争力构建，为边缘/分布式算力作为“可集成算力组件”进入智算中心、推理基础设施与行业智能体场景提供制度化入口，有利于PPIO在长三角形成政府侧标杆案例并支撑IPO业务叙事。","risk":"工程主导权向国资平台与综合集成商集中，边缘算力供应商议价能力下降、易被压至低毛利分包层；投向强调产业竞争力指标（上架率、利用率、本地产业带动），PPIO需承受更高的交付与考核压力。","beneficiaries":"国产算力芯片与服务器厂商（海光、寒武纪、华为昇腾生态伙伴）、系统集成与总包型国资科技企业、智算中心运营商、AI推理与行业模型应用企业。","pressure_parties":"单点交付型中小算力集成商、缺乏体系接口能力的边缘节点运营商、传统自建IDC厂商、依赖零散政府补贴的轻资产算力转售商。"}},{"id":"raw-004","title":"吞金的算力，停不下的牌局：字节400亿豪赌巴西 - 财富号","url":"https://news.google.com/rss/articles/CBMiggJBVV95cUxPa05PRXphbVhDaDNqbVNZWTcxZnZzQUpRc0FFR1BzczFWU1V2dVlvOGdJUXVxNzhGNlcyaUxybkZBVERGemxZOUdMc1JzRXgxX3BMajVOT2dtVWZrdkFiS18yXzRfc0NLU2x0R3RfVS1JQ0U2dW55eXlBcm94S3BXTU5RVm9tUTRRY3BKNWxjWDlEdW9aa0UxbTZkUUxaTG9kb2JHdjU0UU9jZlhjRm5JTkZVeUdiZXEzSHUwX2VPRmRDS3dpaDhDTy0wVFZxNzZpeVBGRl9tWlhtV0plZG93aEgxakxWYndobEVfU096QVFNZ1JaM3Q3dVFjQVhaMkQzbnc?oc=5","source":"财富号","category":"竞品","published":"2026-12-25","body_snippet":"吞金的算力，停不下的牌局：字节400亿豪赌巴西 财富号","_query_boost":20,"lane":"attend","signals":["⚔️","💰"],"is_deep_read":true,"compass_triggered":["c2"],"summary_cn":"财富号12月25日刊文关注字节跳动在巴西的算力布局，标题提及400亿规模的投资押注，反映头部互联网企业海外算力基础设施扩张动向。由于现有内容仅包含标题，投资币种、建设规模、资金来源、投产时间及业务用途均有待核实，尚不能认定为已落实的资本开支。\n\n对PPIO而言，若字节持续加码巴西算力基础设施，可能加剧拉美地区算力资源、网络节点及企业客户竞争，同时验证海外本地化算力需求。PPIO可通过轻资产分布式调度、异构算力聚合及Modelhub跨区域推理服务形成差异化，并在港股IPO叙事中突出相较大型自建数据中心的资本效率优势，重点跟踪字节是否向第三方开放当地算力。","ppio_signal":{"positive":"头部企业海外算力布局有望验证拉美市场需求，为分布式算力聚合及本地化推理服务创造机会。","risk":"字节若将海外自建算力商业化，可能凭借规模和成本优势挤压PPIO海外业务定价空间。","beneficiaries":"海外数据中心运营商（如Ascenty、Scala Data Centers）、服务器供应商、跨境网络服务商及当地电力供应商。","pressure_parties":"海外独立GPU云服务商（如Vast.ai、RunPod）、分布式算力平台及缺乏规模采购优势的区域云厂商。"}}];
+
+    if (tab === 'today') {
+      initCharts(SYNTHESIS, ITEMS);
+    } else if (tab === 'trend') {
+      initTrendCharts();
+    }
+  }
+
+  function initTrendCharts() {
+    const el = document.getElementById('trend-data');
+    if (!el) return;
+    const d = JSON.parse(el.textContent);
+    const baseOpts = () => ({
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { display: false }, ticks: { font: { size: 10 }, maxTicksLimit: 8 } },
+        y: { grid: { color: '#ececec' }, ticks: { font: { size: 11 } } }
+      }
+    });
+    if (document.getElementById('chart-trend-index')) {
+      new Chart(document.getElementById('chart-trend-index'), {
+        type: 'line',
+        data: { labels: d.dates, datasets: [{ data: d.index, borderColor: '#0a0a0a', backgroundColor: '#0a0a0a22', fill: true, tension: 0.3, pointRadius: 3 }] },
+        options: { ...baseOpts(), scales: { x:{grid:{display:false},ticks:{font:{size:10},maxTicksLimit:8}}, y:{min:0,max:100,grid:{color:'#ececec'},ticks:{font:{size:11}}} } }
+      });
+    }
+    if (document.getElementById('chart-trend-attend')) {
+      new Chart(document.getElementById('chart-trend-attend'), {
+        type: 'bar',
+        data: { labels: d.dates, datasets: [{ data: d.attend, backgroundColor: '#d4d4d2', borderRadius: 0 }] },
+        options: baseOpts()
+      });
+    }
+    if (document.getElementById('chart-trend-policy')) {
+      new Chart(document.getElementById('chart-trend-policy'), {
+        type: 'line',
+        data: { labels: d.dates, datasets: [{ data: d.policy, borderColor: '#737373', backgroundColor: '#73737322', fill: true, tension: 0.3, pointRadius: 3 }] },
+        options: { ...baseOpts(), scales: { x:{grid:{display:false},ticks:{font:{size:10},maxTicksLimit:8}}, y:{min:0,max:6,grid:{color:'#ececec'},ticks:{font:{size:11},stepSize:1}} } }
+      });
+    }
+    if (document.getElementById('chart-trend-compete')) {
+      new Chart(document.getElementById('chart-trend-compete'), {
+        type: 'line',
+        data: { labels: d.dates, datasets: [{ data: d.compete, borderColor: '#FFD500', backgroundColor: '#FFD50022', fill: true, tension: 0.3, pointRadius: 3 }] },
+        options: { ...baseOpts(), scales: { x:{grid:{display:false},ticks:{font:{size:10},maxTicksLimit:8}}, y:{min:0,max:6,grid:{color:'#ececec'},ticks:{font:{size:11},stepSize:1}} } }
+      });
+    }
+  }
+
+  function initCharts(SYNTHESIS, ITEMS) {
+
+    // 1. 象限图 — 机会-威胁矩阵
+    (function() {
+      const axes = (SYNTHESIS.item_axes || []);
+      const catColor = {
+        '政策':'#0a0a0a','竞品':'#404040','监管':'#525252',
+        '资本':'#737373','海外':'#a3a3a3','技术':'#d4d4d2','治理':'#e0e0e0'
+      };
+      const datasets = axes.map(a => {
+        const item = ITEMS.find(i => i.id && (i.id.endsWith('-' + a.id) || i.id === a.id)) || {};
+        const cat = item.category || '技术';
+        return {
+          label: (a.title || '').slice(0, 20),
+          data: [{ x: a.policy_axis || 0, y: a.competition_axis || 0 }],
+          backgroundColor: (catColor[cat] || '#6b7280') + 'cc',
+          borderColor: catColor[cat] || '#6b7280',
+          pointRadius: Math.max(6, (a.impact_score || 3) * 4),
+          pointHoverRadius: Math.max(8, (a.impact_score || 3) * 4 + 2),
+        };
+      });
+      new Chart(document.getElementById('chart-quadrant'), {
+        type: 'scatter',
+        data: { datasets },
+        options: {
+          responsive: true, maintainAspectRatio: true,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: ctx => {
+                  const a = axes[ctx.datasetIndex];
+                  return [
+                    (a.title || '').slice(0, 35),
+                    a.axis_reason || ''
+                  ];
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              min: -1.2, max: 1.2,
+              border: { display: false },
+              grid: {
+                color: ctx => ctx.tick.value === 0 ? '#0a0a0a' : '#ececec',
+                lineWidth: ctx => ctx.tick.value === 0 ? 2.5 : 1,
+              },
+              ticks: {
+                stepSize: 0.5,
+                font: { size: 10 },
+                color: ctx => ctx.tick.value === 0 ? '#0a0a0a' : '#737373',
+                callback: v => {
+                  if (v === -1) return '← 收紧';
+                  if (v === 1) return '宽松 →';
+                  if (v === 0) return '中性';
+                  return '';
+                }
+              },
+              title: {
+                display: true,
+                text: '政策/监管环境',
+                font: { size: 11, weight: '600' },
+                color: '#737373'
+              }
+            },
+            y: {
+              min: -1.2, max: 1.2,
+              border: { display: false },
+              grid: {
+                color: ctx => ctx.tick.value === 0 ? '#0a0a0a' : '#ececec',
+                lineWidth: ctx => ctx.tick.value === 0 ? 2.5 : 1,
+              },
+              ticks: {
+                stepSize: 0.5,
+                font: { size: 10 },
+                color: ctx => ctx.tick.value === 0 ? '#0a0a0a' : '#737373',
+                callback: v => {
+                  if (v === -1) return '低竞争';
+                  if (v === 1) return '高竞争';
+                  if (v === 0) return '中性';
+                  return '';
+                }
+              },
+              title: {
+                display: true,
+                text: '竞争烈度',
+                font: { size: 11, weight: '600' },
+                color: '#737373'
+              }
+            }
+          }
+        }
+      });
+
+      // Build legend below chart
+      const legend = document.getElementById('quadrant-legend');
+      if (legend) {
+        legend.innerHTML = axes.map(a => {
+          const item = ITEMS.find(i => i.id && (i.id.endsWith('-' + a.id) || i.id === a.id)) || {};
+          const cat = item.category || '技术';
+          const color = catColor[cat] || '#6b7280';
+          return '<span class="legend-item">'
+            + '<span class="legend-dot" style="background:' + color + '"></span>'
+            + (a.title || '').slice(0, 24)
+            + '</span>';
+        }).join('');
+      }
+    })();
+
+    // 2. PPIO指数 — 成分柱状图
+    (function() {
+      const idx = SYNTHESIS.ppio_index || {};
+      const comp = idx.components || {};
+      const labels = ['政策顺风', '竞争压力', '资本情绪', '监管风险', '海外逆风'];
+      const keys = ['policy_tailwind','competitive_pressure','capital_sentiment','regulatory_risk','overseas_headwind'];
+      const values = keys.map(k => comp[k] || 0);
+      const colors = values.map(v => v >= 0 ? '#0a0a0acc' : '#FFD500cc');
+      new Chart(document.getElementById('chart-index'), {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{ label: 'PPIO指数成分', data: values, backgroundColor: colors, borderRadius: 0 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: true,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { grid: { color: '#ececec' }, ticks: { stepSize: 10 } },
+            x: { grid: { display: false } }
+          }
+        }
+      });
+    })();
+
+    // 3. 信号分布 — 类别条数
+    (function() {
+      const cats = ['政策','竞品','监管','资本','海外','技术','治理'];
+      const catColor = {
+        '政策':'#0a0a0a','竞品':'#404040','监管':'#525252',
+        '资本':'#737373','海外':'#a3a3a3','技术':'#d4d4d2','治理':'#e0e0e0'
+      };
+      const counts = cats.map(c => ITEMS.filter(i => i.category === c && i.lane === 'attend').length);
+      new Chart(document.getElementById('chart-signals'), {
+        type: 'doughnut',
+        data: {
+          labels: cats,
+          datasets: [{ data: counts, backgroundColor: cats.map(c => catColor[c] + 'cc'), borderWidth: 1 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: true,
+          plugins: { legend: { position: 'right', labels: { font: { size: 11 } } } }
+        }
+      });
+    })();
+  }
+</script>
+</body>
+</html>

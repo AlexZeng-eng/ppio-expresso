@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-30T01:11:06.268Z",
+  "updated_at": "2026-12-31T01:44:50.700Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "mainline": "高层与上海同日均加码未来产业与算力基建，AI综合立法首次升到法律层级；运营商转向“算力+Token”经营、字节海外400亿扩产，利好叙事与合规压力同时抬高。",
+      "signal_summary": {
+        "🏛️": 4,
+        "📜": 2,
+        "⚔️": 2,
+        "💰": 1,
+        "🌏": 1,
+        "🔬": 0
+      },
+      "wind_indicators": {
+        "policy_heat": 5,
+        "competitor_heat": 3,
+        "capital_heat": 2,
+        "overseas_heat": 3,
+        "overall_sentiment": "升温",
+        "summary": "政策面一日四信号（高层+立法+上海两条）显著升温，产业空间叙事强化但合规门槛同步抬高；竞争侧运营商入场与字节海外扩产形成中期挤压，整体偏暖中带压。"
+      },
+      "ppio_index": {
+        "score": 63,
+        "delta": 3,
+        "components": {
+          "policy_tailwind": 42,
+          "competitive_pressure": -18,
+          "capital_sentiment": 16,
+          "regulatory_risk": -12,
+          "overseas_headwind": -15
+        },
+        "interpretation": "高层定调+上海方案+芯片管制三重推升算力需求与国产替代叙事，但AI立法升格与运营商入场抵消部分增益，指数小幅上行3点。"
+      },
+      "item_count": {
+        "total": 10,
+        "attend": 7,
+        "silent": 3
+      },
+      "competitor_updates": [
+        "运营商云（天翼云/移动云/联通云）：新增竞品条目——招商证券维持推荐评级，核心逻辑为从带宽管道转向“算力+Token”经营，算力按需售卖+推理Token计费成为第二增长曲线，需标注其政企渠道与牌照壁垒",
+        "字节跳动：更新海外算力基建档案——巴西400亿规模投资押注（币种、规模、资金来源、投产时间待核实，仅标题级信息）",
+        "AI Infra 赛道：上海“模塑申城”配套模速空间/语料/算力池，形成地方国资背景算力服务聚合体，作为间接竞品纳入观察"
+      ]
+    },
     {
       "date": "2026-12-30",
       "mainline": "今日主线：高层定调未来产业与上海“模塑申城”方案落地，算力基建叙事获政策加码；《人工智能法》草案提请人大常委会审议，立法提速使合规窗口收窄。",
@@ -3419,44 +3461,6 @@
         "total": 10,
         "attend": 2,
         "silent": 8
-      },
-      "competitor_updates": []
-    },
-    {
-      "date": "2026-09-26",
-      "mainline": "今日政策与竞争信号持续跟踪中，详情见各条目分析。",
-      "signal_summary": {
-        "🏛️": 0,
-        "📜": 0,
-        "⚔️": 0,
-        "💰": 2,
-        "🌏": 1,
-        "🔬": 6
-      },
-      "wind_indicators": {
-        "policy_heat": 2,
-        "competitor_heat": 2,
-        "capital_heat": 3,
-        "overseas_heat": 3,
-        "overall_sentiment": "平稳",
-        "summary": "规则估算，AI合成不可用时的占位数据。"
-      },
-      "ppio_index": {
-        "score": 55,
-        "delta": 0,
-        "components": {
-          "policy_tailwind": 0,
-          "competitive_pressure": 0,
-          "capital_sentiment": 10,
-          "regulatory_risk": 0,
-          "overseas_headwind": -4
-        },
-        "interpretation": "规则估算，仅供参考"
-      },
-      "item_count": {
-        "total": 10,
-        "attend": 3,
-        "silent": 7
       },
       "competitor_updates": []
     }
